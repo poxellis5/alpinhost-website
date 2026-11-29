@@ -131,6 +131,7 @@ ARTICLES = [
 
 <h2>Unsere Empfehlung: beide Plattformen, ein Kalender</h2>
 <p>Mit beiden Plattformen erreichen Sie mehr Gäste. Entscheidend ist, dass eine Buchung auf der einen Plattform das Datum auf der anderen sofort sperrt. Ohne diese Verbindung kommt es früher oder später zu einer Doppelbuchung, und eine Absage kostet Bewertungen.</p>
+<p>Ob Sie beide Plattformen selbst betreuen oder abgeben, vergleicht der Artikel <a href="../selbst-vermieten-oder-verwaltung/">Selbst vermieten oder Verwaltung</a>.</p>
 <p>Wir führen Inserate auf Airbnb und Booking.com mit einem gemeinsamen Kalender. Die Konten bleiben Ihre. <a href="../../#preise">Zu den Konditionen</a></p>
 """,
  "faq": [("Wie hoch ist die Airbnb-Gebühr für Gastgeber?", "Bei der einheitlichen Gebühr zahlen die meisten Gastgeber 15,5 %, die übrigen in der Regel 14 bis 16 %. Die Gebühr wird von der Auszahlung abgezogen. Airbnb stellt derzeit alle Gastgeber auf dieses Modell um."),
