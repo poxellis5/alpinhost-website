@@ -334,8 +334,8 @@ ARTICLES = [
 <li>Heizung, Wasser und Strom</li>
 <li>Abnutzung von Möbeln, Wäsche und Geschirr</li>
 <li>Reinigung</li>
-<li>Kurtaxe und Tourismusabgaben</li>
-<li>Vermittlungsgebühren, Werbung und Inserate</li>
+<li><a href="../kurtaxe-ferienwohnung/">Kurtaxe</a> und Tourismusabgaben</li>
+<li><a href="../airbnb-oder-booking/">Vermittlungsgebühren</a>, Werbung und Inserate</li>
 <li>Internet und Mobiliarversicherung</li>
 </ul>
 <p>Diese Kosten können Sie nicht zusätzlich als tatsächliche Kosten abziehen. Der Unterhalt der Liegenschaft selbst bleibt nach den üblichen Regeln abziehbar.</p>
@@ -710,12 +710,12 @@ ARTICLES = [
 <li>Schutz bei Sachschäden bis 3 Millionen US-Dollar, wenn der Gast nicht für den Schaden aufkommt</li>
 <li>Haftpflichtversicherung bis 1 Million US-Dollar, falls ein Gast verletzt wird oder sein Eigentum beschädigt wird</li>
 </ul>
-<p>Der Schutz gilt nur für Buchungen über Airbnb. Bei Buchungen über Booking.com oder bei direkten Buchungen greift er nicht. Er ersetzt deshalb keine eigene Versicherung.</p>
+<p>Der Schutz gilt nur für Buchungen über Airbnb. Bei Buchungen über <a href="../airbnb-oder-booking/">Booking.com</a> oder bei direkten Buchungen greift er nicht. Er ersetzt deshalb keine eigene Versicherung.</p>
 
 <h2>Schäden sauber belegen</h2>
 <p>Im Schadenfall zählt, was Sie beweisen können. Bewährt hat sich ein einfacher Ablauf:</p>
 <ol>
-<li>Nach jeder Reinigung Fotos von allen Räumen machen.</li>
+<li>Nach jeder <a href="../ferienwohnung-reinigung-waesche/">Reinigung</a> Fotos von allen Räumen machen.</li>
 <li>Schäden sofort mit Datum festhalten.</li>
 <li>Den Schaden über die Plattform melden, solange die Frist läuft.</li>
 <li>Belege für die Reparatur oder den Ersatz aufbewahren.</li>
