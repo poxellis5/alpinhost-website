@@ -410,7 +410,7 @@ ARTICLES = [
 <p>Die Zahlen haben den Stand April 2022. Die Pauschale für die eigene Nutzung rechnet die Gemeinde mit 40 Nächten pro Bett und Jahr. Wer seine Wohnung gegen Entgelt vermietet, zahlt zusätzlich eine Tourismusförderungsabgabe. Fragen Sie die aktuellen Ansätze bei der Gemeinde nach, sie können sich seither geändert haben.</p>
 
 <h2>Beispiel Interlaken</h2>
-<p>In Interlaken, Matten, Unterseen, Wilderswil, Gsteigwiler und Saxeten gilt eine Registrierungspflicht. Vermieter von Ferienwohnungen brauchen zuerst eine Bewilligung der Standortgemeinde. Danach melden sie die Unterkunft bei der Tourismus-Organisation Interlaken an. Das gilt unabhängig davon, über welche Plattform vermietet wird.</p>
+<p>In Interlaken, Matten, Unterseen, Wilderswil, Gsteigwiler und Saxeten gilt eine Registrierungspflicht. Vermieter von Ferienwohnungen brauchen zuerst eine <a href="../airbnb-regeln-bewilligung-schweiz/">Bewilligung der Standortgemeinde</a>. Danach melden sie die Unterkunft bei der Tourismus-Organisation Interlaken an. Das gilt unabhängig davon, über welche Plattform vermietet wird.</p>
 <p>Abgerechnet werden die Kurtaxe, die kantonale Beherbergungsabgabe und die Tourismusförderungsabgabe. Im Gegenzug hat jeder Gast Anrecht auf die Gästekarte Interlaken. Die Registrierungspflicht gilt auch für Eigentümer, die ihre Wohnung nur selbst nutzen. Sie zahlen eine Pauschalkurtaxe.</p>
 
 <h2>Wo Airbnb die Abgabe automatisch einzieht</h2>
