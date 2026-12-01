@@ -480,7 +480,7 @@ ARTICLES = [
 <p>Auch Genf begrenzt die Vermietung ganzer Wohnungen auf 90 Tage pro Jahr. Weitere Gemeinden diskutieren eigene Regeln. Ein Anruf bei der Bauverwaltung klärt die Lage in zehn Minuten.</p>
 
 <h2>3. Stockwerkeigentum und Mietrecht</h2>
-<p>Im Stockwerkeigentum gilt das Reglement der Gemeinschaft. Es kann die gewerbsmässige Kurzzeitvermietung einschränken oder verbieten. Das Bundesgericht hat 2019 ein solches Verbot geschützt. Lesen Sie das Reglement, bevor Sie inserieren, und sprechen Sie mit der Verwaltung.</p>
+<p>Im Stockwerkeigentum gilt das Reglement der Gemeinschaft. Es kann die gewerbsmässige Kurzzeitvermietung einschränken oder verbieten. Das Bundesgericht hat 2019 ein solches Verbot geschützt. Lesen Sie das Reglement, bevor Sie inserieren, und sprechen Sie mit der Verwaltung. Mehr dazu im Artikel <a href="../airbnb-stockwerkeigentum/">Airbnb im Stockwerkeigentum</a>.</p>
 <p>Wer selbst Mieter ist, braucht für die Untervermietung die Zustimmung des Vermieters.</p>
 
 <h2>4. Meldepflichten</h2>
@@ -593,6 +593,73 @@ ARTICLES = [
              ("Bundesrat: Medienmitteilung zum Zweitwohnungsanteil vom 31. März 2026", "https://www.admin.ch/de/newnsb/Hqdc7I9fzT_q-r_RJkn85"),
              ("LawMedia: Gelockertes Zweitwohnungsgesetz ab 1. Oktober 2024, 16. September 2024", "https://law.ch/lawnews/2024/09/gelockertes-zweitwohnungsgesetz-br-setzt-es-auf-01-10-2024-in-kraft/"),
              ("ch.ch: Zweit- oder Ferienwohnung kaufen", "https://www.ch.ch/de/wohnen/wohneigentum/immobilien-kaufen/zweit-oder-ferienwohnung-kaufen")],
+},
+{
+ "slug": "airbnb-stockwerkeigentum", "cat": "Kosten und Steuern", "mins": 6, "date": "2026-12-01", "stand": "Dezember 2026",
+ "h1": "Airbnb im Stockwerkeigentum: Was das Reglement erlaubt und was nicht",
+ "title": "Airbnb im Stockwerkeigentum: Was gilt?",
+ "desc": "Darf ich meine Eigentumswohnung auf Airbnb vermieten? Was Reglement, Mehrheiten und das Bundesgerichtsurteil von 2019 für Stockwerkeigentümer bedeuten.",
+ "teaser": "Reglement, Mehrheiten und das Bundesgerichtsurteil von 2019: wann die Gemeinschaft Airbnb einschränken kann.",
+ "lead": "Eine Eigentumswohnung dürfen Sie grundsätzlich frei nutzen und auch an Feriengäste vermieten. Die Gemeinschaft der Stockwerkeigentümer kann die Kurzzeitvermietung aber im Reglement einschränken oder verbieten. Ob ein solches Verbot gilt, hängt vom Reglement, von der Mehrheit beim Beschluss und vom einzelnen Haus ab. Hier steht, worauf Sie vor dem ersten Inserat achten.",
+ "photo": ("mehrfamilienhaus-balkone", "Mehrfamilienhaus mit vier Stockwerken, Balkonen, Fensterläden und Pflanzen auf den Balkonen an einem sonnigen Tag",
+           "Mehrere Wohnungen unter einem Dach: Im Stockwerkeigentum regelt das Reglement, wie die Wohnungen genutzt werden dürfen."),
+ "key": ["Jeder Stockwerkeigentümer darf seine Wohnung grundsätzlich frei nutzen. Gesetz, Begründungsakt und Reglement können diese Freiheit einschränken.",
+         "Das Reglement wird mit der Mehrheit der Eigentümer geändert, die zugleich mehr als die Hälfte der Anteile hat, sofern das Reglement nichts Strengeres verlangt.",
+         "Das Bundesgericht hat 2019 ein Verbot der tage- und wochenweisen Vermietung in einem Haus in Stansstad geschützt. Es prüfte den Einzelfall.",
+         "Lesen Sie Begründungsakt, Reglement und Hausordnung, bevor Sie inserieren, und informieren Sie die Verwaltung."],
+ "body": """
+<p class="note">Dieser Artikel ist ein Überblick und keine Rechtsberatung. Verbindlich sind Begründungsakt, Reglement und Beschlüsse Ihrer Gemeinschaft. Bei einem Streit hilft eine Fachperson für Stockwerkeigentum.</p>
+
+<h2>Grundsatz: Ihre Wohnung, Ihre Nutzung</h2>
+<p>Im Stockwerkeigentum gehört Ihnen ein Anteil am ganzen Haus, verbunden mit dem Sonderrecht, Ihre Wohnung allein zu nutzen. Diese Freiheit gilt nicht unbeschränkt. Sie kann durch das Gesetz, durch die Gemeinschaftsordnung oder durch Vereinbarungen eingeschränkt werden. Wie die Wohnungen genutzt werden dürfen, steht meist im Begründungsakt oder im Reglement über die Verwaltung und Benutzung.</p>
+<p>Steht dort nichts zur Vermietung, dürfen Sie in der Regel vermieten, auch an Feriengäste. Andere Regeln gelten trotzdem, etwa das <a href="../zweitwohnungsgesetz-ferienwohnung/">Zweitwohnungsgesetz</a> in Tourismusgemeinden oder Vorschriften der Gemeinde. Eine Übersicht gibt der Artikel <a href="../airbnb-regeln-bewilligung-schweiz/">Regeln für Airbnb in der Schweiz</a>.</p>
+
+<h2>Welche Mehrheit ändert das Reglement?</h2>
+<p>Das Gesetz verlangt für das Reglement ein doppeltes Mehr: die Mehrheit der Stockwerkeigentümer, die zugleich mehr als die Hälfte der Anteile hat. Das Reglement darf ein strengeres Mehr vorschreiben, zum Beispiel drei Fünftel oder zwei Drittel. Einstimmigkeit für jede Änderung ist aber nicht zulässig, weil sonst ein einzelner Eigentümer alles blockieren könnte. So hat das Bundesgericht 2023 entschieden.</p>
+<p>Strenger ist es bei der Zweckbestimmung. Soll der Zweck des Hauses geändert werden, braucht es die Zustimmung aller Eigentümer, sofern nicht alle einstimmig etwas anderes vereinbart haben. Tiefgreifende Beschränkungen einer einzelnen Wohnung kann die Gemeinschaft nur einstimmig oder mit der Zustimmung des betroffenen Eigentümers beschliessen.</p>
+<p><b>Rechenbeispiel (Annahme):</b> Ein Haus hat 10 Wohnungen und 1000 Wertquoten. Sechs Eigentümer stimmen für ein Verbot der Kurzzeitvermietung. Ihre Wohnungen sind klein, zusammen haben sie 480 von 1000 Quoten. Das Kopfmehr ist erreicht (6 von 10), das Anteilsmehr nicht (480 ist nicht mehr als 500). Nach der gesetzlichen Regel ist die Änderung damit nicht beschlossen. Verlangt das Reglement zwei Drittel, braucht es mindestens 7 Eigentümer.</p>
+
+<h2>Das Urteil des Bundesgerichts von 2019</h2>
+<p>Im Urteil 5A_436/2018 vom 4. April 2019 ging es um ein Haus in Stansstad im Kanton Nidwalden mit 27 Einheiten, 26 davon Wohnungen. Dazu gehörten Schwimmbad, Sauna, Fitnessraum, Dachterrasse und Waschküche. Eine Wohnung wurde regelmässig auf Airbnb angeboten, die Gäste nutzten die gemeinsamen Anlagen. Die Gemeinschaft änderte 2015 das Reglement mit der dort verlangten Zweidrittelmehrheit: Nicht gestattet ist seither die unregelmässige, tage-, wochen- oder monatsweise Vermietung. Erlaubt blieb die dauerhafte Vermietung.</p>
+<p>Das Bundesgericht wies die Beschwerde des Eigentümers mit 4 zu 1 Stimmen ab. Es hielt fest, dass Airbnb hier kein gewöhnliches Mietverhältnis sei, sondern eine Beherbergung wie in der Parahotellerie, mit Reinigung, Bettwäsche, Betreuung der Gäste und Buchung pro Nacht. Ob eine solche Nutzung zum Haus passt, sei im konkreten Einzelfall zu prüfen. Das Urteil lässt sich darum nicht auf jedes Haus übertragen. In einem Haus mit vielen Ferienwohnungen kann die Lage anders sein als in einem Haus mit Erstwohnungen und Gemeinschaftsanlagen.</p>
+
+<h2>Was im Reglement stehen kann</h2>
+<div class="tbl"><table>
+<thead><tr><th>Regel im Reglement</th><th>Was es für die Vermietung heisst</th></tr></thead>
+<tbody>
+<tr><td>Keine Regel zur Vermietung</td><td>Vermietung grundsätzlich erlaubt, Gesetz und Gemeinde vorbehalten</td></tr>
+<tr><td>Nur Wohnzwecke, keine Pension oder Gewerbe</td><td>Unklar, ob Kurzzeitvermietung erfasst ist, Verwaltung fragen</td></tr>
+<tr><td>Verbot der tage- oder wochenweisen Vermietung</td><td>Airbnb und Booking.com nicht erlaubt, Dauermiete möglich</td></tr>
+<tr><td>Regeln für Gäste (Anmeldung, Schlüssel, Waschküche, Lärm)</td><td>Vermietung erlaubt, Gäste müssen die Hausordnung kennen</td></tr>
+</tbody></table></div>
+
+<h2>Checkliste vor dem ersten Inserat</h2>
+<ol>
+<li><b>Begründungsakt und Reglement lesen:</b> Steht etwas zu Vermietung, Gewerbe, Pension oder Zweck der Wohnungen?</li>
+<li><b>Protokolle prüfen:</b> Hat die Versammlung in den letzten Jahren Beschlüsse zur Vermietung gefasst?</li>
+<li><b>Hausordnung beachten:</b> Ruhezeiten, Waschküche, Parkplätze und Abfall gelten auch für Gäste. Schreiben Sie das Wichtigste in die Gästemappe und die Hausregeln im Inserat.</li>
+<li><b>Gemeinsame Anlagen klären:</b> Dürfen Gäste Sauna, Pool oder Skiraum nutzen? Im Urteil von 2019 war genau das ein Thema.</li>
+<li><b>Verwaltung informieren:</b> Ein kurzes Schreiben vor dem Start vermeidet Streit, wenn Nachbarn fremde Gesichter im Treppenhaus sehen.</li>
+<li><b>Versicherung prüfen:</b> Die Gemeinschaft versichert meist das Gebäude, Ihre Wohnung und die Haftpflicht regeln Sie selbst. Mehr dazu im Artikel <a href="../versicherung-ferienwohnung-vermieten/">Versicherung für die Ferienwohnung</a>.</li>
+</ol>
+
+<h2>Neues Stockwerkeigentumsrecht unterwegs</h2>
+<p>Der Bundesrat hat am 13. Mai 2026 die Botschaft zu einer Revision des Stockwerkeigentumsrechts zuhanden des Parlaments verabschiedet. Sie regelt unter anderem Stockwerkeigentum an noch nicht gebauten Häusern, ein Klagerecht für einen Erneuerungsfonds und Sondernutzungsrechte an Parkplätzen oder Gärten. In den Mitteilungen des Bundes zur Revision ist die Kurzzeitvermietung kein Thema (Stand Dezember 2026).</p>
+
+<h2>Wie Alpinhost hilft</h2>
+<p>Alpinhost liest mit Ihnen vor dem Start das Reglement und die Hausordnung, richtet die Hausregeln im Inserat ein und informiert die Gäste über Ruhezeiten, Waschküche und Parkplatz. Was Ihre Wohnung einbringen könnte, zeigt der <a href="../../#rechner">Ertragsrechner</a>. <a href="../../#kontakt">Wohnung prüfen lassen</a></p>
+""",
+ "faq": [("Darf die Stockwerkeigentümer-Gemeinschaft Airbnb verbieten?", "Ja, das ist möglich. Das Reglement kann die Kurzzeitvermietung einschränken oder verbieten. Das Bundesgericht hat 2019 ein Verbot der tage- und wochenweisen Vermietung in einem Haus in Stansstad geschützt und dabei den Einzelfall geprüft."),
+         ("Welche Mehrheit braucht es für eine Änderung des Reglements?", "Nach Gesetz die Mehrheit der Eigentümer, die zugleich mehr als die Hälfte der Anteile hat. Das Reglement kann ein strengeres Mehr wie zwei Drittel vorschreiben, aber keine Einstimmigkeit für jede Änderung."),
+         ("Darf ich vermieten, wenn im Reglement nichts dazu steht?", "In der Regel ja. Gesetz, Gemeinde und die Hausordnung gelten trotzdem. Prüfen Sie auch die Protokolle der Versammlung auf spätere Beschlüsse."),
+         ("Gilt das Urteil von 2019 für jedes Haus?", "Nein. Das Bundesgericht hat ein Haus mit Erstwohnungen, Schwimmbad und Sauna beurteilt und betont, dass es auf den konkreten Einzelfall ankommt.")],
+ "sources": [("Bundesgericht, Urteil 5A_436/2018 vom 4. April 2019", "https://servat.unibe.ch/dfr/bger/2019/190404_5A_436-2018.html"),
+             ("SRF: Eigentumswohnung auf Airbnb vermieten, auch da geht nicht alles, 4. April 2019", "https://www.srf.ch/news/schweiz/urteil-des-bundesgerichts-eigentumswohnung-auf-airbnb-vermieten-auch-da-geht-nicht-alles"),
+             ("LawMedia: Verbot der Airbnb-Vermietung, Zulässigkeitsprüfung im Einzelfall, 4. April 2019", "https://law.ch/lawnews/2019/04/stockwerkeigentumswohnungen-verbot-der-airbnb-vermietung-zulaessigkeitspruefung-im-konkreten-einzelfall-erforderlich/"),
+             ("LawMedia: Nutzungsbeschränkung einer Stockwerkeinheit (BGer 5A_98/2017, Art. 648 und 712g ZGB), 19. November 2019", "https://law.ch/lawnews/2019/11/stockwerkeigentum-nutzungsbeschraenkung-einer-stockwerkeinheit/"),
+             ("LawMedia: Strengeres Mehrheitserfordernis im Reglement (BGer 5A_100/2020), 8. April 2024", "https://law.ch/lawnews/2024/04/stockwerkeigentum-aenderung-des-verwaltungs-und-benutzungsreglements-zulaessigkeit-eines-strengeren-mehrheitserfordernisses/"),
+             ("Bundesamt für Justiz: Revision Stockwerkeigentumsrecht, Botschaft vom 13. Mai 2026", "https://www.bj.admin.ch/de/stockwerkeigentumsrecht"),
+             ("Bundesrat: Bundesrat will Stockwerkeigentumsrecht modernisieren, 13. Mai 2026", "https://www.admin.ch/de/newnsb/H37Zao7MkbPzmY5PnFuln")],
 },
 {
  "slug": "ferienwohnung-einrichten-checkliste", "cat": "Wohnung fit machen", "mins": 5,
