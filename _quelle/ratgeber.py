@@ -503,7 +503,7 @@ ARTICLES = [
  "faq": [("Brauche ich in der Schweiz eine Bewilligung für Airbnb?", "Eine nationale Bewilligung gibt es nicht. Einzelne Gemeinden verlangen eine Bewilligung oder Registrierung, zum Beispiel die Gemeinden im Raum Interlaken und die Stadt Luzern. Fragen Sie bei Ihrer Gemeinde nach."),
          ("Wie viele Nächte darf ich in der Stadt Luzern über Airbnb vermieten?", "Seit dem 1. Januar 2025 höchstens 90 Nächte pro Kalenderjahr für Aufenthalte unter drei Monaten. Ausgenommen sind unter anderem Tourismuszonen und die Vermietung am eigenen Hauptwohnsitz."),
          ("Darf die Stockwerkeigentümer-Gemeinschaft Airbnb verbieten?", "Ja, das Reglement kann die gewerbsmässige Kurzzeitvermietung einschränken oder verbieten. Das Bundesgericht hat 2019 ein solches Verbot geschützt.")],
- "sources": [("Bundesgesetz über Zweitwohnungen (ZWG), Art. 7 und 11", None),
+ "sources": [("Bundesgesetz über Zweitwohnungen (ZWG), Art. 7 und 11", "https://lexfind.ch/tolv/248202/de"),
              ("Airbnb Hilfe-Center: Die Stadt Luzern", "https://www.airbnb.ch/help/article/3821"),
              ("Plattform J: Bericht vom 19. Februar 2025 zur Berner Altstadt", "https://www.plattformj.ch/artikel/229614/"),
              ("SRF: Maximal 90 Nächte in der Berner Altstadt", "https://www.srf.ch/news/maximal-90-naechte-weniger-airbnb-uebernachtungen-in-bern"),
