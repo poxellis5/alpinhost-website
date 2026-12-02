@@ -508,7 +508,7 @@ ARTICLES = [
              ("Plattform J: Bericht vom 19. Februar 2025 zur Berner Altstadt", "https://www.plattformj.ch/artikel/229614/"),
              ("SRF: Maximal 90 Nächte in der Berner Altstadt", "https://www.srf.ch/news/maximal-90-naechte-weniger-airbnb-uebernachtungen-in-bern"),
              ("Interlaken Tourismus: Informationen für Beherbergende", "https://www.interlaken.swiss/info-service/informationen-fuer-beherbergende"),
-             ("Bundesgericht, Urteil 5A_436/2018 vom 4. April 2019", None),
+             ("Bundesgericht, Urteil 5A_436/2018 vom 4. April 2019", "https://www.servat.unibe.ch/dfr/bger/2019/190404_5A_436-2018.html"),
              ("Ausländer- und Integrationsgesetz (AIG), Art. 16", "https://www.fedlex.admin.ch/eli/cc/2007/758/de#art_16"),
              ("Obligationenrecht (OR), Art. 262", "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de#art_262")],
 },
