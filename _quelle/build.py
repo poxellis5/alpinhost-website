@@ -560,7 +560,7 @@ def about_page():
   </div>
 </section>
 </main>"""
-    write(url + "index.html", page_shell(head(title, desc, url, root, [ORG, crumbs, about], ogimg=f"img/og-{n}.jpg"), b, root))
+    write(url + "index.html", page_shell(head(title, desc, url, root, [ORG, crumbs, about], ogimg=f"img/og-{n}.jpg", ogalt=alt), b, root))
 about_page()
 
 # ---------- 404
