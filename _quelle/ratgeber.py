@@ -1168,7 +1168,7 @@ def rg_home_teaser():
 """
 
 RG_REGION = {
- "grindelwald": ("kurtaxe-ferienwohnung", "airbnb-oder-booking", "ferienwohnung-vermieten-ertrag"),
+ "grindelwald": ("ferienwohnung-grindelwald-vermieten", "airbnb-oder-booking", "ferienwohnung-vermieten-ertrag"),
  "interlaken": ("kurtaxe-ferienwohnung", "airbnb-regeln-bewilligung-schweiz", "airbnb-auslastung-schweiz"),
  "lauterbrunnen": ("ferienwohnung-vermieten-ertrag", "kurtaxe-ferienwohnung", "ferienwohnung-einrichten-checkliste"),
  "luzern": ("airbnb-auslastung-schweiz", "airbnb-regeln-bewilligung-schweiz", "airbnb-einnahmen-versteuern"),
