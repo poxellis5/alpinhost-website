@@ -1093,6 +1093,104 @@ ARTICLES = [
              ("Plattform J: 2025 war das drittbeste Geschäftsjahr, 24. Juni 2026", "https://www.plattformj.ch/artikel/244277/"),
              ("Bundesamt für Statistik: Steigerung um 4,7 % in der Parahotellerie im Jahr 2025, 29. Mai 2026", "https://www.admin.ch/de/newnsb/DV17RfFkK2dtKmgVs_tYb")],
 },
+{
+ "slug": "ferienwohnung-lauterbrunnen-vermieten", "cat": "Vermieten", "mins": 6, "date": "2026-12-04", "stand": "Dezember 2026",
+ "h1": "Ferienwohnung in Lauterbrunnen, Wengen und Mürren vermieten: die Zahlen",
+ "title": "Ferienwohnung Lauterbrunnen und Wengen: die Zahlen",
+ "desc": "Ferienwohnung in Lauterbrunnen, Wengen oder Mürren vermieten: 65 % Auslastung, CHF 343 pro Nacht, Saison, Gäste aus Amerika und ein Rechenbeispiel.",
+ "teaser": "Auslastung, Nachtpreise, Saison und Herkunft der Gäste im Lauterbrunnental, mit Rechenbeispiel für Eigentümer.",
+ "lead": "Eine Ferienwohnung im Lauterbrunnental ist im Schnitt an 65 % aller buchbaren Nächte belegt, zu durchschnittlich CHF 343 pro Nacht. Damit gehört das Tal mit Wengen und Mürren zu den teuersten Airbnb-Gebieten der Schweiz. Hier sind die Zahlen, die Eigentümer kennen sollten, und was die autofreien Dörfer für die Vermietung bedeuten.",
+ "photo": ("lauterbrunnental", "Blick von oben ins Lauterbrunnental mit steilen Felswänden, Dörfern im Talboden und verschneiten Gipfeln dahinter",
+           "Das Lauterbrunnental von oben, hinten die verschneiten Gipfel. Im Tal und in den Dörfern darüber sind 453 Unterkünfte auf Airbnb inseriert."),
+ "key": ["Airbnb-Wohnungen im Lauterbrunnental mit Wengen und Mürren sind im Schnitt zu 65 % ausgelastet, der Schweizer Schnitt liegt bei 59 %.",
+         "Der durchschnittliche Nachtpreis beträgt CHF 343, die Hälfte der Inserate verlangt weniger als CHF 260.",
+         "Ferienwohnungen in Lauterbrunnen zählten 2025 81'386 Logiernächte, 65 % mehr als 2019. 42 % davon kamen von Gästen aus Amerika.",
+         "Wengen und Mürren sind autofrei. Eine klare Anreise-Beschreibung mit Bahn, Seilbahn und Parkhaus ist hier Pflicht."],
+ "body": """
+<h2>Die Marktzahlen auf einen Blick</h2>
+<p>Die Zahlen gelten für alle aktiven Airbnb-Inserate im Gebiet Lauterbrunnen über zwölf Monate, von Dezember 2025 bis November 2026. Sie fassen das ganze Tal zusammen, die Dörfer Wengen und Mürren eingeschlossen. Auslastung heisst: Anteil der gebuchten Nächte an allen Nächten, an denen die Wohnung buchbar war.</p>
+<div class="tbl"><table>
+<thead><tr><th>Kennzahl</th><th class="n">Lauterbrunnental</th><th class="n">Schweiz</th></tr></thead>
+<tbody>
+<tr><td>Aktive Inserate</td><td class="n">453</td><td class="n">–</td></tr>
+<tr><td>Auslastung im Durchschnitt</td><td class="n">65 %</td><td class="n">59 %</td></tr>
+<tr><td>Gebuchte Nächte pro Jahr im Durchschnitt</td><td class="n">236</td><td class="n">–</td></tr>
+<tr><td>Nachtpreis im Durchschnitt</td><td class="n">CHF 343</td><td class="n">CHF 199</td></tr>
+</tbody></table></div>
+<p>Beim Preis liegt das Tal weit vorne. Im <a href="../airbnb-auslastung-schweiz/">Vergleich von 23 Schweizer Orten</a> verlangen nur Verbier und Zermatt im Schnitt mehr pro Nacht. Bei der Auslastung liegt das Tal etwas hinter <a href="../ferienwohnung-grindelwald-vermieten/">Grindelwald</a> mit 72 %.</p>
+
+<h2>Gute und schwache Wohnungen im Vergleich</h2>
+<p>Grosse Chalets mit hohen Preisen ziehen den Durchschnitt nach oben. Aussagekräftiger ist der Median, also der Wert genau in der Mitte: Die Hälfte der Wohnungen liegt darüber, die andere Hälfte darunter.</p>
+<div class="tbl"><table>
+<thead><tr><th>Gruppe</th><th class="n">Auslastung</th><th class="n">Nachtpreis</th><th class="n">Umsatz pro Jahr</th></tr></thead>
+<tbody>
+<tr><td>Beste 10 %</td><td class="n">89 %</td><td class="n">CHF 552</td><td class="n">CHF 117'623</td></tr>
+<tr><td>Beste 25 %</td><td class="n">75 %</td><td class="n">CHF 395</td><td class="n">CHF 81'755</td></tr>
+<tr><td>Median</td><td class="n">56 %</td><td class="n">CHF 260</td><td class="n">CHF 50'744</td></tr>
+<tr><td>Schwächste 25 %</td><td class="n">39 %</td><td class="n">CHF 168</td><td class="n">CHF 29'409</td></tr>
+</tbody></table></div>
+<p>Die Werte jeder Spalte sind einzeln ermittelt. Eine Wohnung mit 89 % Auslastung hat also nicht automatisch auch einen Nachtpreis von CHF 552. Klar ist trotzdem: Das beste Viertel setzt fast dreimal so viel um wie das schwächste. Lage und Grösse erklären einen Teil davon. Den Rest machen Fotos, Preise, Bewertungen und die Betreuung der Gäste aus.</p>
+
+<h2>Rechenbeispiel: Was 9 Prozentpunkte Auslastung ausmachen</h2>
+<p><em>Beispiel</em> mit einer Wohnung zum Median-Preis von CHF 260 pro Nacht:</p>
+<div class="tbl"><table>
+<thead><tr><th></th><th class="n">Median 56 %</th><th class="n">Durchschnitt 65 %</th></tr></thead>
+<tbody>
+<tr><td>Gebuchte Nächte pro Jahr</td><td class="n">204</td><td class="n">237</td></tr>
+<tr><td>Nachtpreis</td><td class="n">CHF 260</td><td class="n">CHF 260</td></tr>
+<tr><td>Umsatz pro Jahr</td><td class="n">CHF 53'040</td><td class="n">CHF 61'620</td></tr>
+</tbody></table></div>
+<p>33 Nächte mehr bringen beim gleichen Preis CHF 8'580 mehr Umsatz im Jahr. Davon gehen noch Plattformgebühr, Reinigung und allenfalls die Verwaltung ab. Wie viel am Schluss bleibt, zeigt der Artikel <a href="../ferienwohnung-vermieten-ertrag/">Was bringt eine Ferienwohnung ein</a>. Für Ihre eigene Wohnung rechnet der <a href="../../#rechner">Ertragsrechner</a> mit den Zahlen von Wengen, Mürren und Lauterbrunnen.</p>
+
+<h2>Saison: Spätsommer stark, April und November schwach</h2>
+<p>Am stärksten gebucht sind im Tal August und September. Mai und Dezember liegen im Mittelfeld, April und November sind die schwächsten Monate. In Mürren zeigt sich ein Unterschied zwischen Hotels und Ferienwohnungen: In der Saison 2023/24 fielen 57 % der Logiernächte in Ferienwohnungen auf den Winter, bei den Hotels nur 36 %.</p>
+<div class="tbl"><table>
+<thead><tr><th>Mürren, Saison 2023/24</th><th class="n">Winter (Nov. bis Apr.)</th><th class="n">Sommer (Mai bis Okt.)</th></tr></thead>
+<tbody>
+<tr><td>Hotels</td><td class="n">44'007</td><td class="n">77'125</td></tr>
+<tr><td>Ferienwohnungen</td><td class="n">18'052</td><td class="n">13'671</td></tr>
+</tbody></table></div>
+<p>Für Eigentümer heisst das: Wer in Wengen oder Mürren vermietet, braucht zwei Preisstrategien. Im Winter zählen Skiraum, Heizung und kurze Wege zur Bahn, im Spätsommer Aussicht und Wanderwege. Tipps für die kalte Jahreszeit stehen im Artikel <a href="../ferienwohnung-winter-vermieten/">Ferienwohnung im Winter vermieten</a>.</p>
+
+<h2>Logiernächte und Herkunft der Gäste</h2>
+<p>Lauterbrunnen Tourismus zählt jede Übernachtung in seinem Gebiet. Wengen und Mürren haben eigene Tourismusorganisationen und sind in diesen Zahlen nicht enthalten. Die Ferienwohnungen in Lauterbrunnen sind seit 2014 stark gewachsen: von 22'730 Logiernächten 2014 auf 81'386 im Jahr 2025. Gegenüber dem Rekordjahr 2024 war das ein Rückgang um 3,2 %.</p>
+<div class="tbl"><table>
+<thead><tr><th>Herkunft</th><th class="n">Logiernächte 2025</th><th class="n">Anteil</th><th class="n">Veränderung zu 2024</th></tr></thead>
+<tbody>
+<tr><td>Amerika</td><td class="n">34'439</td><td class="n">42 %</td><td class="n">−2,8 %</td></tr>
+<tr><td>Europa ohne Schweiz</td><td class="n">24'573</td><td class="n">30 %</td><td class="n">−2,0 %</td></tr>
+<tr><td>Asien</td><td class="n">12'215</td><td class="n">15 %</td><td class="n">−12,2 %</td></tr>
+<tr><td>Schweiz</td><td class="n">6'033</td><td class="n">7 %</td><td class="n">+1,3 %</td></tr>
+<tr><td>Australien und Neuseeland</td><td class="n">3'840</td><td class="n">5 %</td><td class="n">+9,4 %</td></tr>
+</tbody></table></div>
+<p>Nur 7 % der Nächte in Lauterbrunner Ferienwohnungen stammen von Schweizer Gästen. Das Inserat, die Hausregeln und alle Nachrichten müssen deshalb auf Englisch überzeugen. In Mürren ist das Bild anders: Dort kamen in der Saison 2023/24 37 % der Logiernächte in Ferienwohnungen aus der Schweiz und 27 % aus den USA.</p>
+
+<h2>Autofrei: Die Anreise entscheidet über die Bewertung</h2>
+<p>Wengen und Mürren sind autofrei. Gäste lassen das Auto in Lauterbrunnen oder Stechelberg stehen. Das Parkhaus beim Bahnhof Lauterbrunnen hat 974 Plätze, ist das ganze Jahr rund um die Uhr offen und lässt sich online reservieren. Von Interlaken Ost erreicht man Wengen mit der Bahn in 37 Minuten. Nach Mürren geht es von Lauterbrunnen mit der Seilbahn auf die Grütschalp und weiter mit der Bahn, oder mit dem Bus nach Stechelberg und der Schilthornbahn.</p>
+<p>Wer das vor der Reise nicht weiss, steht mit Koffern am falschen Ort. Darum gehören in die Anreise-Nachricht:</p>
+<ul>
+<li><strong>Der Weg in Schritten:</strong> Bahnhof oder Parkhaus, Umsteigeort, Station im Dorf, Fussweg zur Wohnung mit Foto der Haustür.</li>
+<li><strong>Parkieren:</strong> Parkhaus Lauterbrunnen oder Parkplatz Stechelberg, mit Hinweis auf die Online-Reservation.</li>
+<li><strong>Gepäck:</strong> Wie weit der Weg von der Station ist und ob er Treppen hat.</li>
+<li><strong>Späte Ankunft:</strong> Wann die letzte Bahn fährt und wie der Gast ohne Wartezeit in die Wohnung kommt. Ein <a href="../self-check-in-ferienwohnung/">Self-Check-in</a> mit Schlüsselbox oder Smart Lock hilft gerade hier.</li>
+<li><strong>Winter:</strong> Ob der Weg zur Wohnung geräumt ist und wo Skis und nasse Schuhe hinkommen.</li>
+</ul>
+<p>Rechtliche Fragen wie das <a href="../zweitwohnungsgesetz-ferienwohnung/">Zweitwohnungsgesetz</a> oder die <a href="../kurtaxe-ferienwohnung/">Kurtaxe</a> behandeln wir in eigenen Artikeln.</p>
+
+<h2>Wie Alpinhost hilft</h2>
+<p>Wir sind in der Jungfrau Region zu Hause und kennen die Wege nach Wengen und Mürren. Wir vermieten Ferienwohnungen auf Airbnb und Booking.com: Inserat auf Englisch, Preise nach Saison, Anreise-Nachrichten, Reinigung und Abrechnung. Wie viel Ihre Wohnung einbringen kann, zeigt der <a href="../../#rechner">Ertragsrechner</a>. Für eine Einschätzung Ihrer Wohnung <a href="../../#kontakt">schreiben Sie uns</a>.</p>
+""",
+ "faq": [("Wie gut sind Ferienwohnungen in Lauterbrunnen, Wengen und Mürren gebucht?", "Airbnb-Wohnungen im Lauterbrunnental mit Wengen und Mürren sind im Schnitt an 65 % der buchbaren Nächte belegt (Dezember 2025 bis November 2026). Die Hälfte der Wohnungen liegt unter 56 %, das beste Viertel bei 75 % und mehr."),
+         ("Wie viel kostet eine Nacht in einer Ferienwohnung im Lauterbrunnental?", "Im Durchschnitt CHF 343. Die Hälfte der Inserate verlangt weniger als CHF 260, das beste Zehntel CHF 552 und mehr. Der Durchschnitt liegt höher, weil grosse Chalets ihn nach oben ziehen."),
+         ("Wann ist im Lauterbrunnental Hochsaison?", "Am stärksten gebucht sind August und September. Am schwächsten sind April und November. In Mürren liegt bei den Ferienwohnungen der Winter vorne."),
+         ("Woher kommen die Gäste in Lauterbrunnen?", "2025 stammten 42 % der Logiernächte in Lauterbrunner Ferienwohnungen aus Amerika, 30 % aus dem übrigen Europa, 15 % aus Asien und nur 7 % aus der Schweiz."),
+         ("Kann man mit dem Auto nach Wengen oder Mürren fahren?", "Nein, beide Dörfer sind autofrei. Gäste parkieren in Lauterbrunnen oder Stechelberg und fahren mit Bahn oder Seilbahn weiter. Das Parkhaus Lauterbrunnen lässt sich online reservieren.")],
+ "sources": [("GuestFavorites: Airbnb Occupancy Rates in Lauterbrunnen, Zeitraum Dezember 2025 bis November 2026, aktualisiert am 2. Dezember 2026", "https://www.guestfavorites.com/airbnb-occupancy-rates-in-lauterbrunnen-switzerland"),
+             ("Lauterbrunnen Tourismus: Geschäftsbericht 2025 (Logiernächte 2014 bis 2025, Herkunft der Gäste)", "https://lauterbrunnen.swiss/files/websites/lauterbrunnen.swiss/Dokumente/Gesch%C3%A4ftsberichte/Geschaeftsbericht%20LT%202025.pdf?version=2d9dd0e947a25706"),
+             ("Mürren Tourismus: Geschäftsbericht 2024 (Logiernächte Saison 2023/24, Winter und Sommer)", "https://muerren.swiss/files/websites/muerren.swiss/Dokumente/Gesch%C3%A4ftsberichte/Gesch%C3%A4ftsbericht%20MT%202024.pdf?version=561820ab6df1ad4f"),
+             ("Jungfrau Region Tourismus: Getting to the Jungfrau Region (Anreise Wengen und Mürren)", "https://jungfrauregion.swiss/en/destination/arrival.html"),
+             ("Jungfraubahnen: Parkhaus Lauterbrunnen", "https://www.jungfrau.ch/de-ch/anreise-bahnhoefe-parking/parkieren/parkhaus-lauterbrunnen/")],
+},
 ]
 
 # ---------- Datenseite: Auslastung nach Ort (Zahlen aus dem Rechner in src.html)
@@ -1138,7 +1236,7 @@ def _rg_market_article():
 <h3>Städte sind gleichmässig gebucht</h3>
 <p>Zürich, Genf, Lausanne, Bern, Basel und Lugano liegen alle zwischen {round(cmin*100)} und {round(cmax*100)} %. Die Nachtpreise sind tiefer als in den Bergen, von CHF {min(c["adr"] for c in cities)} bis CHF {max(c["adr"] for c in cities)}. Die Stadt Luzern sticht heraus: {pct(top)} Auslastung bei CHF {top["adr"]} pro Nacht.</p>
 <h3>Die Jungfrau Region verbindet beides</h3>
-<p><a href="../ferienwohnung-grindelwald-vermieten/">Grindelwald</a> erreicht {pct(g)} bei CHF {g["adr"]} pro Nacht. Interlaken liegt bei {pct(by["interlaken"])} und CHF {by["interlaken"]["adr"]}, Wengen, Mürren und Lauterbrunnen bei {pct(by["lauterbrunnen"])} und CHF {by["lauterbrunnen"]["adr"]}. Hohe Auslastung und hohe Preise kommen hier zusammen.</p>
+<p><a href="../ferienwohnung-grindelwald-vermieten/">Grindelwald</a> erreicht {pct(g)} bei CHF {g["adr"]} pro Nacht. Interlaken liegt bei {pct(by["interlaken"])} und CHF {by["interlaken"]["adr"]}, <a href="../ferienwohnung-lauterbrunnen-vermieten/">Wengen, Mürren und Lauterbrunnen</a> bei {pct(by["lauterbrunnen"])} und CHF {by["lauterbrunnen"]["adr"]}. Hohe Auslastung und hohe Preise kommen hier zusammen.</p>
 <h3>Wintersportorte: weniger Nächte, höhere Preise</h3>
 <p>Die grossen Wintersportorte im Wallis und in Graubünden liegen zwischen {round(smin*100)} und {round(smax*100)} %. Dafür sind die Preise oft hoch: {dear[0]["name"]} führt mit CHF {dear[0]["adr"]} pro Nacht, {dear[1]["name"]} folgt mit CHF {dear[1]["adr"]}.</p>
 
@@ -1182,6 +1280,7 @@ def _rg_market_article():
 
 RG_CREDITS.setdefault("luzern-kapellbruecke", {"author": "Leonhard Lenz", "lic": "CC0", "desc": ""})
 RG_CREDITS.setdefault("grindelwald-eiger", {"author": "Leonhard Lenz", "lic": "CC0", "desc": ""})
+RG_CREDITS.setdefault("lauterbrunnental", {"author": "Chensiyuan", "lic": "CC BY-SA 4.0", "desc": ""})
 ARTICLES.insert(1, _rg_market_article())
 
 RG_BY_SLUG = {a["slug"]: a for a in ARTICLES}

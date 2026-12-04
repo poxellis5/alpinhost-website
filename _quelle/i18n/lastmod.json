@@ -156,12 +156,12 @@
   "hash": "43f1e461ae0c8dee"
  },
  "/ratgeber/": {
-  "date": "2026-12-03",
-  "hash": "ec3235613fecc48f"
+  "date": "2026-12-04",
+  "hash": "d62c7a1eefcc118c"
  },
  "/ratgeber/airbnb-auslastung-schweiz/": {
-  "date": "2026-11-28",
-  "hash": "ebba000ca116028c"
+  "date": "2026-12-04",
+  "hash": "4fd731a81a071de3"
  },
  "/ratgeber/airbnb-einnahmen-versteuern/": {
   "date": "2026-11-29",
@@ -186,6 +186,10 @@
  "/ratgeber/ferienwohnung-grindelwald-vermieten/": {
   "date": "2026-11-28",
   "hash": "6c0250469a883b95"
+ },
+ "/ratgeber/ferienwohnung-lauterbrunnen-vermieten/": {
+  "date": "2026-12-04",
+  "hash": "af74f41ddb9cdfac"
  },
  "/ratgeber/ferienwohnung-reinigung-waesche/": {
   "date": "2026-11-30",
