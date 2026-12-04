@@ -1369,7 +1369,7 @@ def build_ratgeber():
     rfc = lambda d: format_datetime(_dt.datetime.strptime(d, "%Y-%m-%d").replace(hour=8, tzinfo=_dt.timezone.utc))
     pub = rfc(max(a.get("date", RG_DATE) for a in ARTICLES))
     esc = lambda t: t.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
-    items = "".join(f'<item><title>{esc(a["h1"])}</title><link>{DOMAIN}/ratgeber/{a["slug"]}/</link><guid isPermaLink="true">{DOMAIN}/ratgeber/{a["slug"]}/</guid><description>{esc(a["desc"])}</description><category>{esc(a["cat"])}</category><pubDate>{rfc(a.get("date", RG_DATE))}</pubDate></item>\n' for a in ARTICLES)
+    items = "".join(f'<item><title>{esc(a["h1"])}</title><link>{DOMAIN}/ratgeber/{a["slug"]}/</link><guid isPermaLink="true">{DOMAIN}/ratgeber/{a["slug"]}/</guid><description>{esc(a["desc"])}</description><category>{esc(a["cat"])}</category><pubDate>{rfc(a.get("date", RG_DATE))}</pubDate></item>\n' for a in sorted(ARTICLES, key=lambda x: x.get("date", RG_DATE), reverse=True))  # neueste zuerst
     write("ratgeber/feed.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Alpinhost Ratgeber</title><link>{DOMAIN}/ratgeber/</link><atom:link href="{DOMAIN}/ratgeber/feed.xml" rel="self" type="application/rss+xml"/><description>Ratgeber für Eigentümer von Ferienwohnungen in der Schweiz</description><language>de-CH</language><lastBuildDate>{pub}</lastBuildDate>\n{items}</channel></rss>\n')
     json.dump(urls, open("i18n/ratgeber_urls.json", "w"))
     return urls
