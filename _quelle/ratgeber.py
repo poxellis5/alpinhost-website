@@ -29,7 +29,7 @@ ARTICLES = [
 <tbody>
 <tr><td>Verbier (Val de Bagnes)</td><td class="n">762</td><td class="n">54 %</td><td class="n">CHF 401</td><td class="n">CHF 150</td></tr>
 <tr><td>Zermatt</td><td class="n">875</td><td class="n">61 %</td><td class="n">CHF 389</td><td class="n">CHF 253</td></tr>
-<tr><td>Lauterbrunnen, Wengen, Mürren</td><td class="n">535</td><td class="n">65 %</td><td class="n">CHF 343</td><td class="n">CHF 268</td></tr>
+<tr><td><a href="../ferienwohnung-lauterbrunnen-vermieten/">Lauterbrunnen, Wengen, Mürren</a></td><td class="n">535</td><td class="n">65 %</td><td class="n">CHF 343</td><td class="n">CHF 268</td></tr>
 <tr><td>Interlaken</td><td class="n">315</td><td class="n">67 %</td><td class="n">CHF 327</td><td class="n">CHF 251</td></tr>
 <tr><td>Grindelwald</td><td class="n">570</td><td class="n">72 %</td><td class="n">CHF 296</td><td class="n">CHF 206</td></tr>
 <tr><td>St. Moritz</td><td class="n">372</td><td class="n">57 %</td><td class="n">CHF 293</td><td class="n">CHF 149</td></tr>
