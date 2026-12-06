@@ -153,7 +153,7 @@
   try{ SRC=sessionStorage.getItem("ah-src")||""; if(!SRC){
     var us=(new URLSearchParams(location.search).get("utm_source")||"").toLowerCase(),rh="";
     try{ rh=document.referrer?new URL(document.referrer).hostname.replace(/^www\./,""):""; }catch(x){}
-    var KN=[["chatgpt","chatgpt"],["openai","chatgpt"],["perplexity","perplexity"],["gemini","gemini"],["copilot","copilot"],["claude.ai","claude"],["google","google"],["bing","bing"],["duckduckgo","duckduckgo"],["yahoo","yahoo"],["grindelwaldexperiences","grindelwaldexperiences"],["jungfrauflights","jungfrauflights"],["linkedin","linkedin"],["instagram","instagram"],["facebook","facebook"]],h=us+" "+rh;
+    var KN=[["chatgpt","chatgpt"],["openai","chatgpt"],["perplexity","perplexity"],["gemini","gemini"],["copilot","copilot"],["claude.ai","claude"],["google","google"],["bing","bing"],["duckduckgo","duckduckgo"],["yahoo","yahoo"],["grindelwaldexperiences","grindelwaldexperiences"],["jungfrauflights","oberlandflights"],["oberlandflights","oberlandflights"],["linkedin","linkedin"],["instagram","instagram"],["facebook","facebook"]],h=us+" "+rh;
     for(var k=0;k<KN.length;k++) if(h.indexOf(KN[k][0])>=0){ SRC=KN[k][1]; break; }
     if(!SRC) SRC=rh&&rh.indexOf("alpinhost")<0?("ref:"+rh).slice(0,40):(us?("utm:"+us).slice(0,40):"direct");
     sessionStorage.setItem("ah-src",SRC); hit("visit","",{bl:navigator.language||"",r:rh&&rh.indexOf("alpinhost")<0?document.referrer.split(/[?#]/)[0]:""}); } else hit("page"); }catch(x){ SRC=SRC||"direct"; }
