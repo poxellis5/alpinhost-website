@@ -1117,7 +1117,7 @@ ARTICLES = [
 <tr><td>Gebuchte Nächte pro Jahr im Durchschnitt</td><td class="n">236</td><td class="n">–</td></tr>
 <tr><td>Nachtpreis im Durchschnitt</td><td class="n">CHF 343</td><td class="n">CHF 199</td></tr>
 </tbody></table></div>
-<p>Beim Preis liegt das Tal weit vorne. Im <a href="../airbnb-auslastung-schweiz/">Vergleich von 23 Schweizer Orten</a> verlangen nur Verbier und Zermatt im Schnitt mehr pro Nacht. Bei der Auslastung liegt das Tal etwas hinter <a href="../ferienwohnung-grindelwald-vermieten/">Grindelwald</a> mit 72 %.</p>
+<p>Beim Preis liegt das Tal weit vorne. Im <a href="../airbnb-auslastung-schweiz/">Vergleich von 23 Schweizer Orten</a> verlangen nur Verbier und Zermatt im Schnitt mehr pro Nacht. Bei der Auslastung liegt das Tal etwas hinter <a href="../ferienwohnung-grindelwald-vermieten/">Grindelwald</a> mit 71 %.</p>
 
 <h2>Gute und schwache Wohnungen im Vergleich</h2>
 <p>Grosse Chalets mit hohen Preisen ziehen den Durchschnitt nach oben. Aussagekräftiger ist der Median, also der Wert genau in der Mitte: Die Hälfte der Wohnungen liegt darüber, die andere Hälfte darunter.</p>
@@ -1225,7 +1225,7 @@ def _rg_market_article():
     lowest = [r["name"] for r in R if r["occ"] == last["occ"]]
     body = f"""
 <h2>Die Rangliste nach Auslastung</h2>
-<p>Die Tabelle zeigt alle aktiven Airbnb-Inserate pro Ort über 12 Monate, von November 2025 bis Oktober 2026. Auslastung heisst: Anteil der gebuchten Nächte an allen verfügbaren Nächten.</p>
+<p>Die Tabelle zeigt alle aktiven Airbnb-Inserate pro Ort über 12 Monate, von Dezember 2025 bis November 2026. Auslastung heisst: Anteil der gebuchten Nächte an allen verfügbaren Nächten.</p>
 <p class="swipe">Tabelle seitlich wischen →</p>
 <div class="tbl wide"><table>
 <thead><tr><th class="n">Rang</th><th>Ort</th><th class="n">Auslastung</th><td></td><th class="n">Ø Nachtpreis</th><th class="n">Inserate</th></tr></thead>
@@ -1275,7 +1275,7 @@ def _rg_market_article():
              ("Wie hoch ist die durchschnittliche Airbnb-Auslastung in der Schweiz?", "Über alle Inserate in der Schweiz liegt sie bei 59 %. Der durchschnittliche Nachtpreis beträgt CHF 199."),
              ("Wo sind die Nachtpreise am höchsten?", f"In {dear[0]['name']} mit CHF {dear[0]['adr']}, in {dear[1]['name']} mit CHF {dear[1]['adr']} und in {dear[2]['name']} mit CHF {dear[2]['adr']} pro Nacht im Durchschnitt."),
              ("Ist eine hohe Auslastung immer besser?", "Nein. Entscheidend ist der Umsatz, also Auslastung mal Nachtpreis. Ein Ort mit tieferer Auslastung und hohen Preisen kann mehr einbringen als ein gut gebuchter Ort mit tiefen Preisen.")],
-     "sources": [("GuestFavorites: Airbnb-Auslastung nach Ort in der Schweiz, Zeitraum November 2025 bis Oktober 2026", "https://www.guestfavorites.com/airbnb-occupancy-rates-by-city-in-switzerland")],
+     "sources": [("GuestFavorites: Airbnb-Auslastung nach Ort in der Schweiz, Zeitraum Dezember 2025 bis November 2026, aktualisiert am 2. Dezember 2026", "https://www.guestfavorites.com/airbnb-occupancy-rates-by-city-in-switzerland")],
     }
 
 RG_CREDITS.setdefault("luzern-kapellbruecke", {"author": "Leonhard Lenz", "lic": "CC0", "desc": ""})

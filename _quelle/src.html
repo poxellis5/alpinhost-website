@@ -450,7 +450,7 @@ footer .credits{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18
             <input type="radio" name="rooms" id="r4" value="3"><label for="r4">4+ Zimmer</label>
           </div>
         </fieldset>
-        <p style="font-size:14px;color:var(--muted)">Grundlage sind echte Marktdaten pro Ort: durchschnittliche Auslastung und Nachtpreis aller aktiven Airbnb-Inserate der letzten 12 Monate (November 2025 bis Oktober 2026). Der Nachtpreis wird nach Wohnungsgrösse angepasst.</p>
+        <p style="font-size:14px;color:var(--muted)">Grundlage sind echte Marktdaten pro Ort: durchschnittliche Auslastung und Nachtpreis aller aktiven Airbnb-Inserate der letzten 12 Monate (Dezember 2025 bis November 2026). Der Nachtpreis wird nach Wohnungsgrösse angepasst.</p>
       </form>
       <div class="out" aria-live="polite">
         <p class="eyebrow">Geschätzter Mietertrag pro Monat nach Plattformgebühr</p>
@@ -621,30 +621,30 @@ footer .credits{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18
   // Marktdaten pro Ort: Ø Auslastung und Ø Nachtpreis aller aktiven Airbnb-Inserate, Nov 2025 - Okt 2026 (GuestFavorites).
   // Der Ø Nachtpreis liegt über dem Median (grosse Chalets ziehen ihn hoch). 2 Zimmer = ca. 70 % davon, entspricht dem Median. Faktoren nach Grösse (1, 2, 3, 4+ Zimmer).
   var R = {
-    grindelwald:{name:"Grindelwald", n:570, occ:0.72, adr:296},
-    lauterbrunnen:{name:"Wengen, Mürren, Lauterbrunnen", n:535, occ:0.65, adr:343},
-    interlaken:{name:"Interlaken", n:315, occ:0.67, adr:327},
-    thun:{name:"Thun und Thunersee", n:111, occ:0.68, adr:197},
-    gstaad:{name:"Gstaad und Saanenland", n:260, occ:0.61, adr:289},
-    luzern:{name:"Stadt Luzern", n:256, occ:0.76, adr:277},
+    grindelwald:{name:"Grindelwald", n:524, occ:0.71, adr:296},
+    lauterbrunnen:{name:"Wengen, Mürren, Lauterbrunnen", n:453, occ:0.65, adr:343},
+    interlaken:{name:"Interlaken", n:311, occ:0.66, adr:326},
+    thun:{name:"Thun und Thunersee", n:117, occ:0.68, adr:196},
+    gstaad:{name:"Gstaad und Saanenland", n:218, occ:0.61, adr:290},
+    luzern:{name:"Stadt Luzern", n:231, occ:0.76, adr:277},
     vierwaldstaettersee:{name:"Vierwaldstättersee (Weggis, Vitznau, Brunnen)", n:0, occ:0.68, adr:230},
-    engelberg:{name:"Engelberg", n:227, occ:0.61, adr:199},
-    andermatt:{name:"Andermatt", n:244, occ:0.58, adr:229},
-    zermatt:{name:"Zermatt", n:875, occ:0.61, adr:389},
-    verbier:{name:"Verbier", n:762, occ:0.54, adr:401},
-    saasfee:{name:"Saas-Fee", n:737, occ:0.54, adr:272},
-    crans:{name:"Crans-Montana", n:664, occ:0.51, adr:202},
-    stmoritz:{name:"St. Moritz und Engadin", n:372, occ:0.57, adr:293},
-    davos:{name:"Davos und Klosters", n:607, occ:0.54, adr:237},
-    laax:{name:"Laax und Flims", n:257, occ:0.54, adr:228},
-    arosa:{name:"Arosa und Lenzerheide", n:257, occ:0.51, adr:226},
-    zuerich:{name:"Zürich", n:1970, occ:0.67, adr:183},
-    bern:{name:"Bern", n:309, occ:0.66, adr:144},
-    basel:{name:"Basel", n:777, occ:0.63, adr:153},
-    genf:{name:"Genf", n:704, occ:0.68, adr:149},
-    lausanne:{name:"Lausanne", n:387, occ:0.67, adr:128},
-    lugano:{name:"Lugano", n:567, occ:0.64, adr:145},
-    locarno:{name:"Locarno und Ascona", n:270, occ:0.61, adr:161}
+    engelberg:{name:"Engelberg", n:216, occ:0.61, adr:199},
+    andermatt:{name:"Andermatt", n:216, occ:0.58, adr:227},
+    zermatt:{name:"Zermatt", n:865, occ:0.60, adr:389},
+    verbier:{name:"Verbier", n:774, occ:0.55, adr:401},
+    saasfee:{name:"Saas-Fee", n:649, occ:0.53, adr:270},
+    crans:{name:"Crans-Montana", n:655, occ:0.51, adr:202},
+    stmoritz:{name:"St. Moritz und Engadin", n:358, occ:0.57, adr:294},
+    davos:{name:"Davos und Klosters", n:619, occ:0.54, adr:237},
+    laax:{name:"Laax und Flims", n:251, occ:0.54, adr:230},
+    arosa:{name:"Arosa und Lenzerheide", n:262, occ:0.51, adr:227},
+    zuerich:{name:"Zürich", n:1326, occ:0.69, adr:191},
+    bern:{name:"Bern", n:307, occ:0.67, adr:145},
+    basel:{name:"Basel", n:751, occ:0.63, adr:152},
+    genf:{name:"Genf", n:668, occ:0.68, adr:149},
+    lausanne:{name:"Lausanne", n:373, occ:0.68, adr:128},
+    lugano:{name:"Lugano", n:530, occ:0.64, adr:145},
+    locarno:{name:"Locarno und Ascona", n:226, occ:0.61, adr:160}
   };
   var SIZE_ADR = [0.55, 0.7, 0.95, 1.35], SIZE_OCC = [1.04, 1.0, 0.97, 0.92];
   var FEE = 0.155;
