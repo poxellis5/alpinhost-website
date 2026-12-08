@@ -81,14 +81,18 @@
     var pkg=card.querySelector(".choose").dataset.pkg;
     card.addEventListener("click", function(e){ if(e.target.closest("summary,details p")) return; e.preventDefault(); openModal(pkg); });
   });
-  var EP="https://formsubmit.co/ajax/info@alpinhost.ch", WA="https://wa.me/41762758196?text=";
+  // Ramon 8.12.2026: eigener Versand zuerst (Netlify-Funktion), FormSubmit nur noch als Reserve (war ab 7.12. ausgefallen).
+  var EPS=["https://grindelwaldexperiences.ch/.netlify/functions/kontakt","https://formsubmit.co/ajax/info@alpinhost.ch"], WA="https://wa.me/41762758196?text=";
   function fv(id){ return document.getElementById(id).value.trim(); }
   function sendMail(data, msg, btn, waUrl){
     var old=btn.textContent; btn.disabled=true; btn.textContent="Sending …";
     data._template="table"; data._captcha="false"; data.Sprache=document.documentElement.lang; data.Seite=location.pathname;
-    fetch(EP,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify(data)})
+    function post(i){ return fetch(EPS[i],{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify(data)})
       .then(function(r){ return r.json(); })
-      .then(function(j){ if(String(j.success)!=="true") throw new Error("send"); msg.innerHTML='<b>Thank you, we have received your enquiry.</b> We will get back to you the same working day.'; btn.textContent="Sent"; })
+      .then(function(j){ if(String(j.success)!=="true") throw new Error("send"); })
+      .catch(function(e){ if(i+1<EPS.length) return post(i+1); throw e; }); }
+    post(0)
+      .then(function(){ msg.innerHTML='<b>Thank you, we have received your enquiry.</b> We will get back to you the same working day.'; btn.textContent="Sent"; })
       .catch(function(){ btn.disabled=false; btn.textContent=old; msg.innerHTML='Sending did not work. Please <a href="'+waUrl+'" target="_blank" rel="noopener" style="color:var(--lake);font-weight:600">send via WhatsApp</a> or write to <a href="mailto:info@alpinhost.ch?subject='+encodeURIComponent(data._subject)+'&body='+waUrl.split("text=")[1]+'" style="color:var(--lake);font-weight:600">info@alpinhost.ch</a>.'; });
   }
   function openWa(url, msg){
