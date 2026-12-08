@@ -8,7 +8,7 @@ def _src(label, url=None):
 
 ARTICLES = [
 {
- "slug": "ferienwohnung-vermieten-ertrag", "cat": "Vermieten", "mins": 6,
+ "slug": "ferienwohnung-vermieten-ertrag", "cat": "Vermieten", "mins": 6, "date": "2026-11-12", "updated": "2026-12-08", "stand": "Dezember 2026",
  "h1": "Was bringt eine Ferienwohnung in der Schweiz wirklich ein?",
  "title": "Ferienwohnung vermieten: Lohnt es sich? Die Zahlen",
  "desc": "Auslastung und Nachtpreise von Airbnb-Wohnungen in 13 Schweizer Orten, von Zermatt bis Bern. Mit Rechenbeispiel und den Kosten, die oft vergessen gehen.",
@@ -17,48 +17,48 @@ ARTICLES = [
  "photo": ("zermatt-zmutt-matterhorn", "Alte Holzhäuser im Weiler Zmutt oberhalb von Zermatt, dahinter das Matterhorn",
            "Zmutt oberhalb von Zermatt mit dem Matterhorn. Zermatt gehört zu den Orten mit den höchsten Nachtpreisen der Schweiz."),
  "key": ["Im Schweizer Schnitt sind Airbnb-Wohnungen zu 59 % ausgelastet und kosten CHF 199 pro Nacht.",
-         "Grindelwald erreicht 72 % Auslastung, die Stadt Luzern 76 %.",
+         "Grindelwald erreicht 71 % Auslastung, die Stadt Luzern 76 %.",
          "Der Durchschnittspreis täuscht. Grosse Chalets ziehen ihn hoch, eine typische Wohnung liegt deutlich darunter.",
          "Am gleichen Ort sind gute Inserate oft doppelt so viele Nächte gebucht wie schwache."],
  "body": """
 <h2>Die Zahlen pro Ort</h2>
-<p>Die Tabelle zeigt alle aktiven Airbnb-Inserate eines Ortes über 12 Monate, von November 2025 bis Oktober 2026.</p>
+<p>Die Tabelle zeigt alle aktiven Airbnb-Inserate eines Ortes über 12 Monate, von Dezember 2025 bis November 2026.</p>
 <p class="swipe">Tabelle seitlich wischen →</p>
 <div class="tbl wide"><table>
 <thead><tr><th>Ort</th><th class="n">Inserate</th><th class="n">Auslastung</th><th class="n">Ø Nachtpreis</th><th class="n">Typische Wohnung</th></tr></thead>
 <tbody>
-<tr><td>Verbier (Val de Bagnes)</td><td class="n">762</td><td class="n">54 %</td><td class="n">CHF 401</td><td class="n">CHF 150</td></tr>
-<tr><td>Zermatt</td><td class="n">875</td><td class="n">61 %</td><td class="n">CHF 389</td><td class="n">CHF 253</td></tr>
-<tr><td><a href="../ferienwohnung-lauterbrunnen-vermieten/">Lauterbrunnen, Wengen, Mürren</a></td><td class="n">535</td><td class="n">65 %</td><td class="n">CHF 343</td><td class="n">CHF 268</td></tr>
-<tr><td>Interlaken</td><td class="n">315</td><td class="n">67 %</td><td class="n">CHF 327</td><td class="n">CHF 251</td></tr>
-<tr><td>Grindelwald</td><td class="n">570</td><td class="n">72 %</td><td class="n">CHF 296</td><td class="n">CHF 206</td></tr>
-<tr><td>St. Moritz</td><td class="n">372</td><td class="n">57 %</td><td class="n">CHF 293</td><td class="n">CHF 149</td></tr>
-<tr><td>Stadt Luzern</td><td class="n">256</td><td class="n">76 %</td><td class="n">CHF 277</td><td class="n">CHF 219</td></tr>
-<tr><td>Davos</td><td class="n">607</td><td class="n">54 %</td><td class="n">CHF 237</td><td class="n">CHF 117</td></tr>
-<tr><td>Engelberg</td><td class="n">227</td><td class="n">61 %</td><td class="n">CHF 199</td><td class="n">CHF 150</td></tr>
-<tr><td>Zürich</td><td class="n">1'970</td><td class="n">67 %</td><td class="n">CHF 183</td><td class="n">CHF 124</td></tr>
-<tr><td>Genf</td><td class="n">704</td><td class="n">68 %</td><td class="n">CHF 149</td><td class="n">CHF 110</td></tr>
-<tr><td>Lugano</td><td class="n">567</td><td class="n">64 %</td><td class="n">CHF 145</td><td class="n">CHF 112</td></tr>
-<tr><td>Bern</td><td class="n">309</td><td class="n">66 %</td><td class="n">CHF 144</td><td class="n">CHF 117</td></tr>
+<tr><td>Verbier (Val de Bagnes)</td><td class="n">774</td><td class="n">55 %</td><td class="n">CHF 401</td><td class="n">CHF 150</td></tr>
+<tr><td>Zermatt</td><td class="n">865</td><td class="n">60 %</td><td class="n">CHF 389</td><td class="n">CHF 256</td></tr>
+<tr><td><a href="../ferienwohnung-lauterbrunnen-vermieten/">Lauterbrunnen, Wengen, Mürren</a></td><td class="n">453</td><td class="n">65 %</td><td class="n">CHF 343</td><td class="n">CHF 260</td></tr>
+<tr><td>Interlaken</td><td class="n">311</td><td class="n">66 %</td><td class="n">CHF 326</td><td class="n">CHF 251</td></tr>
+<tr><td>Grindelwald</td><td class="n">524</td><td class="n">71 %</td><td class="n">CHF 296</td><td class="n">CHF 207</td></tr>
+<tr><td>St. Moritz</td><td class="n">358</td><td class="n">57 %</td><td class="n">CHF 294</td><td class="n">CHF 149</td></tr>
+<tr><td>Stadt Luzern</td><td class="n">231</td><td class="n">76 %</td><td class="n">CHF 277</td><td class="n">CHF 219</td></tr>
+<tr><td>Davos</td><td class="n">619</td><td class="n">54 %</td><td class="n">CHF 237</td><td class="n">CHF 117</td></tr>
+<tr><td>Engelberg</td><td class="n">216</td><td class="n">61 %</td><td class="n">CHF 199</td><td class="n">CHF 151</td></tr>
+<tr><td>Zürich</td><td class="n">1'940</td><td class="n">67 %</td><td class="n">CHF 184</td><td class="n">CHF 125</td></tr>
+<tr><td>Genf</td><td class="n">668</td><td class="n">68 %</td><td class="n">CHF 149</td><td class="n">CHF 112</td></tr>
+<tr><td>Lugano</td><td class="n">530</td><td class="n">64 %</td><td class="n">CHF 145</td><td class="n">CHF 113</td></tr>
+<tr><td>Bern</td><td class="n">307</td><td class="n">67 %</td><td class="n">CHF 145</td><td class="n">CHF 119</td></tr>
 </tbody></table></div>
-<p>«Typische Wohnung» ist der Median: Die Hälfte der Inserate am Ort verlangt mehr, die andere Hälfte weniger. In der ganzen Schweiz liegt die <a href="../airbnb-auslastung-schweiz/">Auslastung</a> bei 59 % und der Durchschnittspreis bei CHF 199, gerechnet über 36'276 Inserate.</p>
+<p>«Typische Wohnung» ist der Median: Die Hälfte der Inserate am Ort verlangt mehr, die andere Hälfte weniger. In der ganzen Schweiz liegt die <a href="../airbnb-auslastung-schweiz/">Auslastung</a> bei 59 % und der Durchschnittspreis bei CHF 199, gerechnet über 34'016 Inserate.</p>
 
 <h2>Warum der Durchschnitt täuscht</h2>
-<p><a href="../ferienwohnung-grindelwald-vermieten/">In Grindelwald</a> kostet eine Nacht im Durchschnitt CHF 296. Die typische Wohnung verlangt aber nur CHF 206. Der Grund sind grosse Chalets für acht oder zehn Personen, die den Durchschnitt nach oben ziehen. In Verbier ist der Abstand noch grösser: CHF 401 im Durchschnitt, CHF 150 im Median.</p>
+<p><a href="../ferienwohnung-grindelwald-vermieten/">In Grindelwald</a> kostet eine Nacht im Durchschnitt CHF 296. Die typische Wohnung verlangt aber nur CHF 207. Der Grund sind grosse Chalets für acht oder zehn Personen, die den Durchschnitt nach oben ziehen. In Verbier ist der Abstand noch grösser: CHF 401 im Durchschnitt, CHF 150 im Median.</p>
 <p>Wer eine 2-Zimmer-Wohnung besitzt, sollte deshalb mit dem Median rechnen und nicht mit dem Durchschnitt.</p>
 
 <h2>Der Ort entscheidet nicht allein</h2>
-<p>Am gleichen Ort liegen die Ergebnisse weit auseinander. In Grindelwald ist das schwächste Viertel der Inserate höchstens zu 38 % ausgelastet. Das stärkste Viertel erreicht 81 % und mehr. In Zermatt liegen die gleichen Werte bei 31 % und 75 %.</p>
+<p>Am gleichen Ort liegen die Ergebnisse weit auseinander. In Grindelwald ist das schwächste Viertel der Inserate höchstens zu 39 % ausgelastet. Das stärkste Viertel erreicht 81 % und mehr. In Zermatt liegen die gleichen Werte bei 31 % und 75 %.</p>
 <p>Den Unterschied machen Dinge, die Sie beeinflussen können: Fotos, Preise, die sich der Nachfrage anpassen, schnelle Antworten und gute Bewertungen.</p>
 
 <h2>Rechenbeispiel: 2-Zimmer-Wohnung in Grindelwald</h2>
 <div class="tbl"><table>
 <tbody>
-<tr><td>Nachtpreis im Jahresschnitt</td><td class="n">CHF 205</td></tr>
-<tr><td>Auslastung 72 %, gebuchte Nächte</td><td class="n">263</td></tr>
-<tr><td>Umsatz pro Jahr</td><td class="n">CHF 53'915</td></tr>
-<tr><td><a href="../airbnb-oder-booking/">Plattformgebühr</a> 15,5 %</td><td class="n">− CHF 8'357</td></tr>
-<tr><td><b>Bleibt nach Plattformgebühr</b></td><td class="n"><b>CHF 45'558</b></td></tr>
+<tr><td>Nachtpreis (Median)</td><td class="n">CHF 207</td></tr>
+<tr><td>Auslastung 71 %, gebuchte Nächte</td><td class="n">259</td></tr>
+<tr><td>Umsatz pro Jahr</td><td class="n">CHF 53'613</td></tr>
+<tr><td><a href="../airbnb-oder-booking/">Plattformgebühr</a> 15,5 %</td><td class="n">− CHF 8'310</td></tr>
+<tr><td><b>Bleibt nach Plattformgebühr</b></td><td class="n"><b>CHF 45'303</b></td></tr>
 </tbody></table></div>
 <p>Wer selbst vermietet, behält diesen Betrag und macht die Arbeit selbst. Mit einer Verwaltung geht davon die Provision ab, dafür sind Inserat, Gäste, Reinigung und Kontrolle organisiert. Die Reinigung deckt die Reinigungsgebühr, die der Gast zusätzlich bezahlt.</p>
 
@@ -75,10 +75,10 @@ ARTICLES = [
 <h2>So schätzen Sie Ihre eigene Wohnung ein</h2>
 <p>Unser <a href="../../#rechner">Ertragsrechner</a> rechnet mit den Marktdaten von 24 Orten und passt den Nachtpreis der Wohnungsgrösse an. Für eine genaue Zahl schauen wir uns Ihre Wohnung kostenlos an. Eine Ertragsgarantie geben wir nicht, weil sie niemand seriös geben kann.</p>
 """,
- "faq": [("Wie hoch ist die Auslastung von Airbnb-Wohnungen in der Schweiz?", "Im Durchschnitt 59 %, gerechnet über alle aktiven Inserate von November 2025 bis Oktober 2026. In Grindelwald sind es 72 %, in der Stadt Luzern 76 %, in Davos 54 %."),
-         ("Wie viele Nächte ist eine Ferienwohnung in Grindelwald pro Jahr gebucht?", "Bei der durchschnittlichen Auslastung von 72 % sind es rund 263 Nächte. Das schwächste Viertel der Inserate erreicht höchstens 38 %, das stärkste Viertel mindestens 81 %."),
-         ("Mit welchem Nachtpreis soll ich rechnen?", "Mit dem Median Ihres Ortes, nicht mit dem Durchschnitt. Grosse Chalets ziehen den Durchschnitt hoch. In Grindelwald liegt der Median bei CHF 206, der Durchschnitt bei CHF 296.")],
- "sources": [("GuestFavorites: Airbnb-Auslastung nach Ort in der Schweiz, Stand November 2026", "https://www.guestfavorites.com/airbnb-occupancy-rates-by-city-in-switzerland"),
+ "faq": [("Wie hoch ist die Auslastung von Airbnb-Wohnungen in der Schweiz?", "Im Durchschnitt 59 %, gerechnet über alle aktiven Inserate von Dezember 2025 bis November 2026. In Grindelwald sind es 71 %, in der Stadt Luzern 76 %, in Davos 54 %."),
+         ("Wie viele Nächte ist eine Ferienwohnung in Grindelwald pro Jahr gebucht?", "Bei der durchschnittlichen Auslastung von 71 % sind es rund 259 Nächte. Das schwächste Viertel der Inserate erreicht höchstens 39 %, das stärkste Viertel mindestens 81 %."),
+         ("Mit welchem Nachtpreis soll ich rechnen?", "Mit dem Median Ihres Ortes, nicht mit dem Durchschnitt. Grosse Chalets ziehen den Durchschnitt hoch. In Grindelwald liegt der Median bei CHF 207, der Durchschnitt bei CHF 296.")],
+ "sources": [("GuestFavorites: Airbnb-Auslastung nach Ort in der Schweiz, aktualisiert 2. Dezember 2026", "https://www.guestfavorites.com/airbnb-occupancy-rates-by-city-in-switzerland"),
              ("Airbnb Hilfe-Center: Servicegebühren", "https://www.airbnb.ch/help/article/1857")],
 },
 {
@@ -143,7 +143,7 @@ ARTICLES = [
              ("Airbnb: Tourismusabgaben, Mitteilung vom 8. Juli 2025", "https://news.airbnb.com/de/airbnb-zieht-tourismusabgaben-automatisch-ein-jetzt-auch-im-kanton-st-gallen/")],
 },
 {
- "slug": "selbst-vermieten-oder-verwaltung", "cat": "Vermieten", "mins": 5,
+ "slug": "selbst-vermieten-oder-verwaltung", "cat": "Vermieten", "mins": 5, "date": "2026-11-12", "updated": "2026-12-08", "stand": "Dezember 2026",
  "h1": "Selbst vermieten oder eine Verwaltung beauftragen?",
  "title": "Selbst vermieten oder Airbnb-Verwaltung? Die Kosten",
  "desc": "Was bei jeder Buchung anfällt, was eine Verwaltung kostet und wann sich welcher Weg lohnt. Mit sieben Fragen, die Sie jeder Verwaltung stellen sollten.",
@@ -169,12 +169,12 @@ ARTICLES = [
 <p>Dazu kommt die Arbeit im Hintergrund: Preise an Saison und Nachfrage anpassen, Kalender pflegen, Inserat und Fotos aktuell halten.</p>
 
 <h2>Der Aufwand, ehrlich gerechnet</h2>
-<p>Nehmen wir eine <a href="../ferienwohnung-grindelwald-vermieten/">Wohnung in Grindelwald</a> mit der <a href="../airbnb-auslastung-schweiz/">durchschnittlichen Auslastung</a> von 72 %. Das sind 263 gebuchte Nächte pro Jahr. Bleiben die Gäste im Schnitt drei Nächte, ergibt das rund 88 Gästewechsel. Die drei Nächte sind eine Annahme, in den Bergen sind kurze Aufenthalte häufig.</p>
-<p>88 Wechsel heissen 88 Reinigungen und 88 Anreisen, verteilt über das ganze Jahr, auch an Weihnachten und in Ihren eigenen Ferien.</p>
+<p>Nehmen wir eine <a href="../ferienwohnung-grindelwald-vermieten/">Wohnung in Grindelwald</a> mit der <a href="../airbnb-auslastung-schweiz/">durchschnittlichen Auslastung</a> von 71 %. Das sind 259 gebuchte Nächte pro Jahr. Bleiben die Gäste im Schnitt drei Nächte, ergibt das rund 86 Gästewechsel. Die drei Nächte sind eine Annahme, in den Bergen sind kurze Aufenthalte häufig.</p>
+<p>86 Wechsel heissen 86 Reinigungen und 86 Anreisen, verteilt über das ganze Jahr, auch an Weihnachten und in Ihren eigenen Ferien.</p>
 
 <h2>Was eine Verwaltung kostet</h2>
 <p>Marktüblich sind in der Schweiz 15 bis 25 Prozent. Die Zahl allein sagt wenig. Fragen Sie immer nach der Berechnungsgrundlage: Wird der Prozentsatz vor oder nach Abzug der <a href="../airbnb-oder-booking/">Plattformgebühr</a> gerechnet? Zählt die Reinigungsgebühr dazu?</p>
-<p>Ein Beispiel: Nach der Plattformgebühr bleiben in Grindelwald <a href="../ferienwohnung-vermieten-ertrag/">rund CHF 45'558 pro Jahr</a>. Davon geht bei einer Verwaltung die Provision ab. Dafür sind Reinigung, Wäsche, Anreise und Kontrolle organisiert. Was das bei Ihrer Wohnung ausmacht, rechnen wir Ihnen in der kostenlosen Prüfung aus.</p>
+<p>Ein Beispiel: Nach der Plattformgebühr bleiben in Grindelwald <a href="../ferienwohnung-vermieten-ertrag/">rund CHF 45'303 pro Jahr</a>. Davon geht bei einer Verwaltung die Provision ab. Dafür sind Reinigung, Wäsche, Anreise und Kontrolle organisiert. Was das bei Ihrer Wohnung ausmacht, rechnen wir Ihnen in der kostenlosen Prüfung aus.</p>
 
 <h2>Wann sich selbst vermieten lohnt</h2>
 <ul>
@@ -206,7 +206,7 @@ ARTICLES = [
 """,
  "faq": [("Was kostet eine Airbnb-Verwaltung in der Schweiz?", "Marktüblich sind 15 bis 25 Prozent. Wichtig ist die Berechnungsgrundlage. Bei Alpinhost erhalten Sie Ihr Angebot nach der kostenlosen Prüfung Ihrer Wohnung. Es gibt keine Einrichtungsgebühr und keine Kosten bei Leerstand."),
          ("Wem gehört das Inserat, wenn eine Verwaltung es führt?", "Das ist je nach Anbieter verschieden. Fragen Sie vor Vertragsabschluss danach. Bei Alpinhost bleiben Inserate und Konten beim Eigentümer.")],
- "sources": [("GuestFavorites: Airbnb-Auslastung in Grindelwald, Stand November 2026", "https://www.guestfavorites.com/airbnb-occupancy-rates-by-city-in-switzerland"),
+ "sources": [("GuestFavorites: Airbnb-Auslastung in Grindelwald, aktualisiert 2. Dezember 2026", "https://www.guestfavorites.com/airbnb-occupancy-rates-in-grindelwald-switzerland"),
              ("Alpinhost: Konditionen", "https://alpinhost.ch/#preise")],
 },
 {
