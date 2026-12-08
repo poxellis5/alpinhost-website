@@ -202,9 +202,9 @@ ARTICLES = [
 <li>Wie lange ist die Kündigungsfrist?</li>
 <li>Was steht im Monatsbericht?</li>
 </ol>
-<p>Unsere Antworten: Es gibt keine Einrichtungsgebühr und keine Kosten bei Leerstand. Die Konten bleiben Ihre, die Plattform zahlt direkt an Sie aus, und die Kündigungsfrist beträgt 3 Monate. <a href="../../#preise">Alle Konditionen</a></p>
+<p>Unsere Antwort: Die Konten bleiben Ihre, und die Plattform zahlt direkt an Sie aus. <a href="../../#preise">Alle Konditionen</a></p>
 """,
- "faq": [("Was kostet eine Airbnb-Verwaltung in der Schweiz?", "Marktüblich sind 15 bis 25 Prozent. Wichtig ist die Berechnungsgrundlage. Bei Alpinhost erhalten Sie Ihr Angebot nach der kostenlosen Prüfung Ihrer Wohnung. Es gibt keine Einrichtungsgebühr und keine Kosten bei Leerstand."),
+ "faq": [("Was kostet eine Airbnb-Verwaltung in der Schweiz?", "Marktüblich sind 15 bis 25 Prozent. Wichtig ist die Berechnungsgrundlage. Bei Alpinhost erhalten Sie Ihr Angebot nach der kostenlosen Prüfung Ihrer Wohnung."),
          ("Wem gehört das Inserat, wenn eine Verwaltung es führt?", "Das ist je nach Anbieter verschieden. Fragen Sie vor Vertragsabschluss danach. Bei Alpinhost bleiben Inserate und Konten beim Eigentümer.")],
  "sources": [("GuestFavorites: Airbnb-Auslastung in Grindelwald, aktualisiert 2. Dezember 2026", "https://www.guestfavorites.com/airbnb-occupancy-rates-in-grindelwald-switzerland"),
              ("Alpinhost: Konditionen", "https://alpinhost.ch/#preise")],

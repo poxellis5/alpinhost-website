@@ -117,3 +117,33 @@ en: It depends on the location, size and package. You receive your personal offe
 fr: Cela dépend du lieu, de la taille et de la formule. Vous recevez votre offre personnelle après l’évaluation gratuite de votre appartement. Il n’y a pas de frais d’installation, et si l’appartement n’est pas loué, vous ne payez rien.
 it: Dipende da luogo, dimensioni e pacchetto. Ricevete la vostra offerta personale dopo la valutazione gratuita dell’appartamento. Non c’è alcuna tassa di attivazione e, se l’appartamento resta libero, non pagate nulla.
 es: Depende de la ubicación, el tamaño y el paquete. Recibe su oferta personal tras la evaluación gratuita de su apartamento. No hay cuota de alta y, si el apartamento está vacío, no paga nada.
+
+de: Das hängt von Ort, Grösse und Paket ab. Ihr persönliches Angebot erhalten Sie nach der kostenlosen Prüfung Ihrer Wohnung.
+en: It depends on the location, size and package. You receive your personal offer after the free assessment of your apartment.
+fr: Cela dépend du lieu, de la taille et de la formule. Vous recevez votre offre personnelle après l’évaluation gratuite de votre appartement.
+it: Dipende da luogo, dimensioni e pacchetto. Ricevete la vostra offerta personale dopo la valutazione gratuita dell’appartamento.
+es: Depende de la ubicación, el tamaño y el paquete. Recibe su oferta personal tras la evaluación gratuita de su apartamento.
+
+de: Ihr Angebot erhalten Sie nach der kostenlosen Prüfung.
+en: You receive your offer after the free assessment.
+fr: Vous recevez votre offre après l’évaluation gratuite.
+it: Ricevete la vostra offerta dopo la valutazione gratuita.
+es: Recibe su oferta tras la evaluación gratuita.
+
+de: Wohnung in Bern oder Thun auf Airbnb und Booking.com vermieten lassen. Inserat, Preise, Gäste, Reinigung und Abrechnung.
+en: Let your apartment in Bern or Thun on Airbnb and Booking.com. Listing, pricing, guests, cleaning and statements.
+fr: Faites louer votre appartement à Berne ou Thoune sur Airbnb et Booking.com. Annonce, prix, hôtes, ménage et décompte.
+it: Fate affittare il vostro appartamento a Berna o Thun su Airbnb e Booking.com. Annuncio, prezzi, ospiti, pulizia e rendiconto.
+es: Alquile su apartamento en Berna o Thun en Airbnb y Booking.com. Anuncio, precios, huéspedes, limpieza y liquidación.
+
+de: Wir vermieten und betreuen Ihre Ferienwohnung in Grindelwald auf Airbnb und Booking.com. Vor Ort im Dorf.
+en: We let and manage your holiday apartment in Grindelwald on Airbnb and Booking.com. On site in the village.
+fr: Nous louons et gérons votre appartement de vacances à Grindelwald sur Airbnb et Booking.com. Sur place au village.
+it: Affittiamo e gestiamo il vostro appartamento di vacanza a Grindelwald su Airbnb e Booking.com. Sul posto in paese.
+es: Alquilamos y gestionamos su apartamento vacacional en Grindelwald en Airbnb y Booking.com. Presentes en el pueblo.
+
+de: Ferienwohnung in Interlaken, Wilderswil oder am Brienzersee professionell vermieten. Airbnb und Booking.com, Reinigung, Gäste.
+en: Let your holiday apartment in Interlaken, Wilderswil or on Lake Brienz professionally. Airbnb and Booking.com, cleaning, guests.
+fr: Location pro de votre appartement à Interlaken, Wilderswil ou au lac de Brienz. Airbnb et Booking.com, ménage, hôtes.
+it: Affitto professionale del vostro appartamento a Interlaken, Wilderswil o sul lago di Brienz. Airbnb e Booking.com, pulizia, ospiti.
+es: Alquile de forma profesional su apartamento en Interlaken, Wilderswil o junto al lago de Brienz. Airbnb y Booking.com, limpieza, huéspedes.
