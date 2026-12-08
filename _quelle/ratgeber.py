@@ -30,7 +30,7 @@ ARTICLES = [
 <tr><td>Verbier (Val de Bagnes)</td><td class="n">774</td><td class="n">55 %</td><td class="n">CHF 401</td><td class="n">CHF 150</td></tr>
 <tr><td>Zermatt</td><td class="n">865</td><td class="n">60 %</td><td class="n">CHF 389</td><td class="n">CHF 256</td></tr>
 <tr><td><a href="../ferienwohnung-lauterbrunnen-vermieten/">Lauterbrunnen, Wengen, Mürren</a></td><td class="n">453</td><td class="n">65 %</td><td class="n">CHF 343</td><td class="n">CHF 260</td></tr>
-<tr><td>Interlaken</td><td class="n">311</td><td class="n">66 %</td><td class="n">CHF 326</td><td class="n">CHF 251</td></tr>
+<tr><td><a href="../ferienwohnung-interlaken-vermieten/">Interlaken</a></td><td class="n">311</td><td class="n">66 %</td><td class="n">CHF 326</td><td class="n">CHF 251</td></tr>
 <tr><td>Grindelwald</td><td class="n">524</td><td class="n">71 %</td><td class="n">CHF 296</td><td class="n">CHF 207</td></tr>
 <tr><td>St. Moritz</td><td class="n">358</td><td class="n">57 %</td><td class="n">CHF 294</td><td class="n">CHF 149</td></tr>
 <tr><td>Stadt Luzern</td><td class="n">231</td><td class="n">76 %</td><td class="n">CHF 277</td><td class="n">CHF 219</td></tr>
@@ -1191,6 +1191,129 @@ ARTICLES = [
              ("Jungfrau Region Tourismus: Getting to the Jungfrau Region (Anreise Wengen und Mürren)", "https://jungfrauregion.swiss/en/destination/arrival.html"),
              ("Jungfraubahnen: Parkhaus Lauterbrunnen", "https://www.jungfrau.ch/de-ch/anreise-bahnhoefe-parking/parkieren/parkhaus-lauterbrunnen/")],
 },
+{
+ "slug": "ferienwohnung-interlaken-vermieten", "cat": "Vermieten", "mins": 6, "date": "2026-12-08", "stand": "Dezember 2026",
+ "h1": "Ferienwohnung in Interlaken vermieten: Auslastung, Preise und Gäste in Zahlen",
+ "title": "Ferienwohnung Interlaken vermieten: die Zahlen",
+ "desc": "Ferienwohnung in Interlaken vermieten: 66 % Auslastung, CHF 326 pro Nacht, 311 Inserate. Saison, Herkunft der Gäste, Mindestaufenthalt, Rechenbeispiel.",
+ "teaser": "Auslastung, Nachtpreise, Saison und Herkunft der Gäste in Interlaken, mit Rechenbeispiel und Tipps zum Mindestaufenthalt.",
+ "lead": "Eine Ferienwohnung in Interlaken ist im Schnitt an 66 % aller buchbaren Nächte belegt, zu durchschnittlich CHF 326 pro Nacht. Damit liegt Interlaken klar über dem Schweizer Schnitt. Weil viele Gäste nur kurz bleiben und von hier aus die ganze Jungfrau Region besuchen, entscheiden Mindestaufenthalt und Wechsel mehr über den Ertrag als anderswo.",
+ "photo": ("interlaken-harder-kulm", "Blick vom Harder Kulm auf Interlaken mit der Aare, rechts der Thunersee, dahinter bewaldete Berge unter Wolken",
+           "Interlaken vom Harder Kulm aus, rechts der Thunersee. In Interlaken sind 311 Unterkünfte auf Airbnb inseriert."),
+ "key": ["Airbnb-Wohnungen in Interlaken sind im Schnitt zu 66 % ausgelastet, der Schweizer Schnitt liegt bei 59 %.",
+         "Der durchschnittliche Nachtpreis beträgt CHF 326, die Hälfte der Inserate verlangt weniger als CHF 251.",
+         "Hotelgäste bleiben in Interlaken im Schnitt nur 2,1 Nächte. Der Mindestaufenthalt ist darum eine der wichtigsten Einstellungen.",
+         "In den Hotels kamen 2025 am meisten Logiernächte aus den USA und der Schweiz, danach folgen Korea, Indien und China."],
+ "body": """
+<h2>Die Marktzahlen auf einen Blick</h2>
+<p>Die Zahlen gelten für alle aktiven Airbnb-Inserate in Interlaken über zwölf Monate, von Dezember 2025 bis November 2026. Auslastung heisst: Anteil der gebuchten Nächte an allen Nächten, an denen die Wohnung buchbar war.</p>
+<div class="tbl"><table>
+<thead><tr><th>Kennzahl</th><th class="n">Interlaken</th><th class="n">Schweiz</th></tr></thead>
+<tbody>
+<tr><td>Aktive Inserate</td><td class="n">311</td><td class="n">34'016</td></tr>
+<tr><td>Auslastung im Durchschnitt</td><td class="n">66 %</td><td class="n">59 %</td></tr>
+<tr><td>Gebuchte Nächte pro Jahr im Durchschnitt</td><td class="n">rund 242</td><td class="n">–</td></tr>
+<tr><td>Nachtpreis im Durchschnitt</td><td class="n">CHF 326</td><td class="n">CHF 199</td></tr>
+<tr><td>Umsatz pro Jahr im Durchschnitt</td><td class="n">CHF 78'858</td><td class="n">–</td></tr>
+</tbody></table></div>
+
+<h2>Interlaken im Vergleich mit der Jungfrau Region</h2>
+<p>Interlaken hat weniger Inserate als die Orte im Tal dahinter, liegt bei Auslastung und Preis aber dazwischen.</p>
+<div class="tbl"><table>
+<thead><tr><th>Ort</th><th class="n">Inserate</th><th class="n">Auslastung</th><th class="n">Ø Nachtpreis</th></tr></thead>
+<tbody>
+<tr><td><a href="../ferienwohnung-grindelwald-vermieten/">Grindelwald</a></td><td class="n">524</td><td class="n">71 %</td><td class="n">CHF 296</td></tr>
+<tr><td>Interlaken</td><td class="n">311</td><td class="n">66 %</td><td class="n">CHF 326</td></tr>
+<tr><td><a href="../ferienwohnung-lauterbrunnen-vermieten/">Lauterbrunnen, Wengen, Mürren</a></td><td class="n">453</td><td class="n">65 %</td><td class="n">CHF 343</td></tr>
+<tr><td>Schweiz</td><td class="n">34'016</td><td class="n">59 %</td><td class="n">CHF 199</td></tr>
+</tbody></table></div>
+<p>Alle 23 Orte stehen im <a href="../airbnb-auslastung-schweiz/">Vergleich der Airbnb-Auslastung in der Schweiz</a>.</p>
+
+<h2>Gute und schwache Wohnungen im Vergleich</h2>
+<p>Grosse Wohnungen mit hohen Preisen ziehen den Durchschnitt nach oben. Aussagekräftiger ist der Median, also der Wert genau in der Mitte: Die Hälfte der Wohnungen liegt darüber, die andere Hälfte darunter.</p>
+<div class="tbl"><table>
+<thead><tr><th>Gruppe</th><th class="n">Auslastung</th><th class="n">Nachtpreis</th><th class="n">Umsatz pro Jahr</th></tr></thead>
+<tbody>
+<tr><td>Beste 10 %</td><td class="n">89 %</td><td class="n">CHF 488</td><td class="n">CHF 111'860</td></tr>
+<tr><td>Beste 25 %</td><td class="n">78 %</td><td class="n">CHF 360</td><td class="n">CHF 83'264</td></tr>
+<tr><td>Median</td><td class="n">60 %</td><td class="n">CHF 251</td><td class="n">CHF 51'977</td></tr>
+<tr><td>Schwächste 25 %</td><td class="n">34 %</td><td class="n">CHF 135</td><td class="n">CHF 25'857</td></tr>
+</tbody></table></div>
+<p>Die Werte jeder Spalte sind einzeln ermittelt. Eine Wohnung mit 89 % Auslastung hat also nicht automatisch auch einen Nachtpreis von CHF 488. Klar ist trotzdem: Das beste Viertel setzt mehr als dreimal so viel um wie das schwächste. Gerade bei der Auslastung ist die Spanne in Interlaken gross, von 34 % im schwächsten Viertel bis 78 % im besten.</p>
+
+<h2>Rechenbeispiel: Was 6 Prozentpunkte Auslastung ausmachen</h2>
+<p><em>Beispiel</em> mit einer Wohnung zum Median-Preis von CHF 251 pro Nacht:</p>
+<div class="tbl"><table>
+<thead><tr><th></th><th class="n">Median 60 %</th><th class="n">Durchschnitt 66 %</th></tr></thead>
+<tbody>
+<tr><td>Gebuchte Nächte pro Jahr</td><td class="n">219</td><td class="n">241</td></tr>
+<tr><td>Nachtpreis</td><td class="n">CHF 251</td><td class="n">CHF 251</td></tr>
+<tr><td>Umsatz pro Jahr</td><td class="n">CHF 54'969</td><td class="n">CHF 60'491</td></tr>
+</tbody></table></div>
+<p>22 Nächte mehr bringen beim gleichen Preis CHF 5'522 mehr Umsatz im Jahr. Davon gehen noch Plattformgebühr, Reinigung und allenfalls die Verwaltung ab. Wie viel am Schluss bleibt, zeigt der Artikel <a href="../ferienwohnung-vermieten-ertrag/">Was bringt eine Ferienwohnung ein</a>. Für Ihre eigene Wohnung rechnet der <a href="../../#rechner">Ertragsrechner</a> mit den Zahlen von Interlaken.</p>
+
+<h2>Kurze Aufenthalte: Der Mindestaufenthalt entscheidet</h2>
+<p>Interlaken ist für viele Gäste der Ausgangspunkt für Ausflüge in die ganze Region. Entsprechend kurz sind die Aufenthalte: Hotelgäste blieben 2025 im Schnitt 2,1 Nächte. In Schweizer Ferienwohnungen dauert ein Aufenthalt im Schnitt 5,9 Nächte. Eine Wohnung in Interlaken bewegt sich irgendwo dazwischen, je nachdem, welche Gäste sie anspricht.</p>
+<p>Das hat zwei Folgen. Ein langer Mindestaufenthalt von fünf oder sieben Nächten schliesst viele Anfragen aus. Ein sehr kurzer Mindestaufenthalt bringt dafür mehr Wechsel, und jeder Wechsel kostet Reinigung und Wäsche. So finden Sie das richtige Mass:</p>
+<ul>
+<li><strong>Nach Saison staffeln:</strong> In der Hochsaison zwei bis drei Nächte, in schwachen Monaten auch eine Nacht zulassen.</li>
+<li><strong>Lücken füllen:</strong> Kurze freie Lücken zwischen zwei Buchungen mit einem tieferen Mindestaufenthalt freigeben.</li>
+<li><strong>Reinigung mitrechnen:</strong> Bei vielen kurzen Aufenthalten muss die Reinigungsgebühr die Kosten pro Wechsel decken. Wie viel ein Wechsel kostet, steht im Artikel <a href="../ferienwohnung-reinigung-waesche/">Reinigung und Wäsche organisieren</a>.</li>
+<li><strong>Ankunft einfach machen:</strong> Wer nur zwei Nächte bleibt, will keine Stunde auf den Schlüssel warten. Ein <a href="../self-check-in-ferienwohnung/">Self-Check-in</a> spart Zeit auf beiden Seiten.</li>
+</ul>
+
+<h2>Saison: Spätsommer stark, Januar und März schwach</h2>
+<p>Bei den Airbnb-Wohnungen sind August und September am stärksten gebucht, Januar und März am schwächsten. Die Hotels zeigen ein ähnliches Bild, mit der Spitze etwas früher im Juli:</p>
+<div class="tbl"><table>
+<thead><tr><th>Hotels Bödeli, Logiernächte 2025</th><th class="n">Logiernächte</th></tr></thead>
+<tbody>
+<tr><td>Juli (stärkster Monat)</td><td class="n">149'016</td></tr>
+<tr><td>August</td><td class="n">144'058</td></tr>
+<tr><td>Juni</td><td class="n">132'391</td></tr>
+<tr><td>Januar</td><td class="n">60'298</td></tr>
+<tr><td>Februar (schwächster Monat)</td><td class="n">55'992</td></tr>
+<tr><td>Ganzes Jahr</td><td class="n">1'195'384</td></tr>
+</tbody></table></div>
+<p>Die Hotelzahlen umfassen Interlaken, Matten, Unterseen, Wilderswil, Gsteigwiler und Saxeten. Von Januar bis Oktober 2026 lagen sie mit 1'053'031 Logiernächten fast genau auf dem Vorjahr (−0,3 %). Im Juli übernachteten 2025 mehr als zweieinhalbmal so viele Hotelgäste wie im Februar. Wer im Winter vermietet, sollte die Preise anpassen und die Wohnung gut vorbereiten. Tipps dazu stehen im Artikel <a href="../ferienwohnung-winter-vermieten/">Ferienwohnung im Winter vermieten</a>.</p>
+
+<h2>Woher die Gäste kommen</h2>
+<p>Für Ferienwohnungen veröffentlicht Interlaken keine Zahlen nach Herkunft. Die Hotels zeigen aber, wer in Interlaken übernachtet. 2025 kamen die meisten Logiernächte aus diesen Ländern:</p>
+<div class="tbl"><table>
+<thead><tr><th>Herkunft (Hotels Bödeli)</th><th class="n">Logiernächte 2025</th><th class="n">Anteil</th></tr></thead>
+<tbody>
+<tr><td>USA</td><td class="n">186'504</td><td class="n">15,6 %</td></tr>
+<tr><td>Schweiz</td><td class="n">178'859</td><td class="n">15,0 %</td></tr>
+<tr><td>Korea</td><td class="n">84'505</td><td class="n">7,1 %</td></tr>
+<tr><td>Indien</td><td class="n">80'843</td><td class="n">6,8 %</td></tr>
+<tr><td>China mit Hongkong</td><td class="n">72'140</td><td class="n">6,0 %</td></tr>
+<tr><td>Golfstaaten</td><td class="n">62'861</td><td class="n">5,3 %</td></tr>
+</tbody></table></div>
+<p>Rund 85 % der Hotelnächte stammen also nicht von Schweizer Gästen. Für Ihr Inserat heisst das: Titel, Beschreibung, Hausregeln und Anreise-Nachricht gehören auf Englisch. Viele Gäste kommen mit der Bahn in Interlaken Ost oder West an. Der Weg vom Bahnhof zur Wohnung sollte darum Schritt für Schritt beschrieben sein, mit Foto der Haustür.</p>
+
+<h2>Checkliste für Eigentümer in Interlaken</h2>
+<ul>
+<li>Mindestaufenthalt nach Saison einstellen und Lücken gezielt freigeben.</li>
+<li>Preise für Juli bis September höher ansetzen als für Januar bis März.</li>
+<li>Reinigungsgebühr so wählen, dass sie einen Wechsel deckt.</li>
+<li>Inserat und Nachrichten auf Englisch, mit Weg ab Bahnhof.</li>
+<li>Self-Check-in für späte Ankünfte mit dem Zug.</li>
+</ul>
+<p>Rechtliche Fragen wie die <a href="../airbnb-regeln-bewilligung-schweiz/">Regeln und Bewilligungen</a>, das <a href="../zweitwohnungsgesetz-ferienwohnung/">Zweitwohnungsgesetz</a> oder die <a href="../kurtaxe-ferienwohnung/">Kurtaxe</a> behandeln wir in eigenen Artikeln.</p>
+
+<h2>Wie Alpinhost hilft</h2>
+<p>Wir sind in der Jungfrau Region zu Hause und vermieten Ferienwohnungen auf Airbnb und Booking.com: Inserat auf Englisch, Preise und Mindestaufenthalt nach Saison, Gäste, Reinigung und Abrechnung. Wie viel Ihre Wohnung einbringen kann, zeigt der <a href="../../#rechner">Ertragsrechner</a>. Für eine Einschätzung Ihrer Wohnung <a href="../../#kontakt">schreiben Sie uns</a>.</p>
+""",
+ "faq": [("Wie gut sind Ferienwohnungen in Interlaken gebucht?", "Airbnb-Wohnungen in Interlaken sind im Schnitt an 66 % der buchbaren Nächte belegt (Dezember 2025 bis November 2026). Die Hälfte der Wohnungen liegt unter 60 %, das beste Viertel bei 78 % und mehr."),
+         ("Wie viel kostet eine Nacht in einer Ferienwohnung in Interlaken?", "Im Durchschnitt CHF 326. Die Hälfte der Inserate verlangt weniger als CHF 251, das beste Zehntel CHF 488 und mehr."),
+         ("Wann ist in Interlaken Hochsaison?", "Bei den Airbnb-Wohnungen sind August und September am stärksten gebucht, Januar und März am schwächsten. Bei den Hotels war 2025 der Juli der stärkste und der Februar der schwächste Monat."),
+         ("Welchen Mindestaufenthalt soll ich in Interlaken wählen?", "Hotelgäste bleiben in Interlaken im Schnitt nur 2,1 Nächte. Ein Mindestaufenthalt von zwei bis drei Nächten in der Hochsaison und kürzer in schwachen Monaten ist ein guter Start. Die Reinigungsgebühr sollte die Kosten eines Wechsels decken."),
+         ("Woher kommen die Gäste in Interlaken?", "In den Hotels kamen 2025 die meisten Logiernächte aus den USA (15,6 %) und der Schweiz (15,0 %), danach aus Korea, Indien, China und den Golfstaaten. Für Ferienwohnungen gibt es keine eigenen Zahlen.")],
+ "sources": [("GuestFavorites: Airbnb Occupancy Rates in Interlaken, Zeitraum Dezember 2025 bis November 2026, aktualisiert am 2. Dezember 2026", "https://www.guestfavorites.com/airbnb-occupancy-rates-in-interlaken-switzerland"),
+             ("GuestFavorites: Airbnb-Auslastung nach Ort in der Schweiz, aktualisiert am 2. Dezember 2026", "https://www.guestfavorites.com/airbnb-occupancy-rates-by-city-in-switzerland"),
+             ("Interlaken Tourismus: Logiernächtestatistik Hotels Interlaken, Matten, Unterseen, Wilderswil, Gsteigwiler, Saxeten (2025 und Januar bis Oktober 2026, Stand 19. November 2026)", "https://www.interlaken.swiss/fileadmin/pdf/jahresberichte-toi/logiernaechte-statistik-hotels-imuwgs.pdf"),
+             ("Interlaken Tourismus: Hauptversammlung 2026, weiter auf hohem Niveau, 15. Mai 2026", "https://www.interlaken.swiss/info-service/ueber-interlaken-tourismus/medien/medienmitteilungen/meldung/hauptversammlung-2026-weiter-auf-hohem-niveau"),
+             ("Bundesamt für Statistik: Parahotellerie 2025, Medienmitteilung vom 29. Mai 2026", "https://www.stnet.ch/app/uploads/2026/06/Medienmitteilung-Parahotellerie-2025-1.pdf")],
+},
 ]
 
 # ---------- Datenseite: Auslastung nach Ort (Zahlen aus dem Rechner in src.html)
@@ -1236,7 +1359,7 @@ def _rg_market_article():
 <h3>Städte sind gleichmässig gebucht</h3>
 <p>Zürich, Genf, Lausanne, Bern, Basel und Lugano liegen alle zwischen {round(cmin*100)} und {round(cmax*100)} %. Die Nachtpreise sind tiefer als in den Bergen, von CHF {min(c["adr"] for c in cities)} bis CHF {max(c["adr"] for c in cities)}. Die Stadt Luzern sticht heraus: {pct(top)} Auslastung bei CHF {top["adr"]} pro Nacht.</p>
 <h3>Die Jungfrau Region verbindet beides</h3>
-<p><a href="../ferienwohnung-grindelwald-vermieten/">Grindelwald</a> erreicht {pct(g)} bei CHF {g["adr"]} pro Nacht. Interlaken liegt bei {pct(by["interlaken"])} und CHF {by["interlaken"]["adr"]}, <a href="../ferienwohnung-lauterbrunnen-vermieten/">Wengen, Mürren und Lauterbrunnen</a> bei {pct(by["lauterbrunnen"])} und CHF {by["lauterbrunnen"]["adr"]}. Hohe Auslastung und hohe Preise kommen hier zusammen.</p>
+<p><a href="../ferienwohnung-grindelwald-vermieten/">Grindelwald</a> erreicht {pct(g)} bei CHF {g["adr"]} pro Nacht. <a href="../ferienwohnung-interlaken-vermieten/">Interlaken</a> liegt bei {pct(by["interlaken"])} und CHF {by["interlaken"]["adr"]}, <a href="../ferienwohnung-lauterbrunnen-vermieten/">Wengen, Mürren und Lauterbrunnen</a> bei {pct(by["lauterbrunnen"])} und CHF {by["lauterbrunnen"]["adr"]}. Hohe Auslastung und hohe Preise kommen hier zusammen.</p>
 <h3>Wintersportorte: weniger Nächte, höhere Preise</h3>
 <p>Die grossen Wintersportorte im Wallis und in Graubünden liegen zwischen {round(smin*100)} und {round(smax*100)} %. Dafür sind die Preise oft hoch: {dear[0]["name"]} führt mit CHF {dear[0]["adr"]} pro Nacht, {dear[1]["name"]} folgt mit CHF {dear[1]["adr"]}.</p>
 
@@ -1281,6 +1404,7 @@ def _rg_market_article():
 RG_CREDITS.setdefault("luzern-kapellbruecke", {"author": "Leonhard Lenz", "lic": "CC0", "desc": ""})
 RG_CREDITS.setdefault("grindelwald-eiger", {"author": "Leonhard Lenz", "lic": "CC0", "desc": ""})
 RG_CREDITS.setdefault("lauterbrunnental", {"author": "Chensiyuan", "lic": "CC BY-SA 4.0", "desc": ""})
+RG_CREDITS.setdefault("interlaken-harder-kulm", {"author": "Ank Kumar", "lic": "CC BY-SA 4.0", "desc": ""})
 ARTICLES.insert(1, _rg_market_article())
 
 RG_BY_SLUG = {a["slug"]: a for a in ARTICLES}
@@ -1335,7 +1459,7 @@ def rg_home_teaser():
 
 RG_REGION = {
  "grindelwald": ("ferienwohnung-grindelwald-vermieten", "airbnb-oder-booking", "ferienwohnung-vermieten-ertrag"),
- "interlaken": ("airbnb-auslastung-schweiz", "ferienwohnung-vermieten-ertrag", "ferienwohnung-winter-vermieten"),
+ "interlaken": ("ferienwohnung-interlaken-vermieten", "airbnb-auslastung-schweiz", "ferienwohnung-vermieten-ertrag"),
  "lauterbrunnen": ("ferienwohnung-lauterbrunnen-vermieten", "ferienwohnung-vermieten-ertrag", "ferienwohnung-einrichten-checkliste"),
  "luzern": ("airbnb-auslastung-schweiz", "ferienwohnung-vermieten-ertrag", "self-check-in-ferienwohnung"),
  "bern": ("airbnb-auslastung-schweiz", "ferienwohnung-vermieten-ertrag", "airbnb-oder-booking"),

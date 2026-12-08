@@ -12,8 +12,8 @@
   "hash": "3fb005999ce07c28"
  },
  "/airbnb-verwaltung-interlaken/": {
-  "date": "2026-12-07",
-  "hash": "e4da7272b2c8cac5"
+  "date": "2026-12-08",
+  "hash": "f7aa7ae6231da12f"
  },
  "/airbnb-verwaltung-lauterbrunnen-wengen-muerren/": {
   "date": "2026-12-07",
@@ -156,12 +156,12 @@
   "hash": "a291811018160cf7"
  },
  "/ratgeber/": {
-  "date": "2026-12-07",
-  "hash": "afbde1bcc51dc2ee"
+  "date": "2026-12-08",
+  "hash": "bda8cf27e5c94ea9"
  },
  "/ratgeber/airbnb-auslastung-schweiz/": {
-  "date": "2026-12-07",
-  "hash": "6f2ba58b5c03a99b"
+  "date": "2026-12-08",
+  "hash": "737d86cbb058fd52"
  },
  "/ratgeber/airbnb-einnahmen-versteuern/": {
   "date": "2026-12-07",
@@ -187,6 +187,10 @@
   "date": "2026-12-07",
   "hash": "64d9f6bfd93f5162"
  },
+ "/ratgeber/ferienwohnung-interlaken-vermieten/": {
+  "date": "2026-12-08",
+  "hash": "2c02d00b8ec37462"
+ },
  "/ratgeber/ferienwohnung-lauterbrunnen-vermieten/": {
   "date": "2026-12-07",
   "hash": "8e9fa73acc36f8d8"
@@ -197,7 +201,7 @@
  },
  "/ratgeber/ferienwohnung-vermieten-ertrag/": {
   "date": "2026-12-08",
-  "hash": "aa6313541679b924"
+  "hash": "8f5aaf227e3d03fb"
  },
  "/ratgeber/ferienwohnung-winter-vermieten/": {
   "date": "2026-12-07",
