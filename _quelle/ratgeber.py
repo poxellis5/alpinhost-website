@@ -569,7 +569,7 @@ ARTICLES = [
 <li><b>Grundbuchauszug:</b> Eine Nutzungsbeschränkung ist im Grundbuch angemerkt, als Erstwohnung, Einliegerwohnung oder Wohnung in einem Beherbergungsbetrieb.</li>
 <li><b>Baubewilligung:</b> Dort steht die Auflage im Wortlaut.</li>
 <li><b>Gemeinde:</b> Fragen Sie die Bauverwaltung, ob kommunale Regeln gelten, auch für altrechtliche Wohnungen.</li>
-<li><b>Stockwerkeigentum:</b> Das Reglement kann die Kurzzeitvermietung zusätzlich einschränken.</li>
+<li><b>Stockwerkeigentum:</b> Das <a href="../airbnb-stockwerkeigentum/">Reglement</a> kann die Kurzzeitvermietung zusätzlich einschränken.</li>
 </ol>
 
 <h2>Umbau und Erweiterung seit Oktober 2024</h2>
