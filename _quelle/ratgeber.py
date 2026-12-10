@@ -442,7 +442,7 @@ ARTICLES = [
              ("Steuerverwaltung des Kantons Bern, TaxInfo: Vermietung möblierter Liegenschaften", "https://www.taxinfo.sv.fin.be.ch/taxinfo/649588d4-12bb-415e-aa77-4c26e39284a7")],
 },
 {
- "slug": "airbnb-regeln-bewilligung-schweiz", "cat": "Kosten und Steuern", "mins": 6,
+ "slug": "airbnb-regeln-bewilligung-schweiz", "cat": "Kosten und Steuern", "mins": 6, "updated": "2026-12-10", "stand": "Dezember 2026",
  "h1": "Brauche ich eine Bewilligung? Regeln für Airbnb in der Schweiz",
  "title": "Airbnb in der Schweiz: Regeln, Bewilligung, 90 Nächte",
  "desc": "Zweitwohnungsgesetz, 90-Nächte-Regel in Luzern, Berner Altstadt, Interlaken, Stockwerkeigentum und Meldepflicht. Die wichtigsten Regeln im Überblick.",
@@ -471,10 +471,11 @@ ARTICLES = [
 
 <h3>Stadt Bern: Altstadt</h3>
 <p>Im Februar 2022 haben die Stimmberechtigten mit über 80 % eine Änderung der Bauordnung angenommen. Sie begrenzt die Kurzzeitvermietung in der Altstadt auf 90 Nächte pro Jahr. Betroffen wären in der unteren Altstadt Wohnungen ab dem zweiten Stock und in der oberen Altstadt die Dachgeschosse.</p>
-<p>Die Regel war im Februar 2025 noch nicht in Kraft, weil eine Beschwerde vor dem Verwaltungsgericht hängig war. Fragen Sie den aktuellen Stand bei der Stadt nach.</p>
+<p>Das kantonale Verwaltungsgericht hat die Beschwerde gegen diese Regel abgewiesen, und die Beschwerdeführer ziehen das Urteil nicht weiter (Stand November 2026). Die Stadt kann die Regel damit umsetzen, frühestens Anfang 2027. Fragen Sie das genaue Datum bei der Stadt nach.</p>
 
 <h3>Interlaken und Umgebung</h3>
 <p>In Interlaken, Matten, Unterseen, Wilderswil, Gsteigwiler und Saxeten brauchen Vermieter von Ferienwohnungen eine Bewilligung der Standortgemeinde. Danach folgt die Registrierung bei der Tourismus-Organisation Interlaken.</p>
+<p>Dazu kommt in Interlaken die Initiative «Wohnraum schützen – Airbnb regulieren». Sie verlangt höchstens 90 Vermietungsnächte pro Jahr. Ausgenommen sind höchstens fünf Betten, wenn die Vermieter ganzjährig im selben Haus wohnen. Das Verwaltungsgericht hat die Initiative im Oktober 2026 für gültig erklärt. Das Urteil kann ans Bundesgericht weitergezogen werden, und die Gemeinde muss die Regeln erst noch in einem Reglement festlegen. In Matten hat die Gemeindeversammlung eine gleiche Initiative angenommen.</p>
 
 <h3>Andere Orte</h3>
 <p>Auch Genf begrenzt die Vermietung ganzer Wohnungen auf 90 Tage pro Jahr. Weitere Gemeinden diskutieren eigene Regeln. Ein Anruf bei der Bauverwaltung klärt die Lage in zehn Minuten.</p>
@@ -507,6 +508,9 @@ ARTICLES = [
              ("Airbnb Hilfe-Center: Die Stadt Luzern", "https://www.airbnb.ch/help/article/3821"),
              ("Plattform J: Bericht vom 19. Februar 2025 zur Berner Altstadt", "https://www.plattformj.ch/artikel/229614/"),
              ("SRF: Maximal 90 Nächte in der Berner Altstadt", "https://www.srf.ch/news/maximal-90-naechte-weniger-airbnb-uebernachtungen-in-bern"),
+             ("Plattform J: Neue Regeln für Zweitwohnungs-Vermietungen, 17. November 2026", "https://www.plattformj.ch/artikel/248582/"),
+             ("Plattform J: Verwaltungsgericht Bern, 1. Oktober 2026", "https://www.plattformj.ch/artikel/247221/"),
+             ("cash.ch: Verwaltungsgericht erklärt Interlakner Airbnb-Initiative für gültig, 1. Oktober 2026", "https://www.cash.ch/news/verwaltungsgericht-erklart-interlakner-airbnb-initiative-fur-gultig-973380"),
              ("Interlaken Tourismus: Informationen für Beherbergende", "https://www.interlaken.swiss/info-service/informationen-fuer-beherbergende"),
              ("Bundesgericht, Urteil 5A_436/2018 vom 4. April 2019", "https://www.servat.unibe.ch/dfr/bger/2019/190404_5A_436-2018.html"),
              ("Ausländer- und Integrationsgesetz (AIG), Art. 16", "https://www.fedlex.admin.ch/eli/cc/2007/758/de#art_16"),
