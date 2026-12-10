@@ -31,7 +31,7 @@ ARTICLES = [
 <tr><td>Zermatt</td><td class="n">865</td><td class="n">60 %</td><td class="n">CHF 389</td><td class="n">CHF 256</td></tr>
 <tr><td><a href="../ferienwohnung-lauterbrunnen-vermieten/">Lauterbrunnen, Wengen, Mürren</a></td><td class="n">453</td><td class="n">65 %</td><td class="n">CHF 343</td><td class="n">CHF 260</td></tr>
 <tr><td><a href="../ferienwohnung-interlaken-vermieten/">Interlaken</a></td><td class="n">311</td><td class="n">66 %</td><td class="n">CHF 326</td><td class="n">CHF 251</td></tr>
-<tr><td>Grindelwald</td><td class="n">524</td><td class="n">71 %</td><td class="n">CHF 296</td><td class="n">CHF 207</td></tr>
+<tr><td><a href="../ferienwohnung-grindelwald-vermieten/">Grindelwald</a></td><td class="n">524</td><td class="n">71 %</td><td class="n">CHF 296</td><td class="n">CHF 207</td></tr>
 <tr><td>St. Moritz</td><td class="n">358</td><td class="n">57 %</td><td class="n">CHF 294</td><td class="n">CHF 149</td></tr>
 <tr><td>Stadt Luzern</td><td class="n">231</td><td class="n">76 %</td><td class="n">CHF 277</td><td class="n">CHF 219</td></tr>
 <tr><td>Davos</td><td class="n">619</td><td class="n">54 %</td><td class="n">CHF 237</td><td class="n">CHF 117</td></tr>
