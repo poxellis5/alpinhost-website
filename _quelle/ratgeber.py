@@ -357,7 +357,7 @@ ARTICLES = [
 
 <h2>Mehrwertsteuer: ab CHF 100'000 Umsatz</h2>
 <p>Die Vermietung von Ferienwohnungen gilt bei der Mehrwertsteuer als Beherbergung. Wer damit pro Jahr mehr als CHF 100'000 Umsatz erzielt, muss sich registrieren. Es gilt der Sondersatz von 3,8 %, egal ob Sie direkt oder über eine Plattform vermieten.</p>
-<p>Achtung bei mehreren Wohnungen: Auch der Wert der eigenen Nutzung kann zum Umsatz zählen. Wer nahe an der Grenze liegt, sollte das jedes Jahr prüfen.</p>
+<p>Achtung bei mehreren Wohnungen: Auch der Wert der eigenen Nutzung kann zum Umsatz zählen. Wer nahe an der Grenze liegt, sollte das jedes Jahr prüfen. Alles zu Umsatzgrenze, Sätzen und Bezugsteuer steht im Artikel <a href="../mehrwertsteuer-ferienwohnung/">Mehrwertsteuer für Ferienwohnungen</a>.</p>
 
 <h2>Wann aus der Vermietung ein Gewerbe wird</h2>
 <p>Wer mehrere Wohnungen vermietet oder Leistungen wie in einem Hotel anbietet, kann steuerlich als selbständig erwerbend gelten. Dann fallen auch Sozialversicherungsbeiträge an. Die Steuerverwaltung beurteilt das im Einzelfall. Fragen Sie nach, bevor Sie eine zweite oder dritte Wohnung dazunehmen.</p>
@@ -661,6 +661,94 @@ ARTICLES = [
              ("LawMedia: Strengeres Mehrheitserfordernis im Reglement (BGer 5A_100/2020), 8. April 2024", "https://law.ch/lawnews/2024/04/stockwerkeigentum-aenderung-des-verwaltungs-und-benutzungsreglements-zulaessigkeit-eines-strengeren-mehrheitserfordernisses/"),
              ("Bundesamt für Justiz: Revision Stockwerkeigentumsrecht, Botschaft vom 13. Mai 2026", "https://www.bj.admin.ch/de/stockwerkeigentumsrecht"),
              ("Bundesrat: Bundesrat will Stockwerkeigentumsrecht modernisieren, 13. Mai 2026", "https://www.admin.ch/de/newnsb/H37Zao7MkbPzmY5PnFuln")],
+},
+{
+ "slug": "mehrwertsteuer-ferienwohnung", "cat": "Kosten und Steuern", "mins": 6, "date": "2026-12-11", "stand": "Dezember 2026",
+ "h1": "Mehrwertsteuer für Ferienwohnungen: Ab wann, wie viel und wie abrechnen",
+ "title": "Mehrwertsteuer für Ferienwohnungen: Ab wann sie gilt",
+ "desc": "Ab CHF 100'000 Umsatz gilt die MWST auch für Ferienwohnungen. Sondersatz 3,8 %, was zum Umsatz zählt, Plattformgebühren und Bezugsteuer, mit Rechenbeispiel.",
+ "teaser": "Umsatzgrenze, Sondersatz 3,8 %, Eigennutzung, Plattformgebühren und Bezugsteuer, mit Rechenbeispiel.",
+ "lead": "Wer eine Ferienwohnung an Gäste vermietet, erbringt bei der Mehrwertsteuer eine Beherbergung. Steuerpflichtig werden Sie erst ab CHF 100'000 Umsatz pro Jahr. Dann gilt der Sondersatz von 3,8 % auf alles, was der Gast bezahlt. Unter der Grenze kann trotzdem eine Steuer anfallen: die Bezugsteuer auf Gebühren von Anbietern im Ausland.",
+ "photo": ("schlafzimmer-ferienwohnung-holz", "Schlafzimmer einer Ferienwohnung mit Holztäfer, Doppelbett und weisser Bettwäsche",
+           "Übernachtung, Bettwäsche und Reinigung gehören bei der Mehrwertsteuer zusammen: Sie gelten als Beherbergung zum Sondersatz."),
+ "key": ["Die Vermietung von Ferienwohnungen ist eine Beherbergung und darum steuerbar, anders als die Vermietung einer Wohnung, in der jemand seinen Wohnsitz hat.",
+         "Steuerpflichtig werden Sie ab CHF 100'000 Umsatz pro Jahr. Darunter können Sie sich freiwillig anmelden.",
+         "Der Sondersatz für Beherbergung beträgt 3,8 %. Er gilt heute bis Ende 2027, das Parlament hat ihn bis Ende 2031 verlängert (Referendum vorbehalten).",
+         "Beziehen Sie im Jahr für mehr als CHF 10'000 Leistungen von Anbietern im Ausland, die keine Schweizer MWST verrechnen, fällt Bezugsteuer an, auch ohne MWST-Nummer."],
+ "body": """
+<p class="note">Dieser Artikel ist eine Orientierung und keine Steuerberatung. Verbindlich sind das Mehrwertsteuergesetz und die Auskunft der Eidgenössischen Steuerverwaltung (ESTV). Liegt Ihr Umsatz nahe an der Grenze oder vermieten Sie mehrere Wohnungen, lohnt sich eine Fachperson für Mehrwertsteuer.</p>
+
+<h2>Warum Ferienwohnungen anders behandelt werden</h2>
+<p>Die Vermietung von Wohnungen ist von der Mehrwertsteuer ausgenommen. Das gilt aber nur, wenn der Mieter in der Wohnung wohnt, also seinen Wohnsitz dort hat. Feriengäste haben das nicht. Darum gilt die Vermietung einer Ferienwohnung als Beherbergung, wie ein Hotelzimmer. Die Dauer des Aufenthalts ändert daran nichts. Es spielt auch keine Rolle, ob Sie direkt vermieten oder über <a href="../airbnb-oder-booking/">Airbnb oder Booking.com</a>.</p>
+<p>Weil Ferienwohnungen immer steuerbar sind, können Sie nicht wählen, ob Sie sie versteuern wollen. Diese Option gibt es nur bei Geschäftsräumen.</p>
+
+<h2>Ab wann Sie sich anmelden müssen</h2>
+<p>Die Grenze liegt bei CHF 100'000 Umsatz pro Jahr. Mitgezählt werden alle steuerbaren Umsätze, also auch die einer selbständigen Tätigkeit, wenn Sie eine haben. Nicht mitgezählt werden ausgenommene Umsätze, zum Beispiel die Miete einer Dauerwohnung.</p>
+<ul>
+<li><b>Sie vermieten schon:</b> Die Pflicht beginnt nach dem Jahr, in dem Sie die Grenze erreicht haben.</li>
+<li><b>Sie fangen neu an:</b> Erreichen Sie die Grenze voraussichtlich in den nächsten 12 Monaten, sind Sie ab dem Start steuerpflichtig. Ist das am Anfang unklar, beurteilen Sie es spätestens nach drei Monaten neu.</li>
+<li><b>Anmeldung:</b> innert 30 Tagen nach Beginn der Steuerpflicht bei der ESTV, unaufgefordert.</li>
+<li><b>Abmeldung:</b> Fällt der Umsatz unter die Grenze, endet die Pflicht nicht von selbst. Wer sich nicht abmeldet, bleibt registriert.</li>
+</ul>
+<p>Achtung bei der eigenen Nutzung: Gehört die Wohnung zum Unternehmen und nutzen Sie sie selbst, wird diese Nutzung mit dem Mietwert bewertet, den ein fremder Gast zahlen würde. Gibt es keinen Marktmietwert, akzeptiert die ESTV den Eigenmietwert der direkten Bundessteuer plus 25 %. Je nach Fall zählt dieser Wert auch für die Grenze mit. Wer knapp darunter liegt, sollte das jedes Jahr prüfen.</p>
+
+<h2>Welcher Satz für welche Leistung gilt</h2>
+<div class="tbl"><table>
+<thead><tr><th>Leistung</th><th class="n">Satz</th></tr></thead>
+<tbody>
+<tr><td>Übernachtung in der Ferienwohnung</td><td class="n">3,8 %</td></tr>
+<tr><td>Reinigung, Bett- und Frottierwäsche, WLAN, TV, auch wenn separat verrechnet</td><td class="n">3,8 %</td></tr>
+<tr><td>Frühstück, wenn es zur Übernachtung gehört</td><td class="n">3,8 %</td></tr>
+<tr><td>Parkplatz, separat vermietet</td><td class="n">8,1 %</td></tr>
+<tr><td>Provision, die Sie der Plattform zahlen</td><td class="n">8,1 %</td></tr>
+</tbody></table></div>
+<p>Der Sondersatz von 3,8 % gilt nach heutigem Gesetz bis zum 31. Dezember 2027. Das Parlament hat im Herbst 2026 eine Verlängerung bis zum 31. Dezember 2031 beschlossen. Die Änderung untersteht dem fakultativen Referendum. Kommt keines zustande, tritt sie am 1. Januar 2028 in Kraft.</p>
+
+<h2>Versteuert wird, was der Gast bezahlt</h2>
+<p>Die Steuer berechnen Sie auf dem ganzen Betrag, den der Gast für die Übernachtung zahlt, nicht auf dem, was die Plattform Ihnen überweist. Die Provision ist keine Preisminderung, sondern ein Aufwand. Sind Sie registriert, können Sie die Mehrwertsteuer auf der Provision als Vorsteuer abziehen, ebenso die Steuer auf Strom, Heizung, Wäsche und Unterhalt, soweit die Wohnung geschäftlich genutzt wird.</p>
+<p><b>Rechenbeispiel (Annahme):</b> Eine Eigentümerin vermietet zwei Ferienwohnungen. Die Gäste zahlen im Jahr zusammen CHF 85'000. Eine Wohnung nutzt sie einige Wochen selbst, der Mietwert dafür beträgt CHF 20'000.</p>
+<div class="tbl"><table>
+<tbody>
+<tr><td>Zahlungen der Gäste (inkl. MWST)</td><td class="n">CHF 85'000</td></tr>
+<tr><td>Mietwert eigene Nutzung</td><td class="n">CHF 20'000</td></tr>
+<tr><td>Umsatz für die Grenze</td><td class="n">CHF 105'000</td></tr>
+<tr><td>Darin enthaltene MWST 3,8 % auf den Gästezahlungen (85'000 × 3,8 ÷ 103,8)</td><td class="n">CHF 3'111.75</td></tr>
+<tr><td>MWST 3,8 % auf der eigenen Nutzung (20'000 × 3,8 ÷ 103,8)</td><td class="n">CHF 732.18</td></tr>
+<tr><td>Geschuldete Steuer vor Vorsteuerabzug</td><td class="n">CHF 3'843.93</td></tr>
+</tbody></table></div>
+<p>Die Grenze ist überschritten, die Eigentümerin muss sich anmelden. Hat sie die Steuer nicht in ihre Preise eingerechnet, geht der Betrag von ihrem Ertrag ab. Davon abziehen kann sie die Vorsteuer auf Provisionen und Unterhalt.</p>
+
+<h2>Die Bezugsteuer: auch ohne MWST-Nummer möglich</h2>
+<p>Beziehen Sie Dienstleistungen von einem Anbieter mit Sitz im Ausland, der nicht im Schweizer MWST-Register eingetragen ist, schulden Sie dafür unter Umständen selbst die Steuer. Für Vermieter ohne MWST-Nummer gilt das, sobald diese Bezüge im Kalenderjahr mehr als CHF 10'000 betragen. Dann müssen Sie sich innert 60 Tagen nach Jahresende bei der ESTV melden und die Bezüge deklarieren. Der Satz ist bei Provisionen und Software der Normalsatz von 8,1 %.</p>
+<p><b>Rechenbeispiel (Annahme):</b> Ein Vermieter zahlt im Jahr CHF 12'000 an Plattform- und Softwaregebühren an Anbieter im Ausland, auf deren Rechnungen keine Schweizer MWST steht. Die Grenze von CHF 10'000 ist überschritten, er schuldet 8,1 % auf CHF 12'000, also CHF 972.</p>
+<p>Ob das für Sie gilt, sehen Sie auf den Rechnungen: Steht dort eine Schweizer MWST-Nummer (CHE-…MWST) mit ausgewiesener Steuer, fällt keine Bezugsteuer an.</p>
+
+<h2>Checkliste für Eigentümer</h2>
+<ol>
+<li>Alle Gästezahlungen pro Jahr zusammenzählen, brutto, über alle Wohnungen und Plattformen.</li>
+<li>Eigene Nutzung und weitere selbständige Umsätze dazunehmen, wenn sie mitzählen.</li>
+<li>Rechnungen von Plattformen und Software prüfen: Mit oder ohne Schweizer MWST? Summe der Bezüge aus dem Ausland notieren.</li>
+<li>Bei mehr als CHF 100'000 Umsatz: innert 30 Tagen bei der ESTV anmelden.</li>
+<li>Bei mehr als CHF 10'000 Bezügen aus dem Ausland ohne MWST-Nummer: innert 60 Tagen nach Jahresende melden.</li>
+<li>Für die Einkommenssteuer gelten eigene Regeln, mehr dazu im Artikel <a href="../airbnb-einnahmen-versteuern/">Airbnb-Einnahmen versteuern</a>.</li>
+</ol>
+
+<h2>Wie Alpinhost hilft</h2>
+<p>Alpinhost schickt Ihnen jeden Monat eine Abrechnung mit allen Buchungen, Gästezahlungen und Gebühren. Damit sehen Sie jederzeit, wie nahe Sie an den Grenzen liegen, und Ihre Fachperson hat alle Zahlen beisammen. Was Ihre Wohnung einbringen könnte, zeigt der <a href="../../#rechner">Ertragsrechner</a>. <a href="../../#kontakt">Wohnung prüfen lassen</a></p>
+""",
+ "faq": [("Muss ich für meine Ferienwohnung Mehrwertsteuer zahlen?", "Erst ab CHF 100'000 steuerbarem Umsatz pro Jahr. Die Vermietung von Ferienwohnungen gilt als Beherbergung und ist steuerbar, darunter sind Sie von der Steuerpflicht befreit, können sich aber freiwillig anmelden."),
+         ("Welcher Mehrwertsteuersatz gilt für Ferienwohnungen?", "Der Sondersatz für Beherbergung von 3,8 %. Er gilt auch für Reinigung, Bettwäsche und WLAN, wenn sie zur Übernachtung gehören. Separat vermietete Parkplätze unterliegen dem Normalsatz von 8,1 %."),
+         ("Zählt die Plattformprovision zum Umsatz?", "Ja. Versteuert wird der ganze Betrag, den der Gast zahlt. Die Provision ist ein Aufwand. Als registrierter Vermieter können Sie die Steuer auf der Provision als Vorsteuer abziehen."),
+         ("Was ist die Bezugsteuer und betrifft sie mich?", "Die Steuer auf Dienstleistungen von Anbietern im Ausland, die keine Schweizer MWST verrechnen. Wer nicht registriert ist, muss sie ab CHF 10'000 solcher Bezüge pro Kalenderjahr melden und zahlen, zum Normalsatz von 8,1 %."),
+         ("Bleibt der Sondersatz von 3,8 %?", "Nach heutigem Gesetz gilt er bis Ende 2027. Das Parlament hat im Herbst 2026 eine Verlängerung bis Ende 2031 beschlossen, die Referendumsfrist läuft. Ohne Referendum gilt die Verlängerung ab 1. Januar 2028.")],
+ "sources": [("Eidgenössische Steuerverwaltung: Mehrwertsteuersätze, aktualisiert 27. November 2026", "https://www.estv.admin.ch/de/mwst-steuersaetze-schweiz"),
+             ("Eidgenössische Steuerverwaltung: Steuerpflicht, aktualisiert 27. November 2026", "https://www.estv.admin.ch/de/mwst-steuerpflicht"),
+             ("Eidgenössische Steuerverwaltung: Grundsätze der Mehrwertsteuer, Stand 1. Januar 2025 (Beherbergung, Umsatzgrenze, Anmeldung, Bezugsteuer)", "https://www.estv2.admin.ch/stp/ds/d-grundsaetze-der-mehrwertsteuer-de.pdf"),
+             ("Bundesversammlung: MWSTG, Sondersatz für Beherbergungsleistungen, Schlussabstimmungstext vom 2. Oktober 2026", "https://www.parlament.ch/centers/eparl/curia/2026/20260026/Schlussabstimmungstext%201%20NS%20D.pdf"),
+             ("Südostschweiz (sda): Tieferer Mehrwertsteuer-Sondersatz für Hotellerie bleibt bis 2031, 29. September 2026", "https://www.suedostschweiz.ch/schweiz-und-welt/tieferer-mehrwertsteuer-sondersatz-fuer-hotellerie-bleibt-bis-2031-2-2178782"),
+             ("WEKA: Parahotellerie, praxisrelevante MWST-Fragestellungen (Daniel Linggi), 21. März 2026", "https://www.weka.ch/themen/finanzen-controlling/mehrwertsteuer/buchfuehrung-und-abrechnung/article/parahotellerie-praxisrelevante-mwst-fragestellungen/"),
+             ("Forvis Mazars: MWST und Privatpersonen, Auswirkungen auf Immobilien, November 2025", "https://www.forvismazars.com/ch/de/insights/swiss-tax-newsletter/swiss-tax-newsletter-november-2025/mwst-privatpersonen-auswirkungen-auf-immobilien"),
+             ("LawMedia: Vermietung einer Ferienwohnung an Nahestehende, Jahres-Eigenmietwert plus 25 %, 9. Dezember 2025", "https://law.ch/lawnews/2025/12/vermietung-ferienwohnung-an-nahestehende-jahres-eigenmietwert/")],
 },
 {
  "slug": "ferienwohnung-einrichten-checkliste", "cat": "Wohnung fit machen", "mins": 5,

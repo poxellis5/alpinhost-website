@@ -156,16 +156,16 @@
   "hash": "e9b3f5536726f92b"
  },
  "/ratgeber/": {
-  "date": "2026-12-08",
-  "hash": "3678d6fa8d917833"
+  "date": "2026-12-11",
+  "hash": "117589ae09fa57aa"
  },
  "/ratgeber/airbnb-auslastung-schweiz/": {
   "date": "2026-12-08",
   "hash": "29b881be89b7e026"
  },
  "/ratgeber/airbnb-einnahmen-versteuern/": {
-  "date": "2026-12-08",
-  "hash": "6c16568d589734d4"
+  "date": "2026-12-11",
+  "hash": "74643c6a77f1395b"
  },
  "/ratgeber/airbnb-oder-booking/": {
   "date": "2026-12-08",
@@ -210,6 +210,10 @@
  "/ratgeber/kurtaxe-ferienwohnung/": {
   "date": "2026-12-08",
   "hash": "e82f98d08a38cff3"
+ },
+ "/ratgeber/mehrwertsteuer-ferienwohnung/": {
+  "date": "2026-12-11",
+  "hash": "844b5c0d0652b298"
  },
  "/ratgeber/selbst-vermieten-oder-verwaltung/": {
   "date": "2026-12-08",
