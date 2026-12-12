@@ -60,7 +60,7 @@ ARTICLES = [
 <tr><td><a href="../airbnb-oder-booking/">Plattformgebühr</a> 15,5 %</td><td class="n">− CHF 8'310</td></tr>
 <tr><td><b>Bleibt nach Plattformgebühr</b></td><td class="n"><b>CHF 45'303</b></td></tr>
 </tbody></table></div>
-<p>Wer selbst vermietet, behält diesen Betrag und macht die Arbeit selbst. Mit einer Verwaltung geht davon die Provision ab, dafür sind Inserat, Gäste, Reinigung und Kontrolle organisiert. Die Reinigung deckt die Reinigungsgebühr, die der Gast zusätzlich bezahlt.</p>
+<p>Wer selbst vermietet, behält diesen Betrag und macht die Arbeit selbst. <a href="../selbst-vermieten-oder-verwaltung/">Mit einer Verwaltung</a> geht davon die Provision ab, dafür sind Inserat, Gäste, Reinigung und Kontrolle organisiert. Die Reinigung deckt die Reinigungsgebühr, die der Gast zusätzlich bezahlt.</p>
 
 <h2>Was Sie vom Ertrag noch abziehen müssen</h2>
 <ul>
