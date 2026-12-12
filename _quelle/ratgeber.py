@@ -1334,9 +1334,11 @@ def _rg_market_article():
     by = {r["key"]: r for r in R}
     pct = lambda r: f'{round(r["occ"]*100)} %'
     occs = sorted(R, key=lambda r: (-r["occ"], -r["adr"]))
-    t1 = "".join(f'<tr><td class="n">{i+1}</td><td>{r["name"]}</td><td class="n">{pct(r)}</td><td><div class="occbar"><i style="width:{round(r["occ"]*100)}%"></i></div></td><td class="n">CHF {r["adr"]}</td><td class="n">{_chf(r["n"])[4:]}</td></tr>' for i, r in enumerate(occs))
+    _ol = {"grindelwald": "ferienwohnung-grindelwald-vermieten", "lauterbrunnen": "ferienwohnung-lauterbrunnen-vermieten", "interlaken": "ferienwohnung-interlaken-vermieten"}
+    on = lambda r: f'<a href="../{_ol[r["key"]]}/">{r["name"]}</a>' if r["key"] in _ol else r["name"]
+    t1 = "".join(f'<tr><td class="n">{i+1}</td><td>{on(r)}</td><td class="n">{pct(r)}</td><td><div class="occbar"><i style="width:{round(r["occ"]*100)}%"></i></div></td><td class="n">CHF {r["adr"]}</td><td class="n">{_chf(r["n"])[4:]}</td></tr>' for i, r in enumerate(occs))
     rev = sorted(R, key=lambda r: -r["occ"]*r["adr"])
-    t2 = "".join(f'<tr><td>{r["name"]}</td><td class="n">{round(r["occ"]*365)}</td><td class="n">CHF {r["adr"]}</td><td class="n">{_chf(r["occ"]*365*r["adr"])}</td></tr>' for r in rev)
+    t2 = "".join(f'<tr><td>{on(r)}</td><td class="n">{round(r["occ"]*365)}</td><td class="n">CHF {r["adr"]}</td><td class="n">{_chf(r["occ"]*365*r["adr"])}</td></tr>' for r in rev)
     cities = [by[k] for k in ("zuerich", "genf", "lausanne", "bern", "basel", "lugano")]
     ski = [by[k] for k in ("zermatt", "verbier", "saasfee", "crans", "stmoritz", "davos", "laax", "arosa")]
     cmin, cmax = min(c["occ"] for c in cities), max(c["occ"] for c in cities)
