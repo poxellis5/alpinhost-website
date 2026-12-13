@@ -716,7 +716,7 @@ ARTICLES = [
 <ul>
 <li>Platz für Ski, Schlitten und nasse Schuhe</li>
 <li>Möglichkeit, Kleider zu trocknen</li>
-<li>Wegbeschreibung mit Fotos, besonders in autofreien Orten wie Wengen und Mürren</li>
+<li>Wegbeschreibung mit Fotos, besonders in autofreien Orten wie <a href="../ferienwohnung-lauterbrunnen-vermieten/">Wengen und Mürren</a></li>
 <li>Hinweise zu Bahnen, Bus und Einkaufen im Ort</li>
 </ul>
 
