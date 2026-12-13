@@ -1173,7 +1173,7 @@ ARTICLES = [
 <li><strong>Parkieren:</strong> Parkhaus Lauterbrunnen oder Parkplatz Stechelberg, mit Hinweis auf die Online-Reservation.</li>
 <li><strong>Gepäck:</strong> Wie weit der Weg von der Station ist und ob er Treppen hat.</li>
 <li><strong>Späte Ankunft:</strong> Wann die letzte Bahn fährt und wie der Gast ohne Wartezeit in die Wohnung kommt. Ein <a href="../self-check-in-ferienwohnung/">Self-Check-in</a> mit Schlüsselbox oder Smart Lock hilft gerade hier.</li>
-<li><strong>Winter:</strong> Ob der Weg zur Wohnung geräumt ist und wo Skis und nasse Schuhe hinkommen.</li>
+<li><strong>Winter:</strong> Ob der Weg zur Wohnung geräumt ist und <a href="../ferienwohnung-einrichten-checkliste/">wo Skis und nasse Schuhe hinkommen</a>.</li>
 </ul>
 <p>Rechtliche Fragen wie das <a href="../zweitwohnungsgesetz-ferienwohnung/">Zweitwohnungsgesetz</a> oder die <a href="../kurtaxe-ferienwohnung/">Kurtaxe</a> behandeln wir in eigenen Artikeln.</p>
 
