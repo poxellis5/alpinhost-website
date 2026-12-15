@@ -1073,7 +1073,7 @@ ARTICLES = [
 
 <h2>Checkliste: So holen Sie in Grindelwald mehr heraus</h2>
 <ul>
-<li><strong>Preise nach Saison:</strong> Im August und September höher, im März und April tiefer. Ein fester Preis übers ganze Jahr verschenkt Geld in der Hochsaison und Nächte in der Nebensaison.</li>
+<li><strong>Preise nach Saison:</strong> Im August und September höher, im März und April tiefer. Ein fester Preis übers ganze Jahr verschenkt Geld in der Hochsaison und Nächte in der <a href="../ferienwohnung-zwischensaison/">Nebensaison</a>.</li>
 <li><strong>Inserat auf Englisch:</strong> Titel, Beschreibung und Fotos für internationale Gäste schreiben, mit Bahnhof, Bahnen und Aussicht auf den Eiger.</li>
 <li><strong>Anreise ohne Wartezeit:</strong> Viele Gäste kommen spät an. Ein <a href="../self-check-in-ferienwohnung/">Self-Check-in</a> mit Schlüsselbox oder Smart Lock erspart Ihnen Abende am Telefon.</li>
 <li><strong>Winter vorbereiten:</strong> Platz für Skis, ein Ort für nasse Schuhe und eine Heizung, die sich aus der Ferne steuern lässt. Mehr dazu im Artikel <a href="../ferienwohnung-winter-vermieten/">Ferienwohnung im Winter vermieten</a>.</li>
@@ -1314,6 +1314,96 @@ ARTICLES = [
              ("Interlaken Tourismus: Hauptversammlung 2026, weiter auf hohem Niveau, 15. Mai 2026", "https://www.interlaken.swiss/info-service/ueber-interlaken-tourismus/medien/medienmitteilungen/meldung/hauptversammlung-2026-weiter-auf-hohem-niveau"),
              ("Bundesamt für Statistik: Parahotellerie 2025, Medienmitteilung vom 29. Mai 2026", "https://www.stnet.ch/app/uploads/2026/06/Medienmitteilung-Parahotellerie-2025-1.pdf")],
 },
+{
+ "slug": "ferienwohnung-zwischensaison", "cat": "Vermieten", "mins": 6, "date": "2026-12-15", "stand": "Dezember 2026",
+ "h1": "Ferienwohnung in der Zwischensaison: So füllen Sie April, Mai und November",
+ "title": "Ferienwohnung in der Zwischensaison vermieten",
+ "desc": "Im November buchen Gäste in Schweizer Ferienwohnungen fast 13-mal weniger Nächte als im Februar. Preise, Wochenrabatt, Mindestaufenthalt und Unterhalt.",
+ "teaser": "Wie schwach April, Mai und November wirklich sind und wie Sie mit Preisen, Wochenrabatt und Mindestaufenthalt mehr Nächte füllen.",
+ "lead": "In der Zwischensaison steht eine Ferienwohnung oft leer: Im November 2025 zählten Schweizer Ferienwohnungen nur 102'418 Logiernächte, im Februar fast 13-mal so viele. Ganz füllen lassen sich diese Wochen nicht. Mit tieferen Preisen, einem Wochenrabatt und einem kurzen Mindestaufenthalt holen Sie aber mehr heraus als mit einem leeren Kalender, und die restlichen Tage nutzen Sie für den Unterhalt.",
+ "photo": ("grindelwald-fruehling", "Wiese mit weissen und violetten Krokussen oberhalb von Grindelwald, dahinter Eiger und Wetterhorn mit Schnee",
+           "Frühling über Grindelwald: Auf der Wiese blühen die Krokusse, an den Hängen liegt noch Schnee. Genau in diesen Wochen ist die Nachfrage am kleinsten."),
+ "key": ["Im November 2025 fielen nur 1,4 % aller Logiernächte in Schweizer Ferienwohnungen an. April, Mai und November zusammen machten 10,1 % des Jahres aus.",
+         "In Grindelwald sind März und April bei den Airbnb-Wohnungen die schwächsten Monate, August und September die stärksten.",
+         "Airbnb kennt einen Wochenrabatt ab 7 Nächten und einen Monatsrabatt ab 28 Nächten. Ein längerer Aufenthalt bringt mehr Nächte bei weniger Wechseln.",
+         "Was nicht gebucht wird, ist die beste Zeit für Unterhalt, Grundreinigung und neue Fotos."],
+ "body": """
+<h2>Wie schwach ist die Zwischensaison wirklich?</h2>
+<p>Das Bundesamt für Statistik zählt jeden Monat die Logiernächte in Schweizer Ferienwohnungen. 2025 waren es 7'366'244 Nächte. Sie verteilen sich sehr ungleich über das Jahr:</p>
+<div class="tbl"><table>
+<thead><tr><th>Ferienwohnungen Schweiz, 2025</th><th class="n">Logiernächte</th><th class="n">Anteil am Jahr</th></tr></thead>
+<tbody>
+<tr><td>Februar (stärkster Monat)</td><td class="n">1'314'662</td><td class="n">17,8 %</td></tr>
+<tr><td>Juli</td><td class="n">906'667</td><td class="n">12,3 %</td></tr>
+<tr><td>August</td><td class="n">894'805</td><td class="n">12,1 %</td></tr>
+<tr><td>Oktober</td><td class="n">379'963</td><td class="n">5,2 %</td></tr>
+<tr><td>April</td><td class="n">370'102</td><td class="n">5,0 %</td></tr>
+<tr><td>Mai</td><td class="n">273'505</td><td class="n">3,7 %</td></tr>
+<tr><td>November (schwächster Monat)</td><td class="n">102'418</td><td class="n">1,4 %</td></tr>
+<tr><td>Ganzes Jahr</td><td class="n">7'366'244</td><td class="n">100 %</td></tr>
+</tbody></table></div>
+<p>Der November ist mit Abstand der schwächste Monat. Im Februar wurden fast 13-mal so viele Nächte gebucht. Auch der April schwankt stark: 2025 lag er 31,1 % über dem Vorjahr, der Mai dagegen 9,8 % darunter. Ein Grund dafür kann die Lage von Ostern sein. 2025 fiel der Ostermontag auf den 21. April, 2027 fällt er auf den 29. März. Unsere Einschätzung: Rechnen Sie für April 2027 eher mit einem ruhigen Monat.</p>
+
+<h2>Zwischensaison in der Jungfrau Region</h2>
+<p>In den Bergen hängt die Nachfrage an den Bahnen und am Schnee. Die Jungfrau Ski Region ist in der Saison 2026/27 vom 21. November 2026 bis am 25. April 2027 offen. Davor und danach fehlen die Skigäste.</p>
+<p>Die Airbnb-Zahlen für Grindelwald zeigen ein eigenes Muster: Am stärksten gebucht sind August und September, am schwächsten März und April. Dezember und Januar liegen dazwischen. Wie das ganze Jahr in Grindelwald aussieht, steht im Artikel <a href="../ferienwohnung-grindelwald-vermieten/">Ferienwohnung in Grindelwald vermieten</a>. Prüfen Sie vor jeder Zwischensaison auf jungfrau.ch, welche Bahnen fahren, und schreiben Sie das ehrlich ins Inserat. Das erspart Enttäuschungen vor Ort.</p>
+
+<h2>Preise: tiefer, aber mit Untergrenze</h2>
+<p>Ein tieferer Preis in der Zwischensaison ist richtig. Er muss aber über den Kosten einer Nacht bleiben. Diese drei Einstellungen helfen:</p>
+<ul>
+<li><strong>Preis nach Monat:</strong> Legen Sie für April, Mai und November eigene Preise fest, statt den Sommerpreis stehen zu lassen.</li>
+<li><strong>Frühbucher- und Last-Minute-Rabatt:</strong> Airbnb erlaubt einen Rabatt für Buchungen, die eine bestimmte Anzahl Monate im Voraus eingehen, und einen für Buchungen wenige Tage vor der Anreise. In der Zwischensaison füllt der Last-Minute-Rabatt kurzfristige Lücken.</li>
+<li><strong>Untergrenze festlegen:</strong> Rechnen Sie aus, was eine Nacht mit Reinigung, Wäsche, Strom und Heizung kostet. Darunter lohnt sich eine Buchung nicht. Wie viel ein Wechsel kostet, steht im Artikel <a href="../ferienwohnung-reinigung-waesche/">Reinigung und Wäsche organisieren</a>.</li>
+</ul>
+
+<h2>Längere Aufenthalte: Wochenrabatt statt Lücken</h2>
+<p>In schwachen Monaten ist ein Gast, der eine Woche bleibt, oft mehr wert als zwei kurze Buchungen. Airbnb gewährt einen Wochenrabatt ab 7 Nächten und einen Monatsrabatt ab 28 Nächten. Den Prozentsatz wählen Sie selbst, zwischen 0 und 99 %. Airbnb schlägt dafür einen Wert vor, der sich an ähnlichen Inseraten in der Nähe orientiert. Schweizer Ferienwohnungsgäste blieben 2025 im Schnitt 5,9 Nächte.</p>
+<p><em>Beispiel</em> für eine Woche im November mit einem Nachtpreis von CHF 150:</p>
+<div class="tbl"><table>
+<thead><tr><th></th><th class="n">Eine Woche mit 15 % Rabatt</th><th class="n">Zwei Buchungen à 2 Nächte</th></tr></thead>
+<tbody>
+<tr><td>Gebuchte Nächte</td><td class="n">7</td><td class="n">4</td></tr>
+<tr><td>Übernachtungsumsatz</td><td class="n">CHF 892.50</td><td class="n">CHF 600.00</td></tr>
+<tr><td>Wechsel mit Reinigung</td><td class="n">1</td><td class="n">2</td></tr>
+<tr><td>Freie Nächte in der Woche</td><td class="n">0</td><td class="n">3</td></tr>
+</tbody></table></div>
+<p>Die Woche mit Rabatt bringt CHF 292.50 mehr Umsatz und spart eine Reinigung. Der Rabatt kostet Sie nur dann etwas, wenn Sie die Woche auch ohne Rabatt voll vermietet hätten, und das ist im November selten. In der Hochsaison sieht die Rechnung anders aus. Dort können Sie den Wochenrabatt tiefer ansetzen.</p>
+
+<h2>Mindestaufenthalt anpassen</h2>
+<p>Ein Mindestaufenthalt von fünf oder sieben Nächten passt in die Hochsaison. In der Zwischensaison schliesst er viele Anfragen aus. Lassen Sie in schwachen Monaten zwei Nächte oder auch eine Nacht zu, besonders für kurze Lücken zwischen zwei Buchungen. Damit sich kurze Aufenthalte lohnen, muss die Reinigungsgebühr die Kosten eines Wechsels decken. Wie das in einem Ort mit vielen Kurzaufenthalten aussieht, zeigt der Artikel <a href="../ferienwohnung-interlaken-vermieten/">Ferienwohnung in Interlaken vermieten</a>.</p>
+
+<h2>Das Inserat der Saison anpassen</h2>
+<ul>
+<li><strong>Titelbild wechseln:</strong> Im Mai passt ein Foto mit Skis vor der Tür nicht mehr. Zeigen Sie Balkon, Aussicht oder Garten im Frühling.</li>
+<li><strong>Beschreibung ergänzen:</strong> Was ist in dieser Zeit offen, was ist ruhig? Wanderwege im Tal, Ausflüge mit der Bahn, Ruhe ohne Andrang.</li>
+<li><strong>Ehrlich bleiben:</strong> Stehen Bahnen still oder ist die Strasse wegen Bauarbeiten gesperrt, schreiben Sie es ins Inserat.</li>
+</ul>
+
+<h2>Checkliste: Die ruhigen Wochen nutzen</h2>
+<p>Was nicht gebucht wird, nutzen Sie für die Wohnung. Diese Arbeiten passen am besten in die Zwischensaison:</p>
+<ul>
+<li>Grundreinigung mit Fenstern, Polstern, Backofen und Kühlschrank.</li>
+<li>Kleine Reparaturen: tropfende Hähne, lose Griffe, defekte Lampen.</li>
+<li>Inventar prüfen: Geschirr, Bettwäsche, Frottee, Erste-Hilfe-Set. Eine Liste steht im Artikel <a href="../ferienwohnung-einrichten-checkliste/">Ferienwohnung einrichten: Checkliste</a>.</li>
+<li>Rauchmelder, Heizung und Schlüsselbox testen. Vor dem Winter lohnt ein Blick in den Artikel <a href="../ferienwohnung-winter-vermieten/">Ferienwohnung im Winter vermieten</a>.</li>
+<li>Neue Fotos bei gutem Licht machen, solange niemand in der Wohnung wohnt.</li>
+<li>Eigene Ferien in der Wohnung früh im Kalender sperren, am besten in die schwächsten Wochen.</li>
+</ul>
+
+<h2>Wie Alpinhost hilft</h2>
+<p>Wir passen Preise, Rabatte und Mindestaufenthalt laufend an die Saison an und füllen Lücken gezielt. In ruhigen Wochen organisieren wir Grundreinigung und kleine Reparaturen. Was Ihre Wohnung übers Jahr einbringen kann, zeigt der <a href="../../#rechner">Ertragsrechner</a>. Für eine Einschätzung Ihrer Wohnung <a href="../../#kontakt">schreiben Sie uns</a>.</p>
+""",
+ "faq": [("Wann ist in Schweizer Ferienwohnungen am wenigsten los?", "Im November. 2025 fielen in diesem Monat nur 102'418 Logiernächte an, 1,4 % des ganzen Jahres. Auch April und Mai sind schwach, zusammen mit dem November machten sie 10,1 % des Jahres aus."),
+         ("Wann ist in Grindelwald Zwischensaison?", "Bei den Airbnb-Wohnungen in Grindelwald sind März und April die schwächsten Monate, August und September die stärksten. Die Jungfrau Ski Region ist in der Saison 2026/27 vom 21. November 2026 bis am 25. April 2027 offen."),
+         ("Lohnt sich ein Wochenrabatt in der Zwischensaison?", "Meistens ja. Eine Woche mit 15 % Rabatt bringt bei CHF 150 pro Nacht CHF 892.50 für 7 Nächte und nur eine Reinigung. Zwei Buchungen à 2 Nächte bringen CHF 600 und zwei Reinigungen. Das ist ein Beispiel, Ihre Zahlen hängen von Wohnung und Ort ab."),
+         ("Ab wie vielen Nächten gilt auf Airbnb der Wochen- oder Monatsrabatt?", "Der Wochenrabatt gilt ab 7 Nächten, der Monatsrabatt ab 28 Nächten. Den Prozentsatz legen Sie selbst fest, Airbnb schlägt einen Wert vor."),
+         ("Was mache ich, wenn die Wohnung trotzdem leer bleibt?", "Nutzen Sie die Zeit für Grundreinigung, Reparaturen, Inventar und neue Fotos. Eigene Ferien legen Sie am besten in die schwächsten Wochen.")],
+ "sources": [("Bundesamt für Statistik: Parahotellerie im Jahresverlauf 2025, Medienmitteilung vom 29. Mai 2026 (Tabelle T2, monatliche Logiernächte)", "https://www.stnet.ch/app/uploads/2026/06/Medienmitteilung-Parahotellerie-2025-1.pdf"),
+             ("Jungfraubahnen: Jungfrau Ski Region, Skipass kaufen, Saison 21.11.2026 bis 25.04.2027", "https://www.jungfrau.ch/en-gb/jungfrau-ski-region/buy-skipass/"),
+             ("GuestFavorites: Airbnb Occupancy Rates in Grindelwald, Zeitraum Dezember 2025 bis November 2026, aktualisiert am 2. Dezember 2026", "https://www.guestfavorites.com/airbnb-occupancy-rates-in-grindelwald-switzerland"),
+             ("Airbnb Resource Center: Setting a price for longer stays, aktualisiert am 17. Mai 2023", "https://www.airbnb.com/resources/hosting-homes/a/setting-a-price-for-longer-stays-379"),
+             ("Office Holidays: Easter Monday in Bern (2025, 2026, 2027)", "https://www.officeholidays.com/holidays/switzerland/bern/easter-monday")],
+},
 ]
 
 # ---------- Datenseite: Auslastung nach Ort (Zahlen aus dem Rechner in src.html)
@@ -1406,6 +1496,7 @@ def _rg_market_article():
 RG_CREDITS.setdefault("luzern-kapellbruecke", {"author": "Leonhard Lenz", "lic": "CC0", "desc": ""})
 RG_CREDITS.setdefault("grindelwald-eiger", {"author": "Leonhard Lenz", "lic": "CC0", "desc": ""})
 RG_CREDITS.setdefault("lauterbrunnental", {"author": "Chensiyuan", "lic": "CC BY-SA 4.0", "desc": ""})
+RG_CREDITS.setdefault("grindelwald-fruehling", {"author": "Speedy Füllemann", "lic": "CC BY 3.0", "desc": ""})
 RG_CREDITS.setdefault("interlaken-harder-kulm", {"author": "Ank Kumar", "lic": "CC BY-SA 4.0", "desc": ""})
 ARTICLES.insert(1, _rg_market_article())
 
