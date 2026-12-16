@@ -819,7 +819,7 @@ ARTICLES = [
          "Die Anreise-Nachricht im Winter nennt Parkplatz, Bahn und den Weg im Schnee."],
  "body": """
 <h2>Warum der Winter eigene Vorbereitung braucht</h2>
-<p>In der Jungfrau Region beginnt die Skisaison Ende November. Den Skipass für die Jungfrau Ski Region verkaufen die Bergbahnen für die Saison 2026/27 vom 21. November 2026 bis 25. April 2027, mit 211 Pistenkilometern in drei Skigebieten. Wann die Anlagen tatsächlich fahren, hängt vom Schnee ab. Bis Ende November laufen sie oft nur am Wochenende oder teilweise.</p>
+<p>In der Jungfrau Region beginnt die Skisaison Ende November. Den Skipass für die Jungfrau Ski Region verkaufen die Bergbahnen für die Saison 2026/27 vom 21. November 2026 bis 25. April 2027, mit 211 Pistenkilometern in drei Skigebieten. Wann die Anlagen tatsächlich fahren, hängt vom Schnee ab. <a href="../ferienwohnung-zwischensaison/">Bis Ende November</a> laufen sie oft nur am Wochenende oder teilweise.</p>
 <p>Für Eigentümer heisst das: Die Wohnung muss ab Ende November bereit sein und bis Ende April zuverlässig funktionieren, auch wenn zwischen zwei Buchungen niemand vor Ort ist. In den Bergen dauert die Heizperiode acht Monate oder länger.</p>
 
 <h2>1. Heizung: aus der Ferne steuern</h2>
