@@ -965,7 +965,7 @@ ARTICLES = [
 <p><em>Beispiel:</em> Eine Reinigungsgebühr von CHF 90 macht bei 2 Nächten CHF 45 pro Nacht aus, bei 7 Nächten CHF 12.86 pro Nacht. Darum wirken hohe Gebühren vor allem bei kurzen Aufenthalten teuer. Drei Wege, damit umzugehen:</p>
 <ul>
 <li>tiefere Gebühr für 1 bis 2 Nächte</li>
-<li>Mindestaufenthalt von zwei oder drei Nächten in ruhigen Zeiten</li>
+<li>Mindestaufenthalt von zwei oder drei Nächten in <a href="../ferienwohnung-zwischensaison/">ruhigen Zeiten</a></li>
 <li>einen Teil der Reinigung in den Nachtpreis einrechnen</li>
 </ul>
 
