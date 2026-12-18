@@ -382,7 +382,7 @@ ARTICLES = [
              ("SRF: Abstimmungsresultat vom 28. September 2025", "https://www.srf.ch/news/schweiz/abstimmung-28-september-57-7-prozent-sagen-ja-zur-abschaffung-des-eigenmietwerts")],
 },
 {
- "slug": "kurtaxe-ferienwohnung", "cat": "Kosten und Steuern", "mins": 5,
+ "slug": "kurtaxe-ferienwohnung", "cat": "Kosten und Steuern", "mins": 5, "updated": "2026-12-18", "stand": "Dezember 2026",
  "h1": "Kurtaxe für Ferienwohnungen: Wer zahlt, wer rechnet ab?",
  "title": "Kurtaxe bei Airbnb und Ferienwohnung: Wer zahlt was?",
  "desc": "Was die Kurtaxe ist, wie hoch sie in Grindelwald ausfällt, was in Interlaken gilt und in welchen zehn Kantonen Airbnb sie automatisch einzieht.",
@@ -391,7 +391,7 @@ ARTICLES = [
  "photo": ("bahnhof-interlaken-ost", "Bahnhofgebäude Interlaken Ost mit Vorplatz, dahinter bewaldete Berge",
            "Bahnhof Interlaken Ost: Wer hier ankommt und in einer Ferienwohnung übernachtet, zahlt Kurtaxe und hat Anrecht auf die Gästekarte Interlaken."),
  "key": ["Die Kurtaxe wird pro Person und Nacht erhoben. Der Gast zahlt, der Vermieter rechnet ab.",
-         "In Grindelwald beträgt sie CHF 3.70 pro Nacht (Stand 2022), dazu kommt CHF 1.00 kantonale Beherbergungsabgabe.",
+         "In Grindelwald beträgt sie CHF 4.20 pro Nacht, dazu kommt CHF 1.00 kantonale Beherbergungsabgabe.",
          "Im Raum Interlaken müssen sich Vermieter registrieren und brauchen eine Bewilligung der Gemeinde.",
          "Airbnb zieht die Abgabe in zehn Kantonen automatisch ein. Der Kanton Bern gehört nicht dazu."],
  "body": """
@@ -402,12 +402,12 @@ ARTICLES = [
 <h2>Beispiel Grindelwald</h2>
 <div class="tbl"><table>
 <tbody>
-<tr><td>Kurtaxe pro Übernachtung</td><td class="n">CHF 3.70</td></tr>
+<tr><td>Kurtaxe pro Übernachtung</td><td class="n">CHF 4.20</td></tr>
 <tr><td>Kantonale Beherbergungsabgabe pro Übernachtung</td><td class="n">CHF 1.00</td></tr>
-<tr><td>Pauschalkurtaxe bei Eigennutzung, 2-Zimmer-Wohnung</td><td class="n">CHF 444 pro Jahr</td></tr>
-<tr><td>Pauschalkurtaxe bei Eigennutzung, 3-Zimmer-Wohnung</td><td class="n">CHF 592 pro Jahr</td></tr>
+<tr><td>Pauschalkurtaxe bei Eigennutzung, 2-Zimmer-Wohnung</td><td class="n">CHF 504 pro Jahr</td></tr>
+<tr><td>Pauschalkurtaxe bei Eigennutzung, 3-Zimmer-Wohnung</td><td class="n">CHF 672 pro Jahr</td></tr>
 </tbody></table></div>
-<p>Die Zahlen haben den Stand April 2022. Die Pauschale für die eigene Nutzung rechnet die Gemeinde mit 40 Nächten pro Bett und Jahr. Wer seine Wohnung gegen Entgelt vermietet, zahlt zusätzlich eine Tourismusförderungsabgabe. Fragen Sie die aktuellen Ansätze bei der Gemeinde nach, sie können sich seither geändert haben.</p>
+<p>Die Ansätze der Gemeinde gelten seit dem 1. Januar 2024. Kinder unter 12 Jahren sind von der Kurtaxe befreit, Gäste unter 16 Jahren von der Beherbergungsabgabe. Die Pauschale für die eigene Nutzung rechnet die Gemeinde mit 40 Nächten pro Bett und Jahr. Wer seine Wohnung gegen Entgelt vermietet, zahlt zusätzlich eine Tourismusförderungsabgabe. Die Ansätze für Wengen, Mürren, Lauterbrunnen, Interlaken und Luzern stehen im Artikel <a href="../kurtaxe-je-ort/">Kurtaxe je Ort</a>.</p>
 
 <h2>Beispiel Interlaken</h2>
 <p>In Interlaken, Matten, Unterseen, Wilderswil, Gsteigwiler und Saxeten gilt eine Registrierungspflicht. Vermieter von Ferienwohnungen brauchen zuerst eine <a href="../airbnb-regeln-bewilligung-schweiz/">Bewilligung der Standortgemeinde</a>. Danach melden sie die Unterkunft bei der Tourismus-Organisation Interlaken an. Das gilt unabhängig davon, über welche Plattform vermietet wird.</p>
@@ -433,13 +433,129 @@ ARTICLES = [
 <p>Unsere Kunden erhalten jeden Monat einen Bericht mit allen Buchungen, Personen und Nächten. Damit ist die Abrechnung der Kurtaxe in wenigen Minuten erledigt.</p>
 """,
  "faq": [("Wer bezahlt die Kurtaxe bei einer Ferienwohnung?", "Der Gast. Der Vermieter zieht die Abgabe ein und liefert sie der Gemeinde oder der Tourismusorganisation ab. In zehn Kantonen übernimmt Airbnb den Einzug automatisch."),
-         ("Wie hoch ist die Kurtaxe in Grindelwald?", "Sie beträgt CHF 3.70 pro Übernachtung (Stand April 2022). Dazu kommt die kantonale Beherbergungsabgabe von CHF 1.00. Die aktuellen Ansätze nennt die Gemeinde."),
+         ("Wie hoch ist die Kurtaxe in Grindelwald?", "Sie beträgt CHF 4.20 pro Übernachtung. Kinder unter 12 Jahren sind befreit. Dazu kommt die kantonale Beherbergungsabgabe von CHF 1.00 für Gäste ab 16 Jahren."),
          ("Zieht Airbnb die Kurtaxe im Berner Oberland automatisch ein?", "Nein. Der Kanton Bern gehört nicht zu den zehn Kantonen mit einer Vereinbarung. In Grindelwald, Interlaken oder Wengen rechnen Vermieter die Kurtaxe selbst ab.")],
- "sources": [("Gemeinde Grindelwald: Infoblatt Steuern, Gebühren, Abgaben, Stand 1. April 2022", "https://www.gemeinde-grindelwald.ch/wp-content/uploads/2020/06/Infoblatt-2022-Steuern-Gebuehren-Abgaben.pdf"),
+ "sources": [("Gemeinde Grindelwald: Verordnung zum Kurtaxenreglement, gültig ab 1. Januar 2024", "https://www.gemeinde-grindelwald.ch/wp-content/uploads/2023/08/neue-Verordnung-zum-Kurtaxenreglement-gueltig-ab-01.01.2024.pdf"),
+             ("Jungfrau Region Tourismus, Grindelwald: Kurtaxe, Beherbergungsabgabe und Tourismusförderungsabgabe", "https://extranet.jungfrauregion.swiss/de/resorts/grindelwald.html"),
              ("Interlaken Tourismus: Informationen für Beherbergende", "https://www.interlaken.swiss/info-service/informationen-fuer-beherbergende"),
              ("Airbnb: Tourismusabgaben, Mitteilung vom 8. Juli 2025", "https://news.airbnb.com/de/airbnb-zieht-tourismusabgaben-automatisch-ein-jetzt-auch-im-kanton-st-gallen/"),
              ("Airbnb Hilfe-Center: Die Stadt Luzern", "https://www.airbnb.ch/help/article/3821"),
              ("Steuerverwaltung des Kantons Bern, TaxInfo: Vermietung möblierter Liegenschaften", "https://www.taxinfo.sv.fin.be.ch/taxinfo/649588d4-12bb-415e-aa77-4c26e39284a7")],
+},
+{
+ "slug": "kurtaxe-je-ort", "cat": "Kosten und Steuern", "mins": 6, "date": "2026-12-18", "stand": "Dezember 2026",
+ "h1": "Kurtaxe je Ort: Was in Grindelwald, Wengen, Interlaken und Luzern gilt",
+ "title": "Kurtaxe je Ort: Grindelwald, Wengen, Luzern",
+ "desc": "Kurtaxe für Ferienwohnungen in Grindelwald, Wengen, Mürren, Lauterbrunnen, Interlaken und Luzern: Ansatz pro Nacht, Regeln für Kinder und Termine.",
+ "teaser": "Ansatz pro Nacht, Regeln für Kinder, Pauschalen für Eigentümer und Termine in sieben Orten.",
+ "lead": "In einer Ferienwohnung kostet die Kurtaxe je nach Ort zwischen CHF 2.10 und CHF 5.60 pro Erwachsenen und Nacht. Auch die Regeln für Kinder und die Termine für die Abrechnung sind überall anders. Hier finden Sie die Ansätze für das Berner Oberland und Luzern, dazu ein Rechenbeispiel für eine Familie.",
+ "photo": ("wengen-dorf-sommer", "Blick auf das Dorf Wengen im Sommer mit Chalets, Hotels und Wohnhäusern am Hang",
+           "Wengen gehört zur Gemeinde Lauterbrunnen, hat aber einen eigenen Ansatz: CHF 4.30 pro Erwachsenen und Nacht."),
+ "key": ["Kurtaxe pro Erwachsenen und Nacht: Grindelwald CHF 4.20, Wengen CHF 4.30, Mürren CHF 5.60, Lauterbrunnen CHF 3.50, Luzern CHF 2.30.",
+         "Im Kanton Bern kommt CHF 1.00 Beherbergungsabgabe pro Nacht und Gast ab 16 Jahren dazu, im Kanton Luzern sind es seit 2026 CHF 1.10.",
+         "Kinder zahlen je nach Ort ab 6, ab 12 oder erst ab 16 Jahren.",
+         "Sie schulden die Kurtaxe, auch wenn Sie vergessen, sie vom Gast zu verlangen."],
+ "body": """
+<p class="note">Dieser Artikel ist eine Orientierung und keine Rechts- oder Steuerberatung. Verbindlich sind die Reglemente und Verordnungen der Gemeinden. Fragen Sie vor der ersten Vermietung bei der Gemeinde oder der Tourismusorganisation nach.</p>
+
+<h2>Die Ansätze für Ferienwohnungen</h2>
+<div class="tbl"><table>
+<thead><tr><th>Ort</th><th class="n">Erwachsene</th><th class="n">Kinder</th></tr></thead>
+<tbody>
+<tr><td>Grindelwald</td><td class="n">CHF 4.20</td><td class="n">ab 12: 4.20</td></tr>
+<tr><td>Wengen</td><td class="n">CHF 4.30</td><td class="n">ab 6: 2.20</td></tr>
+<tr><td>Mürren</td><td class="n">CHF 5.60</td><td class="n">ab 6: 2.90</td></tr>
+<tr><td>Lauterbrunnen, Isenfluh, Stechelberg</td><td class="n">CHF 3.50</td><td class="n">ab 6: 1.75</td></tr>
+<tr><td>Gimmelwald</td><td class="n">CHF 2.10</td><td class="n">ab 6: 1.60</td></tr>
+<tr><td>Interlaken Sommer</td><td class="n">CHF 2.50</td><td class="n">bis 16 frei</td></tr>
+<tr><td>Interlaken Winter</td><td class="n">CHF 2.20</td><td class="n">bis 16 frei</td></tr>
+<tr><td>Stadt Luzern</td><td class="n">CHF 2.30</td><td class="n">ab 12: 2.30</td></tr>
+</tbody></table></div>
+<p>Alle Ansätze gelten pro Person und Nacht. Jüngere Kinder als angegeben sind befreit. In Interlaken gilt der Sommeransatz von April bis Oktober, der Winteransatz von November bis März (Stand März 2025).</p>
+<p>Wengen, Mürren, Gimmelwald, Stechelberg und Isenfluh gehören alle zur Gemeinde Lauterbrunnen. Trotzdem gilt dort je nach Ortsteil ein anderer Ansatz. Entscheidend ist, wo Ihre Wohnung steht.</p>
+<p>In vielen Listen im Internet stehen noch alte Zahlen. Grindelwald hat von CHF 3.70 auf CHF 4.20 erhöht (seit 1. Januar 2024). In Wengen gilt der heutige Ansatz seit Mai 2025, in Mürren seit Mai 2026 und in Stechelberg seit Juni 2026.</p>
+
+<h2>Dazu kommt die kantonale Abgabe</h2>
+<p>Die Beherbergungsabgabe ist in der Kurtaxe nicht enthalten. Sie schulden sie als Vermieter zusätzlich.</p>
+<ul>
+<li><b>Kanton Bern:</b> CHF 1.00 pro Gast und Nacht. Gäste unter 16 Jahren sind befreit. In vielen Ferienorten rechnen Sie die Abgabe zusammen mit der Kurtaxe ab.</li>
+<li><b>Kanton Luzern:</b> CHF 1.10 pro Nacht seit dem 1. Januar 2026. Vorher waren es 50 Rappen.</li>
+</ul>
+<p>Im Berner Oberland zahlen Vermieter zudem eine Tourismusförderungsabgabe. Sie wird dem Betrieb verrechnet, nicht dem Gast.</p>
+
+<h2>Rechenbeispiel: Familie, 5 Nächte im Januar</h2>
+<p>Annahme: zwei Erwachsene mit zwei Kindern, 8 und 13 Jahre alt. Die Beherbergungsabgabe fällt nur für die Eltern an, also 2 × 5 × CHF 1.00 = CHF 10.00.</p>
+<div class="tbl"><table>
+<thead><tr><th>Ort</th><th class="n">Kurtaxe</th><th class="n">mit Abgabe</th></tr></thead>
+<tbody>
+<tr><td>Interlaken</td><td class="n">CHF 22.00</td><td class="n">CHF 32.00</td></tr>
+<tr><td>Lauterbrunnen</td><td class="n">CHF 52.50</td><td class="n">CHF 62.50</td></tr>
+<tr><td>Grindelwald</td><td class="n">CHF 63.00</td><td class="n">CHF 73.00</td></tr>
+<tr><td>Wengen</td><td class="n">CHF 65.00</td><td class="n">CHF 75.00</td></tr>
+<tr><td>Mürren</td><td class="n">CHF 85.00</td><td class="n">CHF 95.00</td></tr>
+</tbody></table></div>
+<p>In Grindelwald zahlt das 13-jährige Kind den vollen Ansatz, das 8-jährige nichts. In Wengen, Mürren und Lauterbrunnen zahlen beide den Kinderansatz. Fragen Sie darum bei jeder Buchung nach dem Alter der Kinder.</p>
+
+<h2>Wann Sie abrechnen</h2>
+<ul>
+<li><b>Grindelwald:</b> Das Formular für Ferienwohnungen gilt jeweils für ein halbes Jahr. Es geht an Grindelwald Tourismus.</li>
+<li><b>Gemeinde Lauterbrunnen:</b> Vermieter von Ferienwohnungen rechnen pro Quartal mit der Tourismusorganisation ab.</li>
+<li><b>Interlaken:</b> monatlich, spätestens bis Ende des folgenden Monats.</li>
+<li><b>Stadt Luzern:</b> monatlich, zahlbar innert 30 Tagen.</li>
+</ul>
+<p>In Grindelwald und in der Gemeinde Lauterbrunnen sind Sie Schuldner der Kurtaxe und haften zusammen mit dem Gast. Wer trotz Mahnung nicht meldet, wird nach Ermessen eingeschätzt. In Grindelwald sind Bussen von CHF 100 bis CHF 5'000 möglich.</p>
+<p>In der Gemeinde Lauterbrunnen brauchen Sie ausserdem ein Schild am Gebäude mit der Zahl der Wohnungen, Zimmer und Betten. Es kostet mit Grundplatte CHF 85, die Montage durch die Gemeinde CHF 60.</p>
+
+<h2>Wenn Sie die Wohnung auch selbst nutzen</h2>
+<p>Eigentümer ohne Wohnsitz in der Gemeinde zahlen für die eigenen Ferien eine Jahrespauschale. Für eine 3-Zimmer-Wohnung beträgt sie:</p>
+<div class="tbl"><table>
+<tbody>
+<tr><td>Mürren</td><td class="n">CHF 828.80</td></tr>
+<tr><td>Grindelwald</td><td class="n">CHF 672.00</td></tr>
+<tr><td>Wengen</td><td class="n">CHF 636.40</td></tr>
+<tr><td>Lauterbrunnen, Isenfluh, Stechelberg</td><td class="n">CHF 518.00</td></tr>
+<tr><td>Stadt Luzern, pro Wohnung unabhängig von der Grösse</td><td class="n">CHF 360.00</td></tr>
+</tbody></table></div>
+<p>Die Nächte zahlender Gäste sind darin nicht enthalten. Grindelwald kommt Ihnen aber entgegen: Vermieten Sie die Wohnung auch, dürfen Sie einen Teil der Gäste-Kurtaxen mit der Pauschale verrechnen, höchstens bis zur halben Pauschale. Bei einer 3-Zimmer-Wohnung sind das bis zu CHF 336 im Jahr. In der Gemeinde Lauterbrunnen gibt es diese Reduktion nicht.</p>
+<p>In der Stadt Luzern gilt seit 2026 als gewerblich, wer seine Ferienwohnung mehr als 90 Tage pro Jahr vermietet. Dann wird die Kurtaxe pro Gast und Nacht erhoben.</p>
+
+<h2>Was sich als Nächstes ändert</h2>
+<ul>
+<li><b>Matten bei Interlaken:</b> Der Winteransatz steigt am 1. April 2027 von CHF 2.20 auf CHF 2.50. Die gleiche Anpassung ist auch für Interlaken, Unterseen, Wilderswil, Gsteigwiler und Saxeten vorgesehen.</li>
+<li><b>Region Interlaken:</b> Ein neues Kurtaxenreglement ist für den 1. Januar 2029 geplant. Die Kurtaxe soll dann steigen. Beschlossen ist das noch nicht.</li>
+<li><b>Stadt Luzern:</b> Das Kurtaxenreglement wird 2027 überarbeitet.</li>
+</ul>
+
+<h2>Checkliste für Vermieter</h2>
+<ol>
+<li>Wohnung vor der ersten Vermietung bei Gemeinde und Tourismusorganisation melden. Je nach Ort braucht es auch eine <a href="../airbnb-regeln-bewilligung-schweiz/">Bewilligung</a>.</li>
+<li>Kurtaxe im Inserat und auf der Rechnung ausweisen.</li>
+<li>Pro Buchung notieren: Anreise, Abreise, Erwachsene, Kinder mit Alter.</li>
+<li>Prüfen, ob die Plattform etwas einzieht. Im Kanton Bern tut Airbnb das nicht. Mehr dazu im Artikel <a href="../kurtaxe-ferienwohnung/">Kurtaxe: Wer zahlt, wer rechnet ab?</a></li>
+<li>In der Stadt Luzern bei der Stadt nachfragen: Airbnb zieht die kantonale Abgabe ein. Ob damit auch die städtische Kurtaxe erledigt ist, ist aus den öffentlichen Angaben nicht klar.</li>
+<li>Termin der Abrechnung in den Kalender eintragen.</li>
+</ol>
+
+<h2>Wie Alpinhost hilft</h2>
+<p>Sie erhalten von uns jeden Monat einen Bericht mit allen Buchungen, Personen und Nächten. Damit haben Sie die Zahlen für die Abrechnung beisammen. Was Ihre Wohnung einbringen könnte, zeigt der <a href="../../#rechner">Ertragsrechner</a>. <a href="../../#kontakt">Wohnung prüfen lassen</a></p>
+""",
+ "faq": [("Wie hoch ist die Kurtaxe in Grindelwald?", "CHF 4.20 pro Person und Nacht. Kinder unter 12 Jahren sind befreit. Dazu kommt die kantonale Beherbergungsabgabe von CHF 1.00 pro Nacht für Gäste ab 16 Jahren."),
+         ("Wie hoch ist die Kurtaxe in Wengen und Mürren?", "In Wengen CHF 4.30 und in Mürren CHF 5.60 pro Erwachsenen und Nacht. Kinder von 6 bis 16 Jahren zahlen CHF 2.20 in Wengen und CHF 2.90 in Mürren. Kinder unter 6 Jahren sind befreit."),
+         ("Zahlen Kinder Kurtaxe?", "Das hängt vom Ort ab. In der Gemeinde Lauterbrunnen zahlen Kinder ab 6 Jahren einen tieferen Ansatz. In Grindelwald und Luzern sind Kinder unter 12 Jahren befreit, in Interlaken Kinder bis 16 Jahre."),
+         ("Muss ich Kurtaxe zahlen, wenn ich meine Wohnung selbst nutze?", "Ja, wenn Sie in der Gemeinde keinen steuerrechtlichen Wohnsitz haben. Statt pro Nacht zahlen Sie eine Jahrespauschale. Für eine 3-Zimmer-Wohnung sind es in Grindelwald CHF 672 und in Wengen CHF 636.40.")],
+ "sources": [("Gemeinde Grindelwald: Verordnung zum Kurtaxenreglement, gültig ab 1. Januar 2024", "https://www.gemeinde-grindelwald.ch/wp-content/uploads/2023/08/neue-Verordnung-zum-Kurtaxenreglement-gueltig-ab-01.01.2024.pdf"),
+             ("Jungfrau Region Tourismus, Grindelwald: Kurtaxenreglement 2018 und Formular Kurtaxenabrechnung Ferienwohnungen", "https://extranet.jungfrauregion.swiss/de/resorts/grindelwald.html"),
+             ("Plattform J: Kurtaxe wird um 50 Rappen erhöht (Grindelwald), 14. März 2023", "https://www.plattformj.ch/artikel/208265/"),
+             ("Jungfrau Region Tourismus, Lauterbrunnen: Verordnung über die Kurtaxe der Gemeinde ab 1. Juni 2026, Reglement über die Kurtaxe ab 1. Januar 2021, Merkblatt Beherbergungsabgabe", "https://extranet.jungfrauregion.swiss/de/resorts/lauterbrunnen.html"),
+             ("Gemeinde Interlaken: Kurtaxenreglement, Fassung vom 1. Juli 2025", "https://www.interlaken-gemeinde.ch/download/pictures/8b/rhlatxks5pykak602c6g1wn17vxbq1/666-1_kurtaxenreglement.pdf"),
+             ("Gemeinde Interlaken: Bericht an den Grossen Gemeinderat zur Motion Kurtaxenreglement, 18. März 2025", "https://www.interlaken-gemeinde.ch/download/pictures/67/8fe0432hpqknou0j4thhfldjq6hu7q/ggr_20250318_motion_nyffelerthali_kurtaxenreglement.pdf"),
+             ("Interlaken Tourismus: Informationen für Beherbergende", "https://www.interlaken.swiss/info-service/informationen-fuer-beherbergende"),
+             ("Gemeinde Matten: Erhöhung Kurtaxe per 1. April 2027, 18. Dezember 2025", "https://www.matten.ch/aktuellesinformationen/2667110"),
+             ("Plattform J: Vereinbarung der Gemeinden mit der Tourismus-Organisation Interlaken, 9. September 2025", "https://www.plattformj.ch/artikel/235782/"),
+             ("Plattform J: Kurtaxenerhöhung per 2029 geplant, 23. September 2026", "https://www.plattformj.ch/artikel/246978/"),
+             ("Stadt Luzern: Kurtaxenreglement, Ausgabe vom 1. September 2023", "https://www.stadtluzern.ch/_docn/4869472/sRSL_9.2.4.1.1_Kurtaxenreglement.pdf"),
+             ("Stadt Luzern: Kurzinformationen des Stadtrates, 5. Dezember 2025", "https://www.stadtluzern.ch/aktuelles/newslist/2665154"),
+             ("Airbnb Hilfe-Center: Die Stadt Luzern", "https://www.airbnb.ch/help/article/3821")],
 },
 {
  "slug": "airbnb-regeln-bewilligung-schweiz", "cat": "Kosten und Steuern", "mins": 6, "updated": "2026-12-10", "stand": "Dezember 2026",

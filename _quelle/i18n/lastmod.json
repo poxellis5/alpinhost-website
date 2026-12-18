@@ -157,7 +157,7 @@
  },
  "/ratgeber/": {
   "date": "2026-12-18",
-  "hash": "60ad92eb36ec0d10"
+  "hash": "aa5d2d24506465f7"
  },
  "/ratgeber/airbnb-auslastung-schweiz/": {
   "date": "2026-12-12",
@@ -165,19 +165,19 @@
  },
  "/ratgeber/airbnb-einnahmen-versteuern/": {
   "date": "2026-12-18",
-  "hash": "74643c6a77f1395b"
+  "hash": "ef80dd6cae89c43f"
  },
  "/ratgeber/airbnb-oder-booking/": {
   "date": "2026-12-08",
   "hash": "8e7a4dc5e97ce7ae"
  },
  "/ratgeber/airbnb-regeln-bewilligung-schweiz/": {
-  "date": "2026-12-10",
-  "hash": "ac92ef6bbab24921"
+  "date": "2026-12-18",
+  "hash": "3a067e1e63429592"
  },
  "/ratgeber/airbnb-stockwerkeigentum/": {
-  "date": "2026-12-08",
-  "hash": "3512b2b51cc9a826"
+  "date": "2026-12-18",
+  "hash": "b51481b66f64addb"
  },
  "/ratgeber/ferienwohnung-einrichten-checkliste/": {
   "date": "2026-12-13",
@@ -212,12 +212,16 @@
   "hash": "f753ad477cd9db5a"
  },
  "/ratgeber/kurtaxe-ferienwohnung/": {
-  "date": "2026-12-08",
-  "hash": "e82f98d08a38cff3"
+  "date": "2026-12-18",
+  "hash": "554dd94166517211"
+ },
+ "/ratgeber/kurtaxe-je-ort/": {
+  "date": "2026-12-18",
+  "hash": "b3cb21eca3476200"
  },
  "/ratgeber/mehrwertsteuer-ferienwohnung/": {
   "date": "2026-12-18",
-  "hash": "4def5aa6d0ed7ff9"
+  "hash": "cdedcc6f6535ed6c"
  },
  "/ratgeber/selbst-vermieten-oder-verwaltung/": {
   "date": "2026-12-18",
@@ -232,8 +236,8 @@
   "hash": "2a0dea17c517b614"
  },
  "/ratgeber/zweitwohnungsgesetz-ferienwohnung/": {
-  "date": "2026-12-11",
-  "hash": "d80104f5612a1380"
+  "date": "2026-12-18",
+  "hash": "424d6a1f34bd554e"
  },
  "/ueber-uns/": {
   "date": "2026-12-08",
