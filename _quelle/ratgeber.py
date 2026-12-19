@@ -382,7 +382,7 @@ ARTICLES = [
              ("SRF: Abstimmungsresultat vom 28. September 2025", "https://www.srf.ch/news/schweiz/abstimmung-28-september-57-7-prozent-sagen-ja-zur-abschaffung-des-eigenmietwerts")],
 },
 {
- "slug": "kurtaxe-ferienwohnung", "cat": "Kosten und Steuern", "mins": 5,
+ "slug": "kurtaxe-ferienwohnung", "cat": "Kosten und Steuern", "mins": 5, "updated": "2026-12-19", "stand": "Dezember 2026",
  "h1": "Kurtaxe für Ferienwohnungen: Wer zahlt, wer rechnet ab?",
  "title": "Kurtaxe bei Airbnb und Ferienwohnung: Wer zahlt was?",
  "desc": "Was die Kurtaxe ist, wie hoch sie in Grindelwald ausfällt, was in Interlaken gilt und in welchen zehn Kantonen Airbnb sie automatisch einzieht.",
@@ -391,7 +391,7 @@ ARTICLES = [
  "photo": ("bahnhof-interlaken-ost", "Bahnhofgebäude Interlaken Ost mit Vorplatz, dahinter bewaldete Berge",
            "Bahnhof Interlaken Ost: Wer hier ankommt und in einer Ferienwohnung übernachtet, zahlt Kurtaxe und hat Anrecht auf die Gästekarte Interlaken."),
  "key": ["Die Kurtaxe wird pro Person und Nacht erhoben. Der Gast zahlt, der Vermieter rechnet ab.",
-         "In Grindelwald beträgt sie CHF 3.70 pro Nacht (Stand 2022), dazu kommt CHF 1.00 kantonale Beherbergungsabgabe.",
+         "In Grindelwald beträgt sie CHF 4.20 pro Nacht, dazu kommt CHF 1.00 kantonale Beherbergungsabgabe.",
          "Im Raum Interlaken müssen sich Vermieter registrieren und brauchen eine Bewilligung der Gemeinde.",
          "Airbnb zieht die Abgabe in zehn Kantonen automatisch ein. Der Kanton Bern gehört nicht dazu."],
  "body": """
@@ -402,12 +402,12 @@ ARTICLES = [
 <h2>Beispiel Grindelwald</h2>
 <div class="tbl"><table>
 <tbody>
-<tr><td>Kurtaxe pro Übernachtung</td><td class="n">CHF 3.70</td></tr>
+<tr><td>Kurtaxe pro Übernachtung</td><td class="n">CHF 4.20</td></tr>
 <tr><td>Kantonale Beherbergungsabgabe pro Übernachtung</td><td class="n">CHF 1.00</td></tr>
-<tr><td>Pauschalkurtaxe bei Eigennutzung, 2-Zimmer-Wohnung</td><td class="n">CHF 444 pro Jahr</td></tr>
-<tr><td>Pauschalkurtaxe bei Eigennutzung, 3-Zimmer-Wohnung</td><td class="n">CHF 592 pro Jahr</td></tr>
+<tr><td>Pauschalkurtaxe bei Eigennutzung, 2-Zimmer-Wohnung</td><td class="n">CHF 504 pro Jahr</td></tr>
+<tr><td>Pauschalkurtaxe bei Eigennutzung, 3-Zimmer-Wohnung</td><td class="n">CHF 672 pro Jahr</td></tr>
 </tbody></table></div>
-<p>Die Zahlen haben den Stand April 2022. Die Pauschale für die eigene Nutzung rechnet die Gemeinde mit 40 Nächten pro Bett und Jahr. Wer seine Wohnung gegen Entgelt vermietet, zahlt zusätzlich eine Tourismusförderungsabgabe. Fragen Sie die aktuellen Ansätze bei der Gemeinde nach, sie können sich seither geändert haben.</p>
+<p>Die Ansätze der Gemeinde gelten seit dem 1. Januar 2024. Kinder unter 12 Jahren sind von der Kurtaxe befreit, Gäste unter 16 Jahren von der Beherbergungsabgabe. Die Pauschale für die eigene Nutzung rechnet die Gemeinde mit 40 Nächten pro Bett und Jahr. Wer seine Wohnung gegen Entgelt vermietet, zahlt zusätzlich eine Tourismusförderungsabgabe.</p>
 
 <h2>Beispiel Interlaken</h2>
 <p>In Interlaken, Matten, Unterseen, Wilderswil, Gsteigwiler und Saxeten gilt eine Registrierungspflicht. Vermieter von Ferienwohnungen brauchen zuerst eine <a href="../airbnb-regeln-bewilligung-schweiz/">Bewilligung der Standortgemeinde</a>. Danach melden sie die Unterkunft bei der Tourismus-Organisation Interlaken an. Das gilt unabhängig davon, über welche Plattform vermietet wird.</p>
@@ -433,9 +433,10 @@ ARTICLES = [
 <p>Unsere Kunden erhalten jeden Monat einen Bericht mit allen Buchungen, Personen und Nächten. Damit ist die Abrechnung der Kurtaxe in wenigen Minuten erledigt.</p>
 """,
  "faq": [("Wer bezahlt die Kurtaxe bei einer Ferienwohnung?", "Der Gast. Der Vermieter zieht die Abgabe ein und liefert sie der Gemeinde oder der Tourismusorganisation ab. In zehn Kantonen übernimmt Airbnb den Einzug automatisch."),
-         ("Wie hoch ist die Kurtaxe in Grindelwald?", "Sie beträgt CHF 3.70 pro Übernachtung (Stand April 2022). Dazu kommt die kantonale Beherbergungsabgabe von CHF 1.00. Die aktuellen Ansätze nennt die Gemeinde."),
+         ("Wie hoch ist die Kurtaxe in Grindelwald?", "Sie beträgt CHF 4.20 pro Übernachtung. Kinder unter 12 Jahren sind befreit. Dazu kommt die kantonale Beherbergungsabgabe von CHF 1.00 für Gäste ab 16 Jahren."),
          ("Zieht Airbnb die Kurtaxe im Berner Oberland automatisch ein?", "Nein. Der Kanton Bern gehört nicht zu den zehn Kantonen mit einer Vereinbarung. In Grindelwald, Interlaken oder Wengen rechnen Vermieter die Kurtaxe selbst ab.")],
- "sources": [("Gemeinde Grindelwald: Infoblatt Steuern, Gebühren, Abgaben, Stand 1. April 2022", "https://www.gemeinde-grindelwald.ch/wp-content/uploads/2020/06/Infoblatt-2022-Steuern-Gebuehren-Abgaben.pdf"),
+ "sources": [("Gemeinde Grindelwald: Verordnung zum Kurtaxenreglement, gültig ab 1. Januar 2024", "https://www.gemeinde-grindelwald.ch/wp-content/uploads/2023/08/neue-Verordnung-zum-Kurtaxenreglement-gueltig-ab-01.01.2024.pdf"),
+             ("Jungfrau Region Tourismus, Grindelwald: Kurtaxe, Beherbergungsabgabe und Tourismusförderungsabgabe", "https://extranet.jungfrauregion.swiss/de/resorts/grindelwald.html"),
              ("Interlaken Tourismus: Informationen für Beherbergende", "https://www.interlaken.swiss/info-service/informationen-fuer-beherbergende"),
              ("Airbnb: Tourismusabgaben, Mitteilung vom 8. Juli 2025", "https://news.airbnb.com/de/airbnb-zieht-tourismusabgaben-automatisch-ein-jetzt-auch-im-kanton-st-gallen/"),
              ("Airbnb Hilfe-Center: Die Stadt Luzern", "https://www.airbnb.ch/help/article/3821"),
