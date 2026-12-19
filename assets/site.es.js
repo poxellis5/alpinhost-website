@@ -99,11 +99,13 @@
     window.open(url, "_blank", "noopener");
     msg.innerHTML='Su consulta está lista. <a href="'+url+'" target="_blank" rel="noopener" style="color:var(--lake);font-weight:600">Abrir y enviar en WhatsApp</a>. ¿Prefiere llamar? <b>+41 76 275 81 96</b>';
   }
+  function telOk(id){ var el=document.getElementById(id), t=el.value.replace(/[\s().\-\/]/g,""); if(!/^(\+|00)[1-9]\d{6,14}$/.test(t)) return false; el.value=t.replace(/^00/,"+"); return true; }
   // Paket-Fenster
   function mData(){
     var msg=document.getElementById("m-msg");
     var need=["m-name","m-tel","m-ort"].filter(function(id){return !fv(id);});
     if(need.length){ msg.textContent="Indique nombre, teléfono y ubicación del apartamento."; document.getElementById(need[0]).focus(); return null; }
+    if(!telOk("m-tel")){ msg.textContent="Indique su teléfono con el prefijo del país, p. ej. +41 79 123 45 67."; document.getElementById("m-tel").focus(); return null; }
     var pkg=document.getElementById("m-pkgname").textContent;
     var text="Alpinhost enquiry (ES)\nPackage: "+pkg+"\nName: "+fv("m-name")+"\nPhone: "+fv("m-tel")+"\nLocation: "+fv("m-ort")+"\nRooms: "+fv("m-zi");
     return {msg:msg, wa:WA+encodeURIComponent(text), data:{_subject:"Anfrage Alpinhost: "+fv("m-ort"), Name:fv("m-name"), Telefon:fv("m-tel"), Ort:fv("m-ort"), Zimmer:fv("m-zi"), Paket:pkg}};
@@ -120,6 +122,7 @@
     var msg=document.getElementById("formmsg");
     var need=["f-name","f-tel","f-ort"].filter(function(id){ return !fv(id); });
     if(need.length){ msg.textContent="Indique nombre, teléfono y ubicación del apartamento."; document.getElementById(need[0]).focus(); return null; }
+    if(!telOk("f-tel")){ msg.textContent="Indique su teléfono con el prefijo del país, p. ej. +41 79 123 45 67."; document.getElementById("f-tel").focus(); return null; }
     var text="Alpinhost enquiry (ES)\nName: "+fv("f-name")+"\nPhone: "+fv("f-tel")+(fv("f-mail")?"\nE-Mail: "+fv("f-mail"):"")+"\nLocation: "+fv("f-ort")+"\nRooms: "+fv("f-zi")+"\nStatus: "+fv("f-status")+"\nPackage: "+fv("f-pkg")+(fv("f-msg")?"\nMessage: "+fv("f-msg"):"");
     var data={_subject:"Anfrage Alpinhost: "+fv("f-ort"), Name:fv("f-name"), Telefon:fv("f-tel"), Ort:fv("f-ort"), Zimmer:fv("f-zi"), Status:fv("f-status"), Paket:fv("f-pkg")};
     if(fv("f-mail")){ data["E-Mail"]=fv("f-mail"); data._replyto=fv("f-mail"); }

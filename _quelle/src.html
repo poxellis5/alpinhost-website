@@ -564,7 +564,7 @@ footer .credits{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18
       </div>
       <form id="leadform" novalidate>
         <div><label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" required></div>
-        <div><label for="f-tel">Telefon</label><input id="f-tel" name="tel" type="tel" autocomplete="tel" required></div>
+        <div><label for="f-tel">Telefon</label><input id="f-tel" name="tel" type="tel" autocomplete="tel" inputmode="tel" placeholder="+41 79 123 45 67" required></div>
         <div class="full"><label for="f-mail">E-Mail (optional)</label><input id="f-mail" name="email" type="email" autocomplete="email"></div>
         <div><label for="f-ort">Ort der Wohnung</label><input id="f-ort" name="ort" placeholder="z.B. Grindelwald" required></div>
         <div><label for="f-zi">Zimmer</label><select id="f-zi" name="zi"><option>1</option><option selected>2</option><option>3</option><option>4 oder mehr</option></select></div>
@@ -590,7 +590,7 @@ footer .credits{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18
     <div class="modal-pkg"><span>Gewähltes Paket</span><b id="m-pkgname">Komplett</b></div>
     <form id="m-form" novalidate>
       <div><label for="m-name">Name</label><input id="m-name" autocomplete="name"></div>
-      <div><label for="m-tel">Telefon</label><input id="m-tel" type="tel" autocomplete="tel"></div>
+      <div><label for="m-tel">Telefon</label><input id="m-tel" type="tel" autocomplete="tel" inputmode="tel" placeholder="+41 79 123 45 67" required></div>
       <div><label for="m-ort">Ort der Wohnung</label><input id="m-ort" placeholder="z.B. Grindelwald"></div>
       <div><label for="m-zi">Zimmer</label><select id="m-zi"><option>1</option><option selected>2</option><option>3</option><option>4 oder mehr</option></select></div>
       <input type="text" id="m-hp" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
@@ -710,11 +710,13 @@ footer .credits{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18
     window.open(url, "_blank", "noopener");
     msg.innerHTML='Ihre Anfrage ist vorbereitet. <a href="'+url+'" target="_blank" rel="noopener" style="color:var(--lake);font-weight:600">In WhatsApp öffnen und senden</a>. Lieber anrufen? <b>+41 76 275 81 96</b>';
   }
+  function telOk(id){ var el=document.getElementById(id), t=el.value.replace(/[\s().\-\/]/g,""); if(!/^(\+|00)[1-9]\d{6,14}$/.test(t)) return false; el.value=t.replace(/^00/,"+"); return true; }
   // Paket-Fenster
   function mData(){
     var msg=document.getElementById("m-msg");
     var need=["m-name","m-tel","m-ort"].filter(function(id){return !fv(id);});
     if(need.length){ msg.textContent="Bitte Name, Telefon und Ort der Wohnung ausfüllen."; document.getElementById(need[0]).focus(); return null; }
+    if(!telOk("m-tel")){ msg.textContent="Bitte Telefon mit Ländervorwahl eingeben, z. B. +41 79 123 45 67."; document.getElementById("m-tel").focus(); return null; }
     var pkg=document.getElementById("m-pkgname").textContent;
     var text="Anfrage Alpinhost\nPaket: "+pkg+"\nName: "+fv("m-name")+"\nTelefon: "+fv("m-tel")+"\nOrt: "+fv("m-ort")+"\nZimmer: "+fv("m-zi");
     return {msg:msg, wa:WA+encodeURIComponent(text), data:{_subject:"Anfrage Alpinhost: "+fv("m-ort"), Name:fv("m-name"), Telefon:fv("m-tel"), Ort:fv("m-ort"), Zimmer:fv("m-zi"), Paket:pkg}};
@@ -731,6 +733,7 @@ footer .credits{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18
     var msg=document.getElementById("formmsg");
     var need=["f-name","f-tel","f-ort"].filter(function(id){ return !fv(id); });
     if(need.length){ msg.textContent="Bitte Name, Telefon und Ort der Wohnung ausfüllen."; document.getElementById(need[0]).focus(); return null; }
+    if(!telOk("f-tel")){ msg.textContent="Bitte Telefon mit Ländervorwahl eingeben, z. B. +41 79 123 45 67."; document.getElementById("f-tel").focus(); return null; }
     var text="Anfrage Alpinhost\nName: "+fv("f-name")+"\nTelefon: "+fv("f-tel")+(fv("f-mail")?"\nE-Mail: "+fv("f-mail"):"")+"\nOrt: "+fv("f-ort")+"\nZimmer: "+fv("f-zi")+"\nStatus: "+fv("f-status")+"\nPaket: "+fv("f-pkg")+(fv("f-msg")?"\nNachricht: "+fv("f-msg"):"");
     var data={_subject:"Anfrage Alpinhost: "+fv("f-ort"), Name:fv("f-name"), Telefon:fv("f-tel"), Ort:fv("f-ort"), Zimmer:fv("f-zi"), Status:fv("f-status"), Paket:fv("f-pkg")};
     if(fv("f-mail")){ data["E-Mail"]=fv("f-mail"); data._replyto=fv("f-mail"); }
