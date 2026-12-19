@@ -162,7 +162,7 @@ ARTICLES = [
 <li>Anreise erklären: Weg, Parkplatz, <a href="../self-check-in-ferienwohnung/">Schlüssel</a>, Hausordnung</li>
 <li>Erreichbar sein, wenn der Gast den Schlüssel nicht findet oder die Heizung streikt</li>
 <li>Nach der Abreise reinigen, Betten frisch beziehen, Wäsche waschen</li>
-<li>Wohnung kontrollieren und Schäden festhalten</li>
+<li>Wohnung kontrollieren und <a href="../versicherung-ferienwohnung-vermieten/">Schäden</a> festhalten</li>
 <li>Verbrauchsmaterial nachfüllen</li>
 <li>Gast bewerten, <a href="../kurtaxe-ferienwohnung/">Kurtaxe abrechnen</a>, <a href="../airbnb-einnahmen-versteuern/">Einnahmen für die Steuern</a> festhalten</li>
 </ul>
