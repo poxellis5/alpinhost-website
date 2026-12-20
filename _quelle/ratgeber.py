@@ -1723,7 +1723,10 @@ def build_ratgeber():
         keys = "".join(f"<li>{k}</li>" for k in a["key"])
         faqs = "".join(f"<h3>{q}</h3><p>{t}</p>" for q, t in a["faq"])
         srcs = "".join(f'<li><a href="{u}" rel="noopener nofollow">{l}</a></li>' if u and "alpinhost.ch" not in u else (f'<li><a href="{u}">{l}</a></li>' if u else f"<li>{l}</li>") for l, u in a["sources"])
-        related = [x for x in ARTICLES if x["slug"] != a["slug"] and x["cat"] == a["cat"]] + [x for x in ARTICLES if x["cat"] != a["cat"]]
+        # «Weiterlesen»: die naechsten 3 Artikel derselben Kategorie im Kreis, damit jeder Artikel gleich oft verlinkt wird
+        same = [x for x in ARTICLES if x["cat"] == a["cat"]]
+        pos = same.index(a)
+        related = same[pos+1:] + same[:pos] + [x for x in ARTICLES if x["cat"] != a["cat"]]
         rel = "".join(rg_card(x, root) for x in related[:3])
         cred = rg_credits([a["photo"][0]] + [x["photo"][0] for x in related[:3]])
         b = f"""<main class="article">
