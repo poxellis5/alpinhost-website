@@ -1135,7 +1135,7 @@ ARTICLES = [
 <tr><td>Nachtpreis</td><td class="n">CHF 207</td><td class="n">CHF 207</td></tr>
 <tr><td>Umsatz pro Jahr</td><td class="n">CHF 46'782</td><td class="n">CHF 53'613</td></tr>
 </tbody></table></div>
-<p>33 Nächte mehr bringen beim gleichen Preis rund CHF 6'800 mehr Umsatz im Jahr. Davon gehen noch Plattformgebühr, Reinigung und allenfalls die Verwaltung ab. Wie viel am Schluss bleibt, zeigt der Artikel <a href="../ferienwohnung-vermieten-ertrag/">Was bringt eine Ferienwohnung ein</a>. Für Ihre eigene Wohnung rechnet der <a href="../../#rechner">Ertragsrechner</a> mit den Zahlen von Grindelwald.</p>
+<p>33 Nächte mehr bringen beim gleichen Preis rund CHF 6'800 mehr Umsatz im Jahr. Davon gehen noch Plattformgebühr, Reinigung und allenfalls die <a href="../selbst-vermieten-oder-verwaltung/">Verwaltung</a> ab. Wie viel am Schluss bleibt, zeigt der Artikel <a href="../ferienwohnung-vermieten-ertrag/">Was bringt eine Ferienwohnung ein</a>. Für Ihre eigene Wohnung rechnet der <a href="../../#rechner">Ertragsrechner</a> mit den Zahlen von Grindelwald.</p>
 
 <h2>Logiernächte: Ferienwohnungen wachsen langfristig</h2>
 <p>Grindelwald Tourismus zählt jede Übernachtung im Dorf. 2025 war mit 1'587'509 Logiernächten das drittbeste Jahr der Geschichte, nach den Rekordjahren 2023 und 2024. Die Ferienwohnungen haben seit 2021 stark zugelegt.</p>
@@ -1233,7 +1233,7 @@ ARTICLES = [
 <tr><td>Nachtpreis</td><td class="n">CHF 260</td><td class="n">CHF 260</td></tr>
 <tr><td>Umsatz pro Jahr</td><td class="n">CHF 53'040</td><td class="n">CHF 61'620</td></tr>
 </tbody></table></div>
-<p>33 Nächte mehr bringen beim gleichen Preis CHF 8'580 mehr Umsatz im Jahr. Davon gehen noch Plattformgebühr, Reinigung und allenfalls die Verwaltung ab. Wie viel am Schluss bleibt, zeigt der Artikel <a href="../ferienwohnung-vermieten-ertrag/">Was bringt eine Ferienwohnung ein</a>. Für Ihre eigene Wohnung rechnet der <a href="../../#rechner">Ertragsrechner</a> mit den Zahlen von Wengen, Mürren und Lauterbrunnen.</p>
+<p>33 Nächte mehr bringen beim gleichen Preis CHF 8'580 mehr Umsatz im Jahr. Davon gehen noch Plattformgebühr, Reinigung und allenfalls die <a href="../selbst-vermieten-oder-verwaltung/">Verwaltung</a> ab. Wie viel am Schluss bleibt, zeigt der Artikel <a href="../ferienwohnung-vermieten-ertrag/">Was bringt eine Ferienwohnung ein</a>. Für Ihre eigene Wohnung rechnet der <a href="../../#rechner">Ertragsrechner</a> mit den Zahlen von Wengen, Mürren und Lauterbrunnen.</p>
 
 <h2>Saison: Spätsommer stark, April und November schwach</h2>
 <p>Am stärksten gebucht sind im Tal August und September. Mai und Dezember liegen im Mittelfeld, April und November sind die <a href="../ferienwohnung-zwischensaison/">schwächsten Monate</a>. In Mürren zeigt sich ein Unterschied zwischen Hotels und Ferienwohnungen: In der Saison 2023/24 fielen 57 % der Logiernächte in Ferienwohnungen auf den Winter, bei den Hotels nur 36 %.</p>
@@ -1343,7 +1343,7 @@ ARTICLES = [
 <tr><td>Nachtpreis</td><td class="n">CHF 251</td><td class="n">CHF 251</td></tr>
 <tr><td>Umsatz pro Jahr</td><td class="n">CHF 54'969</td><td class="n">CHF 60'491</td></tr>
 </tbody></table></div>
-<p>22 Nächte mehr bringen beim gleichen Preis CHF 5'522 mehr Umsatz im Jahr. Davon gehen noch Plattformgebühr, Reinigung und allenfalls die Verwaltung ab. Wie viel am Schluss bleibt, zeigt der Artikel <a href="../ferienwohnung-vermieten-ertrag/">Was bringt eine Ferienwohnung ein</a>. Für Ihre eigene Wohnung rechnet der <a href="../../#rechner">Ertragsrechner</a> mit den Zahlen von Interlaken.</p>
+<p>22 Nächte mehr bringen beim gleichen Preis CHF 5'522 mehr Umsatz im Jahr. Davon gehen noch Plattformgebühr, Reinigung und allenfalls die <a href="../selbst-vermieten-oder-verwaltung/">Verwaltung</a> ab. Wie viel am Schluss bleibt, zeigt der Artikel <a href="../ferienwohnung-vermieten-ertrag/">Was bringt eine Ferienwohnung ein</a>. Für Ihre eigene Wohnung rechnet der <a href="../../#rechner">Ertragsrechner</a> mit den Zahlen von Interlaken.</p>
 
 <h2>Kurze Aufenthalte: Der Mindestaufenthalt entscheidet</h2>
 <p>Interlaken ist für viele Gäste der Ausgangspunkt für Ausflüge in die ganze Region. Entsprechend kurz sind die Aufenthalte: Hotelgäste blieben 2025 im Schnitt 2,1 Nächte. In Schweizer Ferienwohnungen dauert ein Aufenthalt im Schnitt 5,9 Nächte. Eine Wohnung in Interlaken bewegt sich irgendwo dazwischen, je nachdem, welche Gäste sie anspricht.</p>
