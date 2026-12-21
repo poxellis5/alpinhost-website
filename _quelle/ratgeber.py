@@ -1189,7 +1189,7 @@ ARTICLES = [
 {
  "slug": "ferienwohnung-lauterbrunnen-vermieten", "cat": "Vermieten", "mins": 6, "date": "2026-12-04", "stand": "Dezember 2026",
  "h1": "Ferienwohnung in Lauterbrunnen, Wengen und Mürren vermieten: die Zahlen",
- "title": "Ferienwohnung Lauterbrunnen und Wengen: die Zahlen",
+ "title": "Ferienwohnung Lauterbrunnen, Wengen, Mürren: Zahlen",
  "desc": "Ferienwohnung in Lauterbrunnen, Wengen oder Mürren vermieten: 65 % Auslastung, CHF 343 pro Nacht, Saison, Gäste aus Amerika und ein Rechenbeispiel.",
  "teaser": "Auslastung, Nachtpreise, Saison und Herkunft der Gäste im Lauterbrunnental, mit Rechenbeispiel für Eigentümer.",
  "lead": "Eine Ferienwohnung im Lauterbrunnental ist im Schnitt an 65 % aller buchbaren Nächte belegt, zu durchschnittlich CHF 343 pro Nacht. Damit gehört das Tal mit Wengen und Mürren zu den teuersten Airbnb-Gebieten der Schweiz. Hier sind die Zahlen, die Eigentümer kennen sollten, und was die autofreien Dörfer für die Vermietung bedeuten.",
