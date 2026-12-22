@@ -1565,7 +1565,7 @@ ARTICLES = [
 </ul>
 
 <h2>Längere Aufenthalte: Wochenrabatt statt Lücken</h2>
-<p>In schwachen Monaten ist ein Gast, der eine Woche bleibt, oft mehr wert als zwei kurze Buchungen. Airbnb gewährt einen Wochenrabatt ab 7 Nächten und einen Monatsrabatt ab 28 Nächten. Den Prozentsatz wählen Sie selbst, zwischen 0 und 99 %. Airbnb schlägt dafür einen Wert vor, der sich an ähnlichen Inseraten in der Nähe orientiert. Schweizer Ferienwohnungsgäste blieben 2025 im Schnitt 5,9 Nächte.</p>
+<p>In schwachen Monaten ist ein Gast, der eine Woche bleibt, oft mehr wert als zwei kurze Buchungen. Airbnb gewährt einen Wochenrabatt ab 7 Nächten und einen Monatsrabatt ab 28 Nächten. Den Prozentsatz wählen Sie selbst, zwischen 0 und 99 %. Airbnb schlägt dafür einen Wert vor, der sich an ähnlichen Inseraten in der Nähe orientiert. Schweizer Ferienwohnungsgäste blieben 2025 im Schnitt 5,9 Nächte. Lange Aufenthalte buchen auch Gäste mit Hund: Auf Airbnb fiel im ersten Halbjahr 2022 ein Viertel der Nächte mit Haustier auf Aufenthalte ab 28 Nächten. Was dabei gilt, steht im Artikel <a href="../haustiere-ferienwohnung/">Haustiere in der Ferienwohnung</a>.</p>
 <p><em>Beispiel</em> für eine Woche im November mit einem Nachtpreis von CHF 150:</p>
 <div class="tbl"><table>
 <thead><tr><th></th><th class="n">Eine Woche mit 15 % Rabatt</th><th class="n">Zwei Buchungen à 2 Nächte</th></tr></thead>
@@ -1610,7 +1610,100 @@ ARTICLES = [
              ("Jungfraubahnen: Jungfrau Ski Region, Skipass kaufen, Saison 21.11.2026 bis 25.04.2027", "https://www.jungfrau.ch/en-gb/jungfrau-ski-region/buy-skipass/"),
              ("GuestFavorites: Airbnb Occupancy Rates in Grindelwald, Zeitraum Dezember 2025 bis November 2026, aktualisiert am 2. Dezember 2026", "https://www.guestfavorites.com/airbnb-occupancy-rates-in-grindelwald-switzerland"),
              ("Airbnb Resource Center: Setting a price for longer stays, aktualisiert am 17. Mai 2023", "https://www.airbnb.com/resources/hosting-homes/a/setting-a-price-for-longer-stays-379"),
-             ("Office Holidays: Easter Monday in Bern (2025, 2026, 2027)", "https://www.officeholidays.com/holidays/switzerland/bern/easter-monday")],
+             ("Office Holidays: Easter Monday in Bern (2025, 2026, 2027)", "https://www.officeholidays.com/holidays/switzerland/bern/easter-monday"),
+             ("Airbnb Newsroom: Over 3 million pets have traveled on Airbnb since November, 4. Oktober 2022", "https://news.airbnb.com/purr-fect-stays-over-3-million-pets-have-traveled-on-airbnb-since-november")],
+},
+{
+ "slug": "haustiere-ferienwohnung", "cat": "Vermieten", "mins": 6, "date": "2026-12-22", "stand": "Dezember 2026",
+ "h1": "Haustiere in der Ferienwohnung: erlauben oder nicht?",
+ "title": "Haustiere in der Ferienwohnung: erlauben oder nicht?",
+ "desc": "Hunde in der Ferienwohnung: was Airbnb und Booking.com bei Haustiergebühren erlauben, wie hoch die Gebühr sein sollte und welche Regeln ins Inserat gehören.",
+ "teaser": "Was Airbnb und Booking.com erlauben, wie hoch die Haustiergebühr sein sollte und welche Regeln ins Inserat gehören.",
+ "lead": "Für die meisten Ferienwohnungen lohnt es sich, Hunde zu erlauben, mit klaren Regeln und einer Gebühr, die den Mehraufwand bei der Reinigung deckt. Nein sagen sollten Sie, wenn das Reglement der Liegenschaft Tiere verbietet oder die Wohnung heikle Böden und Stoffe hat. Hier finden Sie die Regeln von Airbnb und Booking.com, ein Rechenbeispiel für die Gebühr und eine Checkliste.",
+ "photo": ("hund-sofa-wohnung", "Ein Beagle mit rosa Halsband liegt entspannt auf einem hellen Sofa, im Hintergrund Parkettboden und eine weisse Kommode",
+           "Ein Hund auf dem Sofa: Wer Tiere erlaubt, sollte vorher festlegen, ob sie auf Sofa und Betten dürfen."),
+ "key": ["Auf Airbnb darf die Haustiergebühr höchstens so hoch sein wie Ihr Basispreis pro Nacht. Sie ist im Preis enthalten, den der Gast sieht.",
+         "Assistenztiere übernachten auf Airbnb immer kostenlos, auch in Wohnungen ohne Haustiere.",
+         "Auf Booking.com wählen Sie in den Hausregeln, ob Tiere erlaubt sind und ob sie kostenlos sind oder Gebühren anfallen können.",
+         "Eine Pauschale von rund CHF 30 pro Aufenthalt deckt im Beispiel eine zusätzliche Stunde Reinigung und das Material."],
+ "body": """
+<h2>Lohnt es sich, Haustiere zu erlauben?</h2>
+<p>Viele Gäste reisen nicht ohne ihren Hund. Auf Airbnb haben von November 2021 bis September 2022 weltweit mehr als 3 Millionen Haustiere übernachtet. Ein Viertel der Nächte mit Haustier fiel im ersten Halbjahr 2022 auf Aufenthalte von 28 Nächten oder länger. In der Schweiz leben heute 36'000 Hunde mehr als fünf Jahre zuvor (Stand September 2025).</p>
+<p>Für Sie heisst das: Mit der Einstellung «Haustiere erlaubt» erscheint Ihre Wohnung auch bei Gästen, die nach diesem Filter suchen. Gleichzeitig schliessen Sie Gäste aus, die wegen einer Allergie eine Wohnung ohne Tiere suchen. Unsere Einschätzung: In Ferienorten wie Grindelwald oder Lauterbrunnen, wo viele Gäste wandern, überwiegt der Vorteil meistens.</p>
+<div class="tbl"><table>
+<thead><tr><th>Eher ja</th><th>Eher nein</th></tr></thead>
+<tbody>
+<tr><td>Böden aus Holz, Stein oder Platten</td><td>Helle Teppiche und Stoffsofas</td></tr>
+<tr><td>Garten, Sitzplatz oder Wanderwege vor der Tür</td><td>Kein Aussenbereich, Wohnung im obersten Stock ohne Lift</td></tr>
+<tr><td>Längere Aufenthalte, auch in der Zwischensaison</td><td>Viele Wechsel mit sehr knapper Reinigungszeit</td></tr>
+<tr><td>Reglement oder Mietvertrag erlauben Tiere</td><td>Reglement verbietet Tiere oder ist unklar</td></tr>
+</tbody></table></div>
+<p>Wohnen Sie in einer Stockwerkeigentümer-Gemeinschaft, lesen Sie zuerst das Reglement. Was es zur Vermietung regeln darf, erklärt der Artikel <a href="../airbnb-stockwerkeigentum/">Airbnb im Stockwerkeigentum</a>.</p>
+
+<h2>Was Airbnb erlaubt</h2>
+<ul>
+<li><b>Anzahl Tiere:</b> In den Hausregeln legen Sie fest, ob Haustiere erlaubt sind und wie viele, von einem bis fünf. Dazu können Sie Regeln festhalten, etwa ob Tiere allein in der Wohnung bleiben dürfen und welche Räume tabu sind.</li>
+<li><b>Haustiergebühr:</b> Sie wählen eine Pauschale pro Buchung, einen Betrag pro Nacht, pro Tier oder pro Tier und Nacht. Die Gebühr darf nicht höher sein als Ihr Basispreis pro Nacht. Der Gast sieht sie im Nachtpreis und im Gesamtpreis.</li>
+<li><b>Nur für die Reinigung:</b> Die Gebühr soll den erwarteten Mehraufwand decken. Für Schäden ist sie nicht gedacht.</li>
+<li><b>Automatische Umstellung:</b> Hinterlegen Sie eine Haustiergebühr bei einem Inserat mit «Keine Haustiere», wechselt es auf «Haustiere erlaubt».</li>
+</ul>
+<p><b>Assistenztiere</b> sind keine Haustiere. Sie dürfen auch dann in die Wohnung, wenn Sie keine Haustiere erlauben, und Sie dürfen dafür keine Gebühr verlangen, auch keine Reinigungsgebühr für Tierhaare. Ausnahmen gewährt nur Airbnb. Für Tiere zur emotionalen Unterstützung gilt das nur dort, wo ein Gesetz es verlangt. Airbnb nennt dafür Kalifornien, New York, Quebec und Ontario. Sonst behandeln Sie sie wie Haustiere.</p>
+
+<h2>Was Booking.com erlaubt</h2>
+<p>Im Extranet legen Sie unter Unterkunft, Richtlinien und Hausregeln fest, ob Tiere erlaubt sind, nicht erlaubt sind oder nur auf Anfrage. Dazu wählen Sie, ob der Aufenthalt mit Tier kostenlos ist oder ob Gebühren anfallen können. Der Gast muss die Hausregeln vor der Buchung bestätigen. Einen festen Betrag hinterlegen Sie in dieser Regel nicht. Nennen Sie die Höhe der Gebühr darum klar in der Beschreibung, damit es bei der Anreise keine Diskussion gibt.</p>
+<p>Vermieten Sie auf beiden Plattformen, halten Sie Regeln und Beträge gleich. Wie Sie beide Kanäle zusammen führen, steht im Artikel <a href="../airbnb-oder-booking/">Airbnb oder Booking.com</a>.</p>
+
+<h2>Rechenbeispiel: Wie hoch soll die Gebühr sein?</h2>
+<p><em>Beispiel</em> mit angenommenen Zahlen für eine Wohnung mit 2,5 Zimmern. Als Stundenlohn nehmen wir den Mindestlohn für Hausangestellte mit Ferien- und Feiertagszuschlag, CHF 22.15 (Stand 1. Januar 2026).</p>
+<div class="tbl"><table>
+<thead><tr><th>Mehraufwand pro Aufenthalt mit Hund (Annahme)</th><th class="n">Betrag</th></tr></thead>
+<tbody>
+<tr><td>Eine Stunde mehr Reinigung: Haare an Sofa, Böden, Glastüren</td><td class="n">CHF 22.15</td></tr>
+<tr><td>Material: Fusselrolle, Staubsaugerbeutel, Hundedecke waschen</td><td class="n">CHF 5.00</td></tr>
+<tr><td>Mehraufwand total</td><td class="n">CHF 27.15</td></tr>
+</tbody></table></div>
+<p>Der Mehraufwand entsteht vor allem beim Wechsel, kaum pro Nacht. Darum passt eine Pauschale pro Aufenthalt besser als ein Betrag pro Nacht:</p>
+<div class="tbl"><table>
+<thead><tr><th>Gebühr</th><th class="n">2 Nächte</th><th class="n">7 Nächte</th></tr></thead>
+<tbody>
+<tr><td>Pauschale CHF 30 pro Aufenthalt</td><td class="n">CHF 30</td><td class="n">CHF 30</td></tr>
+<tr><td>CHF 10 pro Nacht</td><td class="n">CHF 20</td><td class="n">CHF 70</td></tr>
+</tbody></table></div>
+<p>Mit CHF 10 pro Nacht deckt ein kurzer Aufenthalt den Aufwand nicht, ein langer wird teuer und schreckt Gäste ab. Bei einem Basispreis von CHF 150 pro Nacht liegt eine Pauschale von CHF 30 weit unter der Obergrenze von Airbnb. Messen Sie bei den ersten Aufenthalten mit Hund die echte Zeit und passen Sie die Gebühr an. Wie Sie die Reinigung allgemein planen, steht im Artikel <a href="../ferienwohnung-reinigung-waesche/">Reinigung und Wäsche</a>.</p>
+
+<h2>Wenn doch etwas kaputtgeht</h2>
+<p>Auf Airbnb fotografieren oder filmen Sie den Schaden sofort und sammeln Offerten oder Quittungen. Innerhalb von 14 Tagen nach dem Check-out stellen Sie im Lösungscenter eine Zahlungsanfrage an den Gast. Er hat 24 Stunden Zeit zu antworten. Zahlt er nicht oder nur einen Teil, können Sie den Fall an Airbnb weitergeben. Der Schadenschutz für Gastgeber deckt bis USD 3 Millionen, ist aber nach Angaben von Airbnb keine Versicherung. Fotos der Wohnung vor jeder Anreise machen den Nachweis viel einfacher.</p>
+
+<h2>Checkliste für Gastgeber mit Haustieren</h2>
+<ol>
+<li>Reglement der Liegenschaft oder Mietvertrag prüfen.</li>
+<li>Anzahl und Art der Tiere festlegen, zum Beispiel höchstens zwei Hunde, keine Katzen.</li>
+<li>Regeln ins Inserat schreiben: nicht auf Betten und Sofa, nicht allein in der Wohnung, Kot draussen immer aufnehmen.</li>
+<li>Haustiergebühr auf Airbnb und Hinweis auf Booking.com gleich setzen.</li>
+<li>Ausstattung bereitstellen: Hundedecke, Napf, Handtuch für nasse Pfoten beim Eingang, Kotsäckli.</li>
+<li>Waschbare Überwürfe für Sofa und Sessel kaufen.</li>
+<li>Im Inserat erwähnen, dass Tiere erlaubt sind. Gäste mit Allergie wissen dann, woran sie sind.</li>
+<li>Vor und nach jedem Aufenthalt Fotos machen.</li>
+<li>Reinigung so planen, dass nach einem Hund eine Stunde mehr Zeit bleibt.</li>
+</ol>
+
+<h2>Wie Alpinhost hilft</h2>
+<p>Bei Alpinhost gehören Hausregeln, Gebühren und die Reinigung nach jedem Aufenthalt zur Betreuung Ihres Inserats auf Airbnb und Booking.com. Was Ihre Wohnung einbringen könnte, zeigt der <a href="../../#rechner">Ertragsrechner</a>. <a href="../../#kontakt">Wohnung prüfen lassen</a></p>
+""",
+ "faq": [("Darf ich auf Airbnb eine Haustiergebühr verlangen?", "Ja. Sie können eine Pauschale pro Buchung oder einen Betrag pro Nacht, pro Tier oder pro Tier und Nacht festlegen. Die Gebühr darf nicht höher sein als Ihr Basispreis pro Nacht. Für Assistenztiere ist keine Gebühr erlaubt."),
+         ("Muss ich einen Assistenzhund aufnehmen, wenn ich keine Haustiere erlaube?", "Auf Airbnb ja. Assistenztiere dürfen auch in Wohnungen ohne Haustiere übernachten, und zwar kostenlos. Eine Ausnahme kann nur Airbnb gewähren."),
+         ("Wie hoch sollte die Haustiergebühr sein?", "So hoch, dass sie den Mehraufwand bei der Reinigung deckt. Im Beispiel mit einer Stunde mehr Reinigung und etwas Material sind das rund CHF 27 pro Aufenthalt. Eine Pauschale von CHF 30 pro Aufenthalt passt dazu."),
+         ("Kann ich auf Booking.com eine Gebühr für Haustiere verlangen?", "In den Hausregeln wählen Sie, ob Tiere kostenlos sind oder ob Gebühren anfallen können. Nennen Sie den genauen Betrag in der Beschreibung, damit der Gast ihn vor der Buchung kennt."),
+         ("Was tun, wenn ein Hund etwas beschädigt?", "Schaden sofort fotografieren und Belege sammeln. Auf Airbnb stellen Sie innerhalb von 14 Tagen nach dem Check-out eine Zahlungsanfrage im Lösungscenter. Zahlt der Gast nicht, prüft Airbnb den Fall.")],
+ "sources": [("Airbnb Hilfe-Center: Haustiergebühren hinzufügen (Artikel 3623)", "https://www.airbnb.com/help/article/3623"),
+             ("Airbnb Resource Center: What you need to know about hosting pets, aktualisiert am 8. Januar 2025", "https://www.airbnb.com/resources/hosting-homes/a/what-you-need-to-know-about-hosting-pets-463"),
+             ("Airbnb: Richtlinie zur Barrierefreiheit, Assistenztiere (Artikel 1869)", "https://www.airbnb.com/help/article/1869"),
+             ("Airbnb Hilfe-Center: Rückerstattung für Schäden beantragen (Artikel 279)", "https://www.airbnb.ca/help/article/279"),
+             ("Airbnb Newsroom: Over 3 million pets have traveled on Airbnb since November, 4. Oktober 2022", "https://news.airbnb.com/purr-fect-stays-over-3-million-pets-have-traveled-on-airbnb-since-november"),
+             ("Booking.com Partner-Hilfe: Hausregeln festlegen", "https://partner.booking.com/en-gb/help/first-steps/first-reservations/how-can-i-set-my-house-rules-clearly-guests"),
+             ("Booking.com Connectivity: Pets policy, Werte free und charges_may_apply", "https://developers.booking.com/connectivity/docs/api-reference/petspolicy"),
+             ("SRF bei swissinfo.ch: Hund statt Kind, 1. September 2025", "https://www.swissinfo.ch/ger/die-besten-inhalte-der-srg/hund-statt-kind-vierbeiner-als-vollwertige-familienmitglieder/89903589"),
+             ("SECO: Informationen zum NAV Hauswirtschaft, Stand 1. Januar 2026", "https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/wirtschaft-arbeit/erwerbstaetigkeit-von-auslaendern/informationen-zu-einzelnen-branchen/26_01_01%20Informationen%20zum%20NAV%20Hauswirtschaft.pdf")],
 },
 ]
 
