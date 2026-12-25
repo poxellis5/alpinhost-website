@@ -1287,7 +1287,7 @@ ARTICLES = [
 <li><strong>Winter vorbereiten:</strong> Platz für Skis, ein Ort für nasse Schuhe und eine Heizung, die sich aus der Ferne steuern lässt. Mehr dazu im Artikel <a href="../ferienwohnung-winter-vermieten/">Ferienwohnung im Winter vermieten</a>.</li>
 <li><strong>Kalender offen halten:</strong> Wer viele Wochen selbst blockiert, fällt in die Gruppe mit tiefer Auslastung. Eigene Ferien früh eintragen, am besten in der Nebensaison.</li>
 </ul>
-<p>Rechtliche Fragen wie das <a href="../zweitwohnungsgesetz-ferienwohnung/">Zweitwohnungsgesetz</a>, die <a href="../airbnb-regeln-bewilligung-schweiz/">Regeln und Bewilligungen</a> oder die <a href="../kurtaxe-ferienwohnung/">Kurtaxe</a> behandeln wir in eigenen Artikeln.</p>
+<p>Rechtliche Fragen wie das <a href="../zweitwohnungsgesetz-ferienwohnung/">Zweitwohnungsgesetz</a>, die <a href="../airbnb-regeln-bewilligung-schweiz/">Regeln und Bewilligungen</a> oder die <a href="../kurtaxe-ferienwohnung/">Kurtaxe</a> mit den <a href="../kurtaxe-je-ort/">Ansätzen je Ort</a> behandeln wir in eigenen Artikeln.</p>
 
 <h2>Wie Alpinhost hilft</h2>
 <p>Wir wohnen in Grindelwald und vermieten Ferienwohnungen auf Airbnb und Booking.com: Inserat, Preise nach Saison, Gäste, Reinigung und Abrechnung. Wie viel Ihre Wohnung einbringen kann, sehen Sie im <a href="../../#rechner">Ertragsrechner</a>. Für eine Einschätzung mit Vergleichswohnungen aus Ihrer Nachbarschaft <a href="../../#kontakt">schreiben Sie uns</a>.</p>
@@ -1383,7 +1383,7 @@ ARTICLES = [
 <li><strong>Späte Ankunft:</strong> Wann die letzte Bahn fährt und wie der Gast ohne Wartezeit in die Wohnung kommt. Ein <a href="../self-check-in-ferienwohnung/">Self-Check-in</a> mit Schlüsselbox oder Smart Lock hilft gerade hier.</li>
 <li><strong>Winter:</strong> Ob der Weg zur Wohnung geräumt ist und <a href="../ferienwohnung-einrichten-checkliste/">wo Skis und nasse Schuhe hinkommen</a>.</li>
 </ul>
-<p>Rechtliche Fragen wie das <a href="../zweitwohnungsgesetz-ferienwohnung/">Zweitwohnungsgesetz</a> oder die <a href="../kurtaxe-ferienwohnung/">Kurtaxe</a> behandeln wir in eigenen Artikeln.</p>
+<p>Rechtliche Fragen wie das <a href="../zweitwohnungsgesetz-ferienwohnung/">Zweitwohnungsgesetz</a> oder die <a href="../kurtaxe-ferienwohnung/">Kurtaxe</a> mit den <a href="../kurtaxe-je-ort/">Ansätzen je Ort</a> behandeln wir in eigenen Artikeln.</p>
 
 <h2>Wie Alpinhost hilft</h2>
 <p>Wir sind in der Jungfrau Region zu Hause und kennen die Wege nach Wengen und Mürren. Wir vermieten Ferienwohnungen auf Airbnb und Booking.com: Inserat auf Englisch, Preise nach Saison, Anreise-Nachrichten, Reinigung und Abrechnung. Wie viel Ihre Wohnung einbringen kann, zeigt der <a href="../../#rechner">Ertragsrechner</a>. Für eine Einschätzung Ihrer Wohnung <a href="../../#kontakt">schreiben Sie uns</a>.</p>
@@ -1506,7 +1506,7 @@ ARTICLES = [
 <li>Inserat und Nachrichten auf Englisch, mit Weg ab Bahnhof.</li>
 <li>Self-Check-in für späte Ankünfte mit dem Zug.</li>
 </ul>
-<p>Rechtliche Fragen wie die <a href="../airbnb-regeln-bewilligung-schweiz/">Regeln und Bewilligungen</a>, das <a href="../zweitwohnungsgesetz-ferienwohnung/">Zweitwohnungsgesetz</a> oder die <a href="../kurtaxe-ferienwohnung/">Kurtaxe</a> behandeln wir in eigenen Artikeln.</p>
+<p>Rechtliche Fragen wie die <a href="../airbnb-regeln-bewilligung-schweiz/">Regeln und Bewilligungen</a>, das <a href="../zweitwohnungsgesetz-ferienwohnung/">Zweitwohnungsgesetz</a> oder die <a href="../kurtaxe-ferienwohnung/">Kurtaxe</a> mit den <a href="../kurtaxe-je-ort/">Ansätzen je Ort</a> behandeln wir in eigenen Artikeln.</p>
 
 <h2>Wie Alpinhost hilft</h2>
 <p>Wir sind in der Jungfrau Region zu Hause und vermieten Ferienwohnungen auf Airbnb und Booking.com: Inserat auf Englisch, Preise und Mindestaufenthalt nach Saison, Gäste, Reinigung und Abrechnung. Wie viel Ihre Wohnung einbringen kann, zeigt der <a href="../../#rechner">Ertragsrechner</a>. Für eine Einschätzung Ihrer Wohnung <a href="../../#kontakt">schreiben Sie uns</a>.</p>
