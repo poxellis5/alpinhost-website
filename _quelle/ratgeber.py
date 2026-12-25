@@ -1040,7 +1040,7 @@ ARTICLES = [
 <tr><td>Wohnräume, wenn Gäste da sind</td><td class="n">rund 20 °C</td></tr>
 </tbody></table></div>
 <p>Jedes Grad Raumtemperatur mehr erhöht die Heizkosten um 6 bis 10 %. Das Absenken lohnt sich: Sie sparen mehr Energie, als das spätere Aufheizen vor der Anreise braucht.</p>
-<p>Damit das funktioniert, ohne dass jemand vorbeigeht, braucht es eine Heizungsfernsteuerung. Sie schaltet die Heizung per App ein und aus. Mit zusätzlichen Fühlern sehen Sie auch die Temperatur in den Räumen. Einbau und Gerät kosten rund CHF 500 bis 2'500, die Einsparung liegt bei bis zu 60 %. Die Fernsteuerung funktioniert mit den meisten Heizungen, ein Cheminée lässt sich so nicht steuern. Systeme, Kosten und Einbau im Detail erklärt der Artikel <a href="../heizungsfernsteuerung-ferienwohnung/">Heizungsfernsteuerung in der Ferienwohnung</a>.</p>
+<p>Damit das funktioniert, ohne dass jemand vorbeigeht, braucht es eine Heizungsfernsteuerung. Sie schaltet die Heizung per App ein und aus. Mit zusätzlichen Fühlern sehen Sie auch die Temperatur in den Räumen. Einbau und Gerät kosten rund CHF 500 bis 2'500, die Einsparung liegt bei bis zu 60 %. Die Fernsteuerung funktioniert mit den meisten Heizungen, ein Cheminée lässt sich so nicht steuern.</p>
 
 <h3>Rechenbeispiel</h3>
 <p><em>Beispiel mit angenommenen Zahlen:</em> Eine Wohnung kostet bei durchgehend 21 °C CHF 2'500 Heizung pro Winter. Mit Fernsteuerung bleibt sie zwischen den Buchungen auf 15 °C.</p>
@@ -1704,84 +1704,6 @@ ARTICLES = [
              ("Booking.com Connectivity: Pets policy, Werte free und charges_may_apply", "https://developers.booking.com/connectivity/docs/api-reference/petspolicy"),
              ("SRF bei swissinfo.ch: Hund statt Kind, 1. September 2025", "https://www.swissinfo.ch/ger/die-besten-inhalte-der-srg/hund-statt-kind-vierbeiner-als-vollwertige-familienmitglieder/89903589"),
              ("SECO: Informationen zum NAV Hauswirtschaft, Stand 1. Januar 2026", "https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/wirtschaft-arbeit/erwerbstaetigkeit-von-auslaendern/informationen-zu-einzelnen-branchen/26_01_01%20Informationen%20zum%20NAV%20Hauswirtschaft.pdf")],
-},
-{
- "slug": "heizungsfernsteuerung-ferienwohnung", "cat": "Wohnung fit machen", "mins": 6, "date": "2026-12-25", "stand": "Dezember 2026",
- "h1": "Heizungsfernsteuerung in der Ferienwohnung: Systeme, Kosten, Einbau",
- "title": "Heizungsfernsteuerung für die Ferienwohnung",
- "desc": "Heizung der Ferienwohnung per App steuern: welche Systeme es gibt, was Einbau und Gerät kosten, wann es sich lohnt und worauf Sie beim Einbau achten.",
- "teaser": "Welche Systeme es gibt, was sie kosten, wann sich die Fernsteuerung lohnt und worauf Sie beim Einbau achten.",
- "lead": "Eine Heizungsfernsteuerung kostet mit Einbau rund CHF 500 bis 2'500. Sie senkt die Temperatur, solange die Wohnung leer ist, und heizt vor der Anreise wieder auf, ohne dass jemand vorbeigehen muss. Welches System passt, hängt vor allem davon ab, ob Sie ein Chalet oder eine Wohnung im Mehrfamilienhaus haben. Hier finden Sie die Systeme im Vergleich, ein Rechenbeispiel und eine Checkliste für den Einbau.",
- "photo": ("heizkoerper-thermostat-12-grad", "Elektronisches Thermostat an einem Heizkörperventil, das Display zeigt eine Soll-Temperatur von 12,0 °C",
-           "Ein elektronisches Heizkörperthermostat mit Funk, eingestellt auf 12 °C, wie für eine leere Wohnung empfohlen."),
- "key": ["Einbau und Gerät kosten rund CHF 500 bis 2'500. Die Energieeinsparung liegt je nach Belegung und bisherigem Heizverhalten bei 40 bis 60 %.",
-         "Im Chalet steuern Sie die ganze Heizung, in der Wohnung im Mehrfamilienhaus nur die Heizkörper oder die Bodenheizung der eigenen Wohnung.",
-         "Ohne Gäste: 12 bis 15 °C in der Wohnung, 6 bis 10 °C im Chalet. Cheminée und Holzofen lassen sich nicht fernsteuern.",
-         "Die Verbindung läuft über Internet oder 4G und 5G. Alte Steuerungen mit 2G funktionieren nicht mehr, bei Swisscom seit 2026 auch solche mit 3G."],
- "body": """
-<h2>Was eine Heizungsfernsteuerung macht</h2>
-<p>Sie stellen Heizzeiten und Temperaturen per App, Webportal oder SMS ein, egal wo Sie gerade sind. Nach dem Check-out senkt die Steuerung die Temperatur ab, vor der nächsten Anreise heizt sie wieder auf. Je nach System sehen Sie zusätzlich die Temperatur in jedem Raum, erhalten einen Alarm bei einer Störung oder steuern auch das Warmwasser.</p>
-<p>Für eine vermietete Ferienwohnung bringt das drei Dinge: tiefere Heizkosten in den Nächten ohne Gäste, eine warme Wohnung bei jeder Anreise und eine Warnung, bevor im Winter etwas einfriert. Welche Temperaturen in der leeren Wohnung sinnvoll sind, steht im Artikel <a href="../ferienwohnung-winter-vermieten/">Ferienwohnung im Winter vermieten</a>.</p>
-
-<h2>Welche Systeme es gibt</h2>
-<p>Entscheidend ist, was Sie überhaupt steuern können. Im eigenen Chalet oder Einfamilienhaus haben Sie Zugriff auf die Heizung selbst. In einer Wohnung im Mehrfamilienhaus läuft meist eine gemeinsame Heizung, Sie steuern nur, wie viel Wärme in Ihre Räume kommt.</p>
-<div class="tbl"><table>
-<thead><tr><th>System</th><th>Passt für</th><th>Was es steuert</th></tr></thead>
-<tbody>
-<tr><td>Fernsteuerung der Heizzentrale, vom Hersteller der Heizung oder als separates Gerät</td><td>Chalet, Einfamilienhaus</td><td>Wärmeerzeugung und Wärmeabgabe, oft auch Warmwasser</td></tr>
-<tr><td>Funk-Thermostate an den Heizkörpern mit Steuereinheit</td><td>Wohnung im Mehrfamilienhaus</td><td>Temperatur pro Raum</td></tr>
-<tr><td>Raumthermostate und Stellantriebe am Verteiler</td><td>Wohnung oder Haus mit Bodenheizung</td><td>Temperatur pro Raum oder Zone</td></tr>
-<tr><td>Steuerbare Elektroheizungen</td><td>Wohnungen mit einzelnen Elektroöfen</td><td>jedes Gerät einzeln</td></tr>
-</tbody></table></div>
-<p>Nicht fernsteuern lassen sich Cheminées und Holzöfen, die von Hand beschickt werden. Bei älteren Verteilern von Bodenheizungen passt nicht jede Lösung, Funk-Lösungen verkürzen dort die Montage. Auch alte Heizungen lassen sich meistens nachrüsten.</p>
-
-<h2>Internet oder Mobilfunk: die Verbindung</h2>
-<p>Die Steuerung braucht eine dauernde Verbindung. In vermieteten Wohnungen eignet sich dafür der Internetanschluss, den es für das Gäste-WLAN ohnehin braucht. Wo es keinen Internetanschluss gibt, hilft ein Router mit 4G-Verbindung und Prepaid-Abo.</p>
-<p>Wichtig bei älteren Anlagen: Das 2G-Netz ist in der Schweiz abgeschaltet. Swisscom hat 3G nach Ende 2025 abgestellt, 3G-Geräte funktionieren dort seit 2026 nicht mehr. Fernsteuerungen, die über diese Netze liefen, erreichen Sie dann nicht mehr. Fragen Sie im Zweifel beim Hersteller oder Installateur nach.</p>
-<p>Zwei Punkte gehen oft vergessen: Der Router sollte nach einem Absturz von selbst neu starten, sonst ist die Fernsteuerung bis zum nächsten Besuch tot. Und Funk-Thermostate laufen mit Batterien, die nicht alle Systeme rechtzeitig als fast leer melden.</p>
-
-<h2>Rechenbeispiel: Wann lohnt sich die Fernsteuerung?</h2>
-<p><em>Beispiel</em> mit angenommenen Zahlen für eine Wohnung im Mehrfamilienhaus. Annahmen: Heizsaison 182 Tage, Heizkosten CHF 2'000 pro Saison, wenn die Wohnung durchgehend auf 20 °C bleibt. Ohne Fernsteuerung bleibt sie auf 20 °C, weil niemand vor jeder Anreise vorbeigehen kann. Mit Fernsteuerung sinkt sie an leeren Tagen auf 14 °C. Jedes Grad weniger spart 6 bis 10 % Heizkosten, wir rechnen vorsichtig mit 6 %, also 36 % für sechs Grad. Fernsteuerung mit Einbau: CHF 1'000.</p>
-<div class="tbl"><table>
-<thead><tr><th></th><th class="n">Gut vermietet</th><th class="n">Wenig vermietet</th></tr></thead>
-<tbody>
-<tr><td>Belegte Tage in der Heizsaison</td><td class="n">120</td><td class="n">40</td></tr>
-<tr><td>Leere Tage</td><td class="n">62</td><td class="n">142</td></tr>
-<tr><td>Heizkosten an leeren Tagen ohne Absenkung</td><td class="n">CHF 681</td><td class="n">CHF 1'560</td></tr>
-<tr><td>Einsparung pro Saison (36 %)</td><td class="n">CHF 245</td><td class="n">CHF 562</td></tr>
-<tr><td>Bezahlt nach</td><td class="n">rund 4 Saisons</td><td class="n">rund 2 Saisons</td></tr>
-</tbody></table></div>
-<p>Je öfter die Wohnung leer steht, desto schneller zahlt sich die Steuerung aus. Bei einer gut gebuchten Wohnung ist das Sparen nicht der einzige Grund: Sie müssen nie jemanden schicken, um die Heizung hochzudrehen, und Gäste kommen nie in eine kalte Wohnung. Mit Ihren eigenen Zahlen rechnet der Rentabilitätsrechner von EnergieSchweiz.</p>
-
-<h2>Einbau: so gehen Sie vor</h2>
-<ol>
-<li>Klären, was Sie brauchen: nur Ein und Aus, oder auch die Temperatur in jedem Raum. Für Raumtemperaturen braucht es Fühler, das kostet mehr.</li>
-<li>Im Mehrfamilienhaus mit der Verwaltung klären, ob Eingriffe an der gemeinsamen Heizung nötig sind. Meist genügt es, die Thermostate in der eigenen Wohnung zu ersetzen.</li>
-<li>Offerte bei einem Heizungsinstallateur einholen. Fachleute beraten bei der Wahl, bauen ein und stellen das System richtig ein, davon hängt die Einsparung stark ab.</li>
-<li>Internet prüfen: WLAN in jedem Raum mit Thermostat stark genug, Router mit automatischem Neustart, sonst 4G-Router.</li>
-<li>Temperaturen festlegen: belegt zum Beispiel 20 °C in den Wohnräumen, leer 12 bis 15 °C. In einer Wohnung im Mehrfamilienhaus nicht unter etwa 12 °C, damit die Nachbarn keine Wärme verlieren.</li>
-<li>Alarm einrichten, wenn die Temperatur unter einen Wert fällt oder die Verbindung ausfällt.</li>
-<li>Vor der ersten Anreise testen: Wie viele Stunden braucht die Wohnung, bis sie von 14 °C auf 20 °C kommt? Diese Zeit als Vorlauf einplanen.</li>
-<li>Festlegen, in welchem Bereich Gäste die Temperatur selbst verstellen dürfen, und das in die Gästemappe schreiben.</li>
-<li>Batterien der Funk-Thermostate jeden Herbst prüfen. Warmwasser nach längerer Pause auf über 60 °C erhitzen, das tötet Legionellen ab.</li>
-</ol>
-<p>Ein smartes Türschloss lässt sich oft in derselben App verwalten. Wie das funktioniert, erklärt der Artikel <a href="../self-check-in-ferienwohnung/">Self-Check-in in der Ferienwohnung</a>.</p>
-
-<h2>Wie Alpinhost hilft</h2>
-<p>Bei Alpinhost gehören Vorheizen vor der Anreise und Absenken nach dem Check-out zur Betreuung Ihrer Wohnung, ebenso der Blick auf Alarme im Winter. Was Ihre Wohnung einbringen könnte, zeigt der <a href="../../#rechner">Ertragsrechner</a>. <a href="../../#kontakt">Wohnung prüfen lassen</a></p>
-""",
- "faq": [("Was kostet eine Heizungsfernsteuerung für die Ferienwohnung?", "Mit Gerät und Einbau rund CHF 500 bis 2'500. Der Preis hängt davon ab, ob nur die Heizung ein- und ausgeschaltet wird oder ob Fühler in jedem Raum die Temperatur messen."),
-         ("Wie viel spart eine Heizungsfernsteuerung?", "Je nach Belegung und bisherigem Heizverhalten 40 bis 60 % der Heizenergie. Am meisten spart sie in Wohnungen, die oft leer stehen. Im Beispiel einer gut vermieteten Wohnung sind es rund CHF 245 pro Heizsaison."),
-         ("Funktioniert eine Fernsteuerung auch in einer Wohnung im Mehrfamilienhaus?", "Ja. Sie steuern dann nicht die gemeinsame Heizung, sondern die Wärmeabgabe in der eigenen Wohnung, zum Beispiel mit Funk-Thermostaten an den Heizkörpern. Die Temperatur sollte nicht unter etwa 12 °C fallen."),
-         ("Braucht die Fernsteuerung Internet?", "Ja, eine dauernde Verbindung über Internet oder Mobilfunk. Ohne Anschluss in der Wohnung hilft ein Router mit 4G. Alte Geräte, die nur 2G nutzen, funktionieren nicht mehr, bei Swisscom seit 2026 auch 3G-Geräte nicht."),
-         ("Wie warm soll eine leere Ferienwohnung sein?", "12 bis 15 °C in einer Wohnung, 6 bis 10 °C in einem Chalet. Vor der Anreise heizt die Steuerung wieder auf Wohntemperatur auf.")],
- "sources": [("EnergieSchweiz: Heizungsfernsteuerung, so einfach wird Ihre Zweitwohnung warm, abgerufen am 25. Dezember 2026", "https://www.energieschweiz.ch/wohnen/heizungssysteme/heizungsfernsteuerung/"),
-             ("EnergieSchweiz: So verheizen Sie kein Geld mehr für Ihre Zweitwohnung, abgerufen am 25. Dezember 2026", "https://www.energieschweiz.ch/stories/zweitwohnung-heizen/"),
-             ("EnergieSchweiz: Rentabilitätsrechner Heizungsfernsteuerung", "https://www.energieschweiz.ch/tools/Rentabilitaetsrechner-Heizungsfernsteuerung/"),
-             ("suissetec: Merkblatt Fernsteuerung von Raumheizungen, Ausgabe 2020", "https://merkblatt.suissetec.ch/de-CH/HEIZ204/file/HEIZ204.pdf"),
-             ("EnergieSchweiz: Mit diesen Smart Gadgets können Sie zuhause Energie sparen, abgerufen am 25. Dezember 2026", "https://www.energieschweiz.ch/stories/smart-gadgets/"),
-             ("BAKOM: Abschaltung von 3G und 2G, Stand 1. Dezember 2025", "https://www.bakom.admin.ch/en/3g-and-2g-shutdown"),
-             ("Swisscom: Abschaltung 3G, 16. Dezember 2025", "https://www.swisscom.ch/de/about/news/2025/12/16-abschaltung-3g.html")],
 },
 ]
 
