@@ -27,7 +27,7 @@ nav.main .mi:hover .sub,nav.main .mi:focus-within .sub{visibility:visible;opacit
 nav.main .mi.shut .sub{visibility:hidden;opacity:0}
 nav.main .sub>div{background:var(--paper);border:1px solid var(--line);border-radius:12px;box-shadow:0 18px 44px rgba(15,34,48,.16);padding:8px;display:grid;min-width:230px;width:max-content;max-width:360px}
 nav.main .sub a{padding:9px 12px;border-radius:8px;color:var(--ink);font-size:15px;line-height:1.3;font-weight:500}
-nav.main .sub a:hover,nav.main .sub a:focus-visible{background:var(--mist,#EEF2F4);color:var(--lake)}
+nav.main .sub a:hover,nav.main .sub a:focus-visible{background:var(--lake-soft);color:var(--lake)}
 [id^="l-"],[id^="p-"],[id^="frage-"],.rg-cat[id]{scroll-margin-top:90px}
 
 .top .wrap{flex-wrap:nowrap}
@@ -120,7 +120,7 @@ footer .credits + .credits{border-top:0;padding-top:0;margin-top:-8px}
 .langsw .menu{position:absolute;right:0;top:calc(100% + 6px);background:var(--paper);border:1px solid var(--line);border-radius:10px;box-shadow:0 14px 40px rgba(15,34,48,.16);padding:6px;display:grid;min-width:150px;z-index:60}
 .langsw .menu a{display:flex;justify-content:space-between;gap:14px;padding:9px 12px;border-radius:7px;text-decoration:none;color:var(--ink);font-size:15px}
 .langsw .menu a span{font-family:var(--mono);font-size:12px;color:var(--muted)}
-.langsw .menu a:hover,.langsw .menu a[aria-current]{background:var(--mist,#EEF2F4)}
+.langsw .menu a:hover,.langsw .menu a[aria-current]{background:var(--lake-soft)}
 @media (max-width:520px){.brand small{display:none}.top .wrap{gap:12px}}
 @media (max-width:420px){.langsw summary{padding:7px 8px}}
 @media (max-width:360px){.top .wrap{gap:8px}.top .btn{padding-inline:12px;font-size:14px}.brand{gap:8px}.brand .mark{width:32px;height:32px}.langsw summary{padding:6px 7px;font-size:12px}}
