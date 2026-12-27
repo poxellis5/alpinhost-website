@@ -140,7 +140,7 @@ ARTICLES = [
  "sources": [("Airbnb Hilfe-Center: Servicegebühren", "https://www.airbnb.ch/help/article/1857"),
              ("Your.Rentals: Booking.com Gebühren für Gastgeber, 2025", "https://your.rentals/de/blog/booking-com-gebuehren-fuer-gastgeber-im-jahr-2025-preise-kosten/"),
              ("Preisüberwacher: Medienmitteilung vom 21. Mai 2025 zu Booking.com", "https://www.admin.ch/en/newnsb/3bBOJ_Hlr0i9FEX_Gy48M"),
-             ("Airbnb: Tourismusabgaben, Mitteilung vom 8. Juli 2025", "https://news.airbnb.com/de/airbnb-zieht-tourismusabgaben-automatisch-ein-jetzt-auch-im-kanton-st-gallen/")],
+             ("Airbnb: Tourismusabgaben, Mitteilung vom 8. Juli 2025", "https://news.airbnb.com/de/airbnb-zieht-tourismusabgaben-automatisch-ein-jetzt-auch-im-kanton-st-gallen")],
 },
 {
  "slug": "selbst-vermieten-oder-verwaltung", "cat": "Vermieten", "mins": 5, "date": "2026-11-12", "updated": "2026-12-08", "stand": "Dezember 2026",
@@ -378,7 +378,7 @@ ARTICLES = [
              ("Steuerverwaltung des Kantons Bern, Wegleitung 2024: Vermietung Ferienwohnung (Rechenbeispiel, Pauschalabzug selbst berechnet)", "https://www.wegleitung.sv.fin.be.ch/de/start/np2024/grundstuecke-im-privatvermoegen/vermietete-ferienwohnungen.html"),
              ("Eidgenössische Steuerverwaltung: Mehrwertsteuersätze", "https://www.estv.admin.ch/de/mwst-steuersaetze-schweiz"),
              ("Forvis Mazars: Mehrwertsteuer und Privatpersonen, November 2025", "https://www.forvismazars.com/ch/de/insights/swiss-tax-newsletter/swiss-tax-newsletter-november-2025/mwst-privatpersonen-auswirkungen-auf-immobilien"),
-             ("Zürcher Kantonalbank: Abschaffung des Eigenmietwerts", "https://www.zkb.ch/de/blog/immobilien/abschaffung-eigenmietwert-was-passiert.html"),
+             ("Zürcher Kantonalbank: Abschaffung des Eigenmietwerts", "https://www.zkb.ch/de/private/blog/private/immobilien/markt-trends/abschaffung-eigenmietwert-was-passiert.html"),
              ("SRF: Abstimmungsresultat vom 28. September 2025", "https://www.srf.ch/news/schweiz/abstimmung-28-september-57-7-prozent-sagen-ja-zur-abschaffung-des-eigenmietwerts")],
 },
 {
@@ -438,7 +438,7 @@ ARTICLES = [
  "sources": [("Gemeinde Grindelwald: Verordnung zum Kurtaxenreglement, gültig ab 1. Januar 2024", "https://www.gemeinde-grindelwald.ch/wp-content/uploads/2023/08/neue-Verordnung-zum-Kurtaxenreglement-gueltig-ab-01.01.2024.pdf"),
              ("Jungfrau Region Tourismus, Grindelwald: Kurtaxe, Beherbergungsabgabe und Tourismusförderungsabgabe", "https://extranet.jungfrauregion.swiss/de/resorts/grindelwald.html"),
              ("Interlaken Tourismus: Informationen für Beherbergende", "https://www.interlaken.swiss/info-service/informationen-fuer-beherbergende"),
-             ("Airbnb: Tourismusabgaben, Mitteilung vom 8. Juli 2025", "https://news.airbnb.com/de/airbnb-zieht-tourismusabgaben-automatisch-ein-jetzt-auch-im-kanton-st-gallen/"),
+             ("Airbnb: Tourismusabgaben, Mitteilung vom 8. Juli 2025", "https://news.airbnb.com/de/airbnb-zieht-tourismusabgaben-automatisch-ein-jetzt-auch-im-kanton-st-gallen"),
              ("Airbnb Hilfe-Center: Die Stadt Luzern", "https://www.airbnb.ch/help/article/3821"),
              ("Steuerverwaltung des Kantons Bern, TaxInfo: Vermietung möblierter Liegenschaften", "https://www.taxinfo.sv.fin.be.ch/taxinfo/649588d4-12bb-415e-aa77-4c26e39284a7")],
 },
@@ -713,7 +713,7 @@ ARTICLES = [
              ("Bundesamt für Raumentwicklung: Wohnungsinventar und Zweitwohnungsanteil, Datenstand 31. Oktober 2026", "https://data.geo.admin.ch/api/stac/v0.9/collections/ch.are.wohnungsinventar-zweitwohnungsanteil"),
              ("Bundesrat: Medienmitteilung zum Zweitwohnungsanteil vom 31. März 2026", "https://www.admin.ch/de/newnsb/Hqdc7I9fzT_q-r_RJkn85"),
              ("LawMedia: Gelockertes Zweitwohnungsgesetz ab 1. Oktober 2024, 16. September 2024", "https://law.ch/lawnews/2024/09/gelockertes-zweitwohnungsgesetz-br-setzt-es-auf-01-10-2024-in-kraft/"),
-             ("ch.ch: Zweit- oder Ferienwohnung kaufen", "https://www.ch.ch/de/wohnen/wohneigentum/immobilien-kaufen/zweit-oder-ferienwohnung-kaufen")],
+             ("ch.ch: Zweit- oder Ferienwohnung kaufen", "https://www.ch.ch/de/wohnen/wohneigentum/immobilien-kaufen/zweit-oder-ferienwohnung-kaufen/")],
 },
 {
  "slug": "airbnb-stockwerkeigentum", "cat": "Kosten und Steuern", "mins": 6, "date": "2026-12-03", "stand": "Dezember 2026",
@@ -1108,7 +1108,7 @@ ARTICLES = [
              ("EnergieSchweiz: Heizen mit Köpfchen, Stand Februar 2022, abgerufen am 19. November 2026", "https://pubdb.bfe.admin.ch/de/publication/download/447"),
              ("Die Mobiliar: Wasserleitung eingefroren, Stand September 2026", "https://www.mobiliar.ch/ratgeber/wasserleitung-eingefroren"),
              ("Jungfraubahnen: Jungfrau Ski Region, Skipass Saison 2026/27, abgerufen am 17. November 2026", "https://www.jungfrau.ch/de-ch/jungfrau-ski-region/"),
-             ("Jungfraubahnen: Parkhaus Lauterbrunnen, abgerufen am 17. November 2026", "https://www.jungfrau.ch/de-ch/anreise-bahnhoefe-parking/parkieren/parkhaus-lauterbrunnen/"),
+             ("Jungfraubahnen: Parkhaus Lauterbrunnen, abgerufen am 17. November 2026", "https://www.jungfrau.ch/de-ch/anreise-bahnhoefe-parking/parkhaus-lauterbrunnen/"),
              ("Airbnb Resource Center: Plan ahead for weather emergencies, 26. Juni 2024, aktualisiert 8. August 2024", "https://airbnb.com/resources/hosting-homes/a/preparing-your-spaceand-your-guestsfor-emergencies-134")],
 },
 {
@@ -1397,7 +1397,7 @@ ARTICLES = [
              ("Lauterbrunnen Tourismus: Geschäftsbericht 2025 (Logiernächte 2014 bis 2025, Herkunft der Gäste)", "https://lauterbrunnen.swiss/files/websites/lauterbrunnen.swiss/Dokumente/Gesch%C3%A4ftsberichte/Geschaeftsbericht%20LT%202025.pdf?version=2d9dd0e947a25706"),
              ("Mürren Tourismus: Geschäftsbericht 2024 (Logiernächte Saison 2023/24, Winter und Sommer)", "https://muerren.swiss/files/websites/muerren.swiss/Dokumente/Gesch%C3%A4ftsberichte/Gesch%C3%A4ftsbericht%20MT%202024.pdf?version=561820ab6df1ad4f"),
              ("Jungfrau Region Tourismus: Getting to the Jungfrau Region (Anreise Wengen und Mürren)", "https://jungfrauregion.swiss/en/destination/arrival.html"),
-             ("Jungfraubahnen: Parkhaus Lauterbrunnen", "https://www.jungfrau.ch/de-ch/anreise-bahnhoefe-parking/parkieren/parkhaus-lauterbrunnen/")],
+             ("Jungfraubahnen: Parkhaus Lauterbrunnen", "https://www.jungfrau.ch/de-ch/anreise-bahnhoefe-parking/parkhaus-lauterbrunnen/")],
 },
 {
  "slug": "ferienwohnung-interlaken-vermieten", "cat": "Vermieten", "mins": 6, "date": "2026-12-08", "stand": "Dezember 2026",
