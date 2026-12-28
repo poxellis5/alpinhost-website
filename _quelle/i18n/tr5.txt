@@ -147,3 +147,10 @@ en: Let your holiday apartment in Interlaken, Wilderswil or on Lake Brienz profe
 fr: Location pro de votre appartement à Interlaken, Wilderswil ou au lac de Brienz. Airbnb et Booking.com, ménage, hôtes.
 it: Affitto professionale del vostro appartamento a Interlaken, Wilderswil o sul lago di Brienz. Airbnb e Booking.com, pulizia, ospiti.
 es: Alquile de forma profesional su apartamento en Interlaken, Wilderswil o junto al lago de Brienz. Airbnb y Booking.com, limpieza, huéspedes.
+
+
+de: Eiger Private
+en: Eiger Private
+fr: Eiger Private
+it: Eiger Private
+es: Eiger Private
