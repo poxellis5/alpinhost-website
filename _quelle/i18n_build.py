@@ -153,7 +153,7 @@ def rewrite_links(s, de_path, lang):
             out = lang_path(p, lang)
         else:
             out = p
-        return out + (("#" + full.fragment) if full.fragment else "")
+        return out + (("?" + full.query) if full.query else "") + (("#" + full.fragment) if full.fragment else "")
     for el in s.find_all(href=True):
         if el.name == "link" and el.get("rel") in (["canonical"], ["alternate"]): continue
         if el.name == "a" or el.name == "link": el["href"] = conv(el["href"])
