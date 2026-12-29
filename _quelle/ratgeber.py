@@ -620,7 +620,7 @@ ARTICLES = [
  "faq": [("Brauche ich in der Schweiz eine Bewilligung für Airbnb?", "Eine nationale Bewilligung gibt es nicht. Einzelne Gemeinden verlangen eine Bewilligung oder Registrierung, zum Beispiel die Gemeinden im Raum Interlaken und die Stadt Luzern. Fragen Sie bei Ihrer Gemeinde nach."),
          ("Wie viele Nächte darf ich in der Stadt Luzern über Airbnb vermieten?", "Seit dem 1. Januar 2025 höchstens 90 Nächte pro Kalenderjahr für Aufenthalte unter drei Monaten. Ausgenommen sind unter anderem Tourismuszonen und die Vermietung am eigenen Hauptwohnsitz."),
          ("Darf die Stockwerkeigentümer-Gemeinschaft Airbnb verbieten?", "Ja, das Reglement kann die gewerbsmässige Kurzzeitvermietung einschränken oder verbieten. Das Bundesgericht hat 2019 ein solches Verbot geschützt.")],
- "sources": [("Bundesgesetz über Zweitwohnungen (ZWG), Art. 7 und 11", "https://lexfind.ch/tolv/248202/de"),
+ "sources": [("Bundesgesetz über Zweitwohnungen (ZWG), Art. 7 und 11", "https://www.lexfind.ch/tolv/248202/de"),
              ("Airbnb Hilfe-Center: Die Stadt Luzern", "https://www.airbnb.ch/help/article/3821"),
              ("Plattform J: Bericht vom 19. Februar 2025 zur Berner Altstadt", "https://www.plattformj.ch/artikel/229614/"),
              ("SRF: Maximal 90 Nächte in der Berner Altstadt", "https://www.srf.ch/news/maximal-90-naechte-weniger-airbnb-uebernachtungen-in-bern"),
@@ -708,7 +708,7 @@ ARTICLES = [
          ("Was ist eine altrechtliche Wohnung?", "Eine Wohnung, die am 11. März 2012 rechtmässig bestand oder rechtskräftig bewilligt war. Sie ist in der Art der Nutzung frei, unter Vorbehalt strengerer Regeln von Kanton und Gemeinde."),
          ("Darf ich eine Erstwohnung kurzzeitig an Feriengäste vermieten?", "Nein. Eine Wohnung mit Erstwohnungsauflage muss von Personen mit Hauptwohnsitz oder gleichgestellt genutzt werden. Vermieten dürfen Sie sie nur an Mieter, die dort wohnen. Für den Wechsel zu einer touristisch bewirtschafteten Wohnung braucht es eine Baubewilligung."),
          ("Wo sehe ich, ob meine Wohnung eine Nutzungsbeschränkung hat?", "Im Grundbuchauszug ist die Beschränkung angemerkt. Den genauen Wortlaut finden Sie in der Baubewilligung. Bei Unklarheit hilft die Bauverwaltung der Gemeinde.")],
- "sources": [("Bundesgesetz über Zweitwohnungen (ZWG), SR 702, Stand 1. Oktober 2024", "https://lexfind.ch/tolv/248202/de"),
+ "sources": [("Bundesgesetz über Zweitwohnungen (ZWG), SR 702, Stand 1. Oktober 2024", "https://www.lexfind.ch/tolv/248202/de"),
              ("Zweitwohnungsverordnung (ZWV), SR 702.1", "https://res.cloudinary.com/adminch/image/private/s--Dd0fjiqX--/v1719842660/Bundespublikationen/702-1d.pdf"),
              ("Bundesamt für Raumentwicklung: Wohnungsinventar und Zweitwohnungsanteil, Datenstand 31. Oktober 2026", "https://data.geo.admin.ch/api/stac/v0.9/collections/ch.are.wohnungsinventar-zweitwohnungsanteil"),
              ("Bundesrat: Medienmitteilung zum Zweitwohnungsanteil vom 31. März 2026", "https://www.admin.ch/de/newnsb/Hqdc7I9fzT_q-r_RJkn85"),
@@ -1109,7 +1109,7 @@ ARTICLES = [
              ("Die Mobiliar: Wasserleitung eingefroren, Stand September 2026", "https://www.mobiliar.ch/ratgeber/wasserleitung-eingefroren"),
              ("Jungfraubahnen: Jungfrau Ski Region, Skipass Saison 2026/27, abgerufen am 17. November 2026", "https://www.jungfrau.ch/de-ch/jungfrau-ski-region/"),
              ("Jungfraubahnen: Parkhaus Lauterbrunnen, abgerufen am 17. November 2026", "https://www.jungfrau.ch/de-ch/anreise-bahnhoefe-parking/parkhaus-lauterbrunnen/"),
-             ("Airbnb Resource Center: Plan ahead for weather emergencies, 26. Juni 2024, aktualisiert 8. August 2024", "https://airbnb.com/resources/hosting-homes/a/preparing-your-spaceand-your-guestsfor-emergencies-134")],
+             ("Airbnb Resource Center: Plan ahead for weather emergencies, 26. Juni 2024, aktualisiert 8. August 2024", "https://www.airbnb.com/resources/hosting-homes/a/preparing-your-spaceand-your-guestsfor-emergencies-134")],
 },
 {
  "slug": "ferienwohnung-reinigung-waesche", "cat": "Wohnung fit machen", "mins": 6, "date": "2026-11-24", "stand": "November 2026",
@@ -1614,7 +1614,7 @@ ARTICLES = [
              ("Airbnb Newsroom: Over 3 million pets have traveled on Airbnb since November, 4. Oktober 2022", "https://news.airbnb.com/purr-fect-stays-over-3-million-pets-have-traveled-on-airbnb-since-november")],
 },
 {
- "slug": "haustiere-ferienwohnung", "cat": "Vermieten", "mins": 6, "date": "2026-12-22", "stand": "Dezember 2026",
+ "slug": "haustiere-ferienwohnung", "cat": "Vermieten", "mins": 6, "date": "2026-12-22", "updated": "2026-12-29", "stand": "Dezember 2026",
  "h1": "Haustiere in der Ferienwohnung: erlauben oder nicht?",
  "title": "Haustiere in der Ferienwohnung: erlauben oder nicht?",
  "desc": "Hunde in der Ferienwohnung: was Airbnb und Booking.com bei Haustiergebühren erlauben, wie hoch die Gebühr sein sollte und welche Regeln ins Inserat gehören.",
@@ -1647,7 +1647,7 @@ ARTICLES = [
 <li><b>Nur für die Reinigung:</b> Die Gebühr soll den erwarteten Mehraufwand decken. Für Schäden ist sie nicht gedacht.</li>
 <li><b>Automatische Umstellung:</b> Hinterlegen Sie eine Haustiergebühr bei einem Inserat mit «Keine Haustiere», wechselt es auf «Haustiere erlaubt».</li>
 </ul>
-<p><b>Assistenztiere</b> sind keine Haustiere. Sie dürfen auch dann in die Wohnung, wenn Sie keine Haustiere erlauben, und Sie dürfen dafür keine Gebühr verlangen, auch keine Reinigungsgebühr für Tierhaare. Ausnahmen gewährt nur Airbnb. Für Tiere zur emotionalen Unterstützung gilt das nur dort, wo ein Gesetz es verlangt. Airbnb nennt dafür Kalifornien, New York, Quebec und Ontario. Sonst behandeln Sie sie wie Haustiere.</p>
+<p><b>Assistenztiere</b> sind keine Haustiere. Sie dürfen auch dann in die Wohnung, wenn Sie keine Haustiere erlauben, und Sie dürfen dafür keine Gebühr verlangen, auch keine Reinigungsgebühr für Tierhaare. Ausnahmen gewährt nur Airbnb. Für Tiere zur emotionalen Unterstützung gilt das nur dort, wo ein Gesetz es verlangt. Airbnb nennt dafür 17 US-Bundesstaaten, darunter Kalifornien und New York. Sonst behandeln Sie sie wie Haustiere.</p>
 
 <h2>Was Booking.com erlaubt</h2>
 <p>Im Extranet legen Sie unter Unterkunft, Richtlinien und Hausregeln fest, ob Tiere erlaubt sind, nicht erlaubt sind oder nur auf Anfrage. Dazu wählen Sie, ob der Aufenthalt mit Tier kostenlos ist oder ob Gebühren anfallen können. Der Gast muss die Hausregeln vor der Buchung bestätigen. Einen festen Betrag hinterlegen Sie in dieser Regel nicht. Nennen Sie die Höhe der Gebühr darum klar in der Beschreibung, damit es bei der Anreise keine Diskussion gibt.</p>
@@ -1697,7 +1697,7 @@ ARTICLES = [
          ("Was tun, wenn ein Hund etwas beschädigt?", "Schaden sofort fotografieren und Belege sammeln. Auf Airbnb stellen Sie innerhalb von 14 Tagen nach dem Check-out eine Zahlungsanfrage im Lösungscenter. Zahlt der Gast nicht, prüft Airbnb den Fall.")],
  "sources": [("Airbnb Hilfe-Center: Haustiergebühren hinzufügen (Artikel 3623)", "https://www.airbnb.com/help/article/3623"),
              ("Airbnb Resource Center: What you need to know about hosting pets, aktualisiert am 8. Januar 2025", "https://www.airbnb.com/resources/hosting-homes/a/what-you-need-to-know-about-hosting-pets-463"),
-             ("Airbnb: Richtlinie zur Barrierefreiheit, Assistenztiere (Artikel 1869)", "https://www.airbnb.com/help/article/1869"),
+             ("Airbnb: Service Animals and Emotional Support Animals Policy (Artikel 4239)", "https://www.airbnb.com/help/article/4239"),
              ("Airbnb Hilfe-Center: Rückerstattung für Schäden beantragen (Artikel 279)", "https://www.airbnb.ca/help/article/279"),
              ("Airbnb Newsroom: Over 3 million pets have traveled on Airbnb since November, 4. Oktober 2022", "https://news.airbnb.com/purr-fect-stays-over-3-million-pets-have-traveled-on-airbnb-since-november"),
              ("Booking.com Partner-Hilfe: Hausregeln festlegen", "https://partner.booking.com/en-gb/help/first-steps/first-reservations/how-can-i-set-my-house-rules-clearly-guests"),
