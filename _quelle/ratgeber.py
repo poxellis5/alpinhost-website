@@ -1779,7 +1779,7 @@ ARTICLES = [
              ("EnergieSchweiz: So verheizen Sie kein Geld mehr für Ihre Zweitwohnung, abgerufen am 29. Dezember 2026", "https://www.energieschweiz.ch/stories/zweitwohnung-heizen/"),
              ("EnergieSchweiz: Raumtemperatur, die richtige Temperatur wählen, abgerufen am 29. Dezember 2026", "https://www.energieschweiz.ch/wohnen/heizen/raumtemperatur/"),
              ("EnergieSchweiz: Rentabilitätsrechner Heizungsfernsteuerung", "https://www.energieschweiz.ch/tools/Rentabilitaetsrechner-Heizungsfernsteuerung/"),
-             ("suissetec: Merkblatt Fernsteuerung von Raumheizungen, Ausgabe 2020", "https://merkblatt.suissetec.ch/de-CH/HEIZ204/file/HEIZ204.pdf"),
+             ("Energieberatung Oberwallis: Faktenblatt Heizungsfernsteuerungen, nach suissetec Merkblatt 9 (2020), abgerufen am 30. Dezember 2026", "https://gondo.ch/wp-content/uploads/2021/12/faktenblatt-Energiefernsteuerung.pdf"),
              ("EnergieSchweiz: Mit diesen Smart Gadgets können Sie zuhause Energie sparen, abgerufen am 25. Dezember 2026", "https://www.energieschweiz.ch/stories/smart-gadgets/"),
              ("BAKOM: Abschaltung von 3G und 2G, Stand 1. Dezember 2025", "https://www.bakom.admin.ch/en/3g-and-2g-shutdown"),
              ("Swisscom: Abschaltung 3G, 16. Dezember 2025", "https://www.swisscom.ch/de/about/news/2025/12/16-abschaltung-3g.html")],
