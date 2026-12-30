@@ -1,0 +1,66 @@
+# Audit 29.12.2026: Rechtsträger, Datenschutz (GitHub Pages, Ausland, Stand)
+de: Alpinhost ist ein kleines Schweizer Team. Wir wohnen in Grindelwald und Luzern und haben 10 Jahre Erfahrung mit Airbnb und Kurzzeitvermietung. Wir kennen die Gäste aus dem Tourismus und wissen, was sie fragen, bevor sie fragen. Alpinhost ist eine Marke von Ramon Stüdeli (Einzelunternehmen).
+en: Alpinhost is a small Swiss team. We live in Grindelwald and Lucerne and have 10 years of experience with Airbnb and short-term rentals. We know guests from working in tourism and know what they will ask before they ask. Alpinhost is a brand of Ramon Stüdeli (sole proprietorship).
+fr: Alpinhost est une petite équipe suisse. Nous vivons à Grindelwald et à Lucerne et avons 10 ans d'expérience avec Airbnb et la location de courte durée. Nous connaissons les hôtes grâce au tourisme et savons ce qu'ils vont demander avant même qu'ils le fassent. Alpinhost est une marque de Ramon Stüdeli (entreprise individuelle).
+it: Alpinhost è un piccolo team svizzero. Viviamo a Grindelwald e a Lucerna e abbiamo 10 anni di esperienza con Airbnb e affitti brevi. Conosciamo gli ospiti dal turismo e sappiamo cosa chiederanno prima che lo facciano. Alpinhost è un marchio di Ramon Stüdeli (ditta individuale).
+es: Alpinhost es un pequeño equipo suizo. Vivimos en Grindelwald y Lucerna y tenemos 10 años de experiencia con Airbnb y alquiler de corta estancia. Conocemos a los huéspedes por el turismo y sabemos qué preguntarán antes de que lo hagan. Alpinhost es una marca de Ramon Stüdeli (empresa individual).
+
+de: Alpinhost ist eine Marke von Ramon Stüdeli (Einzelunternehmen), Grindelwald
+en: Alpinhost is a brand of Ramon Stüdeli (sole proprietorship), Grindelwald
+fr: Alpinhost est une marque de Ramon Stüdeli (entreprise individuelle), Grindelwald
+it: Alpinhost è un marchio di Ramon Stüdeli (ditta individuale), Grindelwald
+es: Alpinhost es una marca de Ramon Stüdeli (empresa individual), Grindelwald
+
+de: Alpinhost ist eine Marke von<br/>Ramon Stüdeli (Einzelunternehmen)
+en: Alpinhost is a brand of<br/>Ramon Stüdeli (sole proprietorship)
+fr: Alpinhost est une marque de<br/>Ramon Stüdeli (entreprise individuelle)
+it: Alpinhost è un marchio di<br/>Ramon Stüdeli (ditta individuale)
+es: Alpinhost es una marca de<br/>Ramon Stüdeli (empresa individual)
+
+de: <b>Alpinhost</b> ist eine Marke von
+en: <b>Alpinhost</b> is a brand of
+fr: <b>Alpinhost</b> est une marque de
+it: <b>Alpinhost</b> è un marchio di
+es: <b>Alpinhost</b> es una marca de
+
+de: Ramon Stüdeli, Einzelunternehmen<br/>Guggengasse 1<br/>3818 Grindelwald<br/>Schweiz
+en: Ramon Stüdeli, sole proprietorship<br/>Guggengasse 1<br/>3818 Grindelwald<br/>Switzerland
+fr: Ramon Stüdeli, entreprise individuelle<br/>Guggengasse 1<br/>3818 Grindelwald<br/>Suisse
+it: Ramon Stüdeli, ditta individuale<br/>Guggengasse 1<br/>3818 Grindelwald<br/>Svizzera
+es: Ramon Stüdeli, empresa individual<br/>Guggengasse 1<br/>3818 Grindelwald<br/>Suiza
+
+de: Ramon Stüdeli, Einzelunternehmen
+en: Ramon Stüdeli, sole proprietorship
+fr: Ramon Stüdeli, entreprise individuelle
+it: Ramon Stüdeli, ditta individuale
+es: Ramon Stüdeli, empresa individual
+
+de: Ramon Stüdeli, Einzelunternehmen, Marke Alpinhost, Guggengasse 1, 3818 Grindelwald, Schweiz. Kontakt: <a href="{H0}">info@alpinhost.ch</a> oder WhatsApp wie im Impressum angegeben.
+en: Ramon Stüdeli, sole proprietorship, brand Alpinhost, Guggengasse 1, 3818 Grindelwald, Switzerland. Contact: <a href="{H0}">info@alpinhost.ch</a> or WhatsApp as stated in the imprint.
+fr: Ramon Stüdeli, entreprise individuelle, marque Alpinhost, Guggengasse 1, 3818 Grindelwald, Suisse. Contact : <a href="{H0}">info@alpinhost.ch</a> ou WhatsApp, comme indiqué dans les mentions légales.
+it: Ramon Stüdeli, ditta individuale, marchio Alpinhost, Guggengasse 1, 3818 Grindelwald, Svizzera. Contatto: <a href="{H0}">info@alpinhost.ch</a> o WhatsApp come indicato nelle note legali.
+es: Ramon Stüdeli, empresa individual, marca Alpinhost, Guggengasse 1, 3818 Grindelwald, Suiza. Contacto: <a href="{H0}">info@alpinhost.ch</a> o WhatsApp como figura en el aviso legal.
+
+de: Diese Website liegt bei GitHub Pages, einem Dienst von GitHub, Inc. (USA). Beim Aufruf verarbeitet GitHub technisch notwendige Daten wie die IP-Adresse, um die Seiten auszuliefern und zu schützen. Die Schriften liegen auf unserem eigenen Server, es werden keine Inhalte von Google geladen.
+en: This website is hosted on GitHub Pages, a service of GitHub, Inc. (USA). When you visit it, GitHub processes technically necessary data such as your IP address to deliver and protect the pages. Fonts are hosted on our own server, no content is loaded from Google.
+fr: Ce site est hébergé sur GitHub Pages, un service de GitHub, Inc. (États-Unis). Lors de la consultation, GitHub traite des données techniquement nécessaires comme l'adresse IP afin de fournir et de protéger les pages. Les polices sont hébergées sur notre propre serveur, aucun contenu n'est chargé depuis Google.
+it: Questo sito è ospitato su GitHub Pages, un servizio di GitHub, Inc. (USA). Durante la visita GitHub tratta dati tecnicamente necessari come l'indirizzo IP per fornire e proteggere le pagine. I caratteri sono ospitati sul nostro server, nessun contenuto viene caricato da Google.
+es: Este sitio está alojado en GitHub Pages, un servicio de GitHub, Inc. (EE. UU.). Al visitarlo, GitHub trata datos técnicamente necesarios como la dirección IP para servir y proteger las páginas. Las fuentes están alojadas en nuestro propio servidor y no se carga ningún contenido de Google.
+
+de: Übermittlung ins Ausland
+en: Transfer abroad
+fr: Transfert à l'étranger
+it: Trasferimento all'estero
+es: Transferencia al extranjero
+
+de: GitHub (Website), Netlify (Formularversand und Besuchszähler) und WhatsApp (Meta) haben ihren Sitz in den USA. Dabei können Personendaten in die USA übermittelt werden, gestützt auf anerkannte Garantien wie das Swiss-U.S. Data Privacy Framework oder Standardvertragsklauseln.
+en: GitHub (website), Netlify (form delivery and visit counter) and WhatsApp (Meta) are based in the USA. Personal data may therefore be transferred to the USA, on the basis of recognised safeguards such as the Swiss-U.S. Data Privacy Framework or standard contractual clauses.
+fr: GitHub (site web), Netlify (envoi du formulaire et compteur de visites) et WhatsApp (Meta) ont leur siège aux États-Unis. Des données personnelles peuvent donc être transférées aux États-Unis, sur la base de garanties reconnues comme le Swiss-U.S. Data Privacy Framework ou des clauses contractuelles types.
+it: GitHub (sito web), Netlify (invio del modulo e contatore delle visite) e WhatsApp (Meta) hanno sede negli USA. I dati personali possono quindi essere trasferiti negli USA, sulla base di garanzie riconosciute come lo Swiss-U.S. Data Privacy Framework o clausole contrattuali standard.
+es: GitHub (sitio web), Netlify (envío del formulario y contador de visitas) y WhatsApp (Meta) tienen su sede en EE. UU. Por ello pueden transferirse datos personales a EE. UU., con base en garantías reconocidas como el Swiss-U.S. Data Privacy Framework o cláusulas contractuales tipo.
+
+de: Stand: 29. Dezember 2026
+en: Version: 29 December 2026
+fr: Version : 29 décembre 2026
+it: Versione: 29 dicembre 2026
+es: Versión: 29 de diciembre de 2026

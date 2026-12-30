@@ -10,12 +10,6 @@ fr: Appartements en ville pour voyageurs d'affaires et touristes urbains, plus l
 it: Appartamenti in città per viaggiatori d'affari e turisti, più i dintorni fino a Thun.
 es: Pisos urbanos para viajeros de negocios y turistas, además de los alrededores hasta Thun.
 
-de: R&amp;B Digital Market KlG<br/>Kellerstrasse 29<br/>6005 Luzern<br/>Schweiz
-en: R&amp;B Digital Market KlG<br/>Kellerstrasse 29<br/>6005 Lucerne<br/>Switzerland
-fr: R&amp;B Digital Market KlG<br/>Kellerstrasse 29<br/>6005 Lucerne<br/>Suisse
-it: R&amp;B Digital Market KlG<br/>Kellerstrasse 29<br/>6005 Lucerna<br/>Svizzera
-es: R&amp;B Digital Market KlG<br/>Kellerstrasse 29<br/>6005 Lucerna<br/>Suiza
-
 de: Für Eigentümer in der Nähe, die Reinigung und Schlüssel selbst organisieren.
 en: For owners nearby who organise cleaning and keys themselves.
 fr: Pour les propriétaires à proximité qui organisent eux-mêmes le ménage et les clés.
@@ -466,12 +460,6 @@ fr: À Weggis, Vitznau et Gersau, les hôtes recherchent la vue sur le lac, le c
 it: A Weggis, Vitznau e Gersau gli ospiti cercano vista lago, tranquillità e un buon collegamento in battello. Mostriamo proprio questo nell'annuncio e spieghiamo l'arrivo in battello, treno o auto.
 es: En Weggis, Vitznau y Gersau los huéspedes buscan vistas al lago, tranquilidad y buena conexión en barco. Mostramos justo eso en el anuncio y explicamos cómo llegar en barco, tren o coche.
 
-de: R&amp;B Digital Market KlG, Marke Alpinhost, Kellerstrasse 29, 6005 Luzern. Kontakt: <a href="{H0}">info@alpinhost.ch</a> oder WhatsApp wie im Impressum angegeben.
-en: R&amp;B Digital Market KlG, brand Alpinhost, Kellerstrasse 29, 6005 Lucerne, Switzerland. Contact: <a href="{H0}">info@alpinhost.ch</a> or WhatsApp as stated in the imprint.
-fr: R&amp;B Digital Market KlG, marque Alpinhost, Kellerstrasse 29, 6005 Lucerne, Suisse. Contact : <a href="{H0}">info@alpinhost.ch</a> ou WhatsApp, comme indiqué dans les mentions légales.
-it: R&amp;B Digital Market KlG, marchio Alpinhost, Kellerstrasse 29, 6005 Lucerna, Svizzera. Contatto: <a href="{H0}">info@alpinhost.ch</a> o WhatsApp come indicato nelle note legali.
-es: R&amp;B Digital Market KlG, marca Alpinhost, Kellerstrasse 29, 6005 Lucerna, Suiza. Contacto: <a href="{H0}">info@alpinhost.ch</a> o WhatsApp como figura en el aviso legal.
-
 de: Auf den Übernachtungsumsatz nach Abzug der Plattformgebühr. Die Reinigungsgebühr zahlt der Gast zusätzlich, darauf verlangen wir keine Provision. Steht die Wohnung leer, zahlen Sie nichts.
 en: On nightly revenue after the platform fee. The guest pays the cleaning fee on top, and we charge no commission on it. If the apartment is empty, you pay nothing.
 fr: Sur le revenu des nuitées après déduction des frais de plateforme. L'hôte paie les frais de ménage en plus, sans commission de notre part. Si le logement est vide, vous ne payez rien.
@@ -496,23 +484,11 @@ fr: Nous ne gagnons que si votre logement est réservé. En Suisse, 15 à 25 % s
 it: Guadagniamo solo se il Suo appartamento viene prenotato. In Svizzera è usuale dal 15 al 25 per cento, secondo i servizi e la base di calcolo. Diciamo apertamente su cosa si calcola la nostra percentuale.
 es: Solo ganamos si su apartamento se reserva. En Suiza lo habitual es entre el 15 y el 25 por ciento, según los servicios y la base de cálculo. Decimos abiertamente sobre qué se calcula nuestro porcentaje.
 
-de: Beim Aufruf der Website verarbeitet unser Hosting-Anbieter technisch notwendige Daten wie die IP-Adresse. Die Schriften werden von Google Fonts geladen. Dabei wird Ihre IP-Adresse an Google übermittelt.
-en: When you visit the website, our hosting provider processes technically necessary data such as your IP address. Fonts are loaded from Google Fonts, which transmits your IP address to Google.
-fr: Lors de la consultation du site, notre hébergeur traite des données techniquement nécessaires comme l'adresse IP. Les polices sont chargées depuis Google Fonts, ce qui transmet votre adresse IP à Google.
-it: Quando visita il sito, il nostro provider di hosting tratta dati tecnicamente necessari come l'indirizzo IP. I caratteri vengono caricati da Google Fonts, che riceve così il Suo indirizzo IP.
-es: Al visitar el sitio, nuestro proveedor de alojamiento trata datos técnicamente necesarios como la dirección IP. Las fuentes se cargan desde Google Fonts, que recibe así su dirección IP.
-
 de: Ein Gast findet den Schlüssel nicht, die Heizung streikt oder im Winter liegt Schnee vor der Tür: In Grindelwald sind wir in kurzer Zeit selbst in der Wohnung. Reinigung und Kontrolle laufen über unser Team im Dorf.
 en: A guest can't find the key, the heating fails or there is snow in front of the door in winter: in Grindelwald we are at the apartment ourselves within a short time. Cleaning and inspection are handled by our team in the village.
 fr: Un hôte ne trouve pas la clé, le chauffage tombe en panne ou la neige bloque la porte en hiver : à Grindelwald, nous sommes rapidement sur place nous-mêmes. Ménage et contrôle sont assurés par notre équipe au village.
 it: Un ospite non trova la chiave, il riscaldamento si guasta o in inverno c'è neve davanti alla porta: a Grindelwald siamo in breve tempo nell'appartamento di persona. Pulizia e controllo li gestisce la nostra squadra in paese.
 es: Un huésped no encuentra la llave, la calefacción falla o en invierno hay nieve delante de la puerta: en Grindelwald estamos en el apartamento en poco tiempo. La limpieza y la revisión las hace nuestro equipo en el pueblo.
-
-de: Alpinhost ist ein kleines Schweizer Team. Wir wohnen in Grindelwald und Luzern und haben 10 Jahre Erfahrung mit Airbnb und Kurzzeitvermietung. Wir kennen die Gäste aus dem Tourismus und wissen, was sie fragen, bevor sie fragen. Alpinhost ist eine Marke der R&amp;B Digital Market KlG.
-en: Alpinhost is a small Swiss team. We live in Grindelwald and Lucerne and have 10 years of experience with Airbnb and short-term rentals. We know guests from working in tourism and know what they will ask before they ask. Alpinhost is a brand of R&amp;B Digital Market KlG.
-fr: Alpinhost est une petite équipe suisse. Nous vivons à Grindelwald et à Lucerne et avons 10 ans d'expérience avec Airbnb et la location de courte durée. Nous connaissons les hôtes grâce au tourisme et savons ce qu'ils vont demander avant même qu'ils le fassent. Alpinhost est une marque de R&amp;B Digital Market KlG.
-it: Alpinhost è un piccolo team svizzero. Viviamo a Grindelwald e a Lucerna e abbiamo 10 anni di esperienza con Airbnb e affitti brevi. Conosciamo gli ospiti dal turismo e sappiamo cosa chiederanno prima che lo facciano. Alpinhost è un marchio di R&amp;B Digital Market KlG.
-es: Alpinhost es un pequeño equipo suizo. Vivimos en Grindelwald y Lucerna y tenemos 10 años de experiencia con Airbnb y alquiler de corta estancia. Conocemos a los huéspedes por el turismo y sabemos qué preguntarán antes de que lo hagan. Alpinhost es una marca de R&amp;B Digital Market KlG.
 
 de: Zum Start besuchen wir die Wohnung, machen die Bestandesaufnahme und organisieren die Fotos. Danach arbeiten wir mit einem geprüften Reinigungsteam vor Ort, das nach unserer Checkliste reinigt und jede Kontrolle mit Fotos dokumentiert.
 en: At the start we visit the apartment, take an inventory and organise the photos. After that we work with a vetted local cleaning team that cleans to our checklist and documents every inspection with photos.
@@ -621,18 +597,6 @@ en: Company
 fr: Entreprise
 it: Azienda
 es: Empresa
-
-de: Alpinhost ist eine Marke der R&amp;B Digital Market KlG
-en: Alpinhost is a brand of R&amp;B Digital Market KlG
-fr: Alpinhost est une marque de R&amp;B Digital Market KlG
-it: Alpinhost è un marchio di R&amp;B Digital Market KlG
-es: Alpinhost es una marca de R&amp;B Digital Market KlG
-
-de: Alpinhost ist eine Marke der R&B Digital Market KlG
-en: Alpinhost is a brand of R&B Digital Market KlG
-fr: Alpinhost est une marque de R&B Digital Market KlG
-it: Alpinhost è un marchio di R&B Digital Market KlG
-es: Alpinhost es una marca de R&B Digital Market KlG
 
 de: Rechner
 en: Calculator

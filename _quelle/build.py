@@ -55,7 +55,9 @@ nav.main .sub a:hover,nav.main .sub a:focus-visible{background:var(--lake-soft);
 .tt-photo figcaption{position:absolute;left:10px;bottom:10px;font-family:var(--mono);font-size:11.5px;background:rgba(10,20,28,.62);color:#fff;padding:5px 9px;border-radius:6px}
 @media (max-width:900px){.tt-wrap{grid-template-columns:1fr}.tt-photo{min-height:220px}}
 .footlinks{display:grid;gap:4px}
-.footlinks a{color:var(--muted);text-decoration:none}
+.footlinks a{color:var(--muted);text-decoration:none;display:block;padding:5px 0}
+h1,h2{overflow-wrap:break-word}.hero-grid>*{min-width:0}
+footer a[href^="mailto:"]{display:inline-block;padding:5px 0}
 .footlinks a:hover{color:var(--ink)}
 .legal .prose{max-width:72ch}
 .prose>*{min-width:0}
@@ -253,9 +255,8 @@ def head(title, desc, path, root, schema_list, ogimg="img/og-grindelwald-eiger.j
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" href="/img/logo/alpinhost-icon-192.png" type="image/png" sizes="192x192">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;700;800&family=Figtree:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="preload" href="/assets/fonts/figtree-latin-dab710.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/schibsted-grotesk-latin-f5ed7f.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{root}assets/site.css?v={AV_CSS}">
 {schemas}
 """
@@ -266,7 +267,7 @@ ORG = {
   "description":"Ferienwohnungs-Management für Airbnb und Booking.com in der ganzen Schweiz. Vor Ort in der Jungfrau Region, in Bern und in der Innerschweiz.",
   "image":DOMAIN+"/img/grindelwald-eiger-1600.webp","logo":DOMAIN+"/img/logo/alpinhost-logo.png",
   "email":"info@alpinhost.ch",
-  "parentOrganization":{"@type":"Organization","name":"R&B Digital Market KlG","address":{"@type":"PostalAddress","streetAddress":"Kellerstrasse 29","postalCode":"6005","addressLocality":"Luzern","addressCountry":"CH"}},
+  "parentOrganization":{"@type":"Organization","name":"Ramon Stüdeli, Einzelunternehmen","address":{"@type":"PostalAddress","streetAddress":"Guggengasse 1","postalCode":"3818","addressLocality":"Grindelwald","addressCountry":"CH"}},
   "areaServed":[{"@type":"Country","name":"Schweiz"},{"@type":"Place","name":"Jungfrau Region"},{"@type":"City","name":"Grindelwald"},{"@type":"City","name":"Interlaken"},{"@type":"City","name":"Lauterbrunnen"},{"@type":"City","name":"Wengen"},{"@type":"City","name":"Luzern"},{"@type":"City","name":"Bern"}],
   "knowsLanguage":["de","en","fr","it","es"],
   "makesOffer":[
@@ -318,7 +319,7 @@ def footer(root, credits=""):
   <div class="wrap">
     <div><b>Alpinhost</b><br>Ferienwohnungs-Management für Airbnb und Booking.com in der ganzen Schweiz.<br><br>WhatsApp und Telefon: {PHONE}<br>E-Mail: <a href="mailto:info@alpinhost.ch" style="color:inherit">info@alpinhost.ch</a></div>
     <div class="footlinks"><b>Regionen</b>{reg}</div>
-    <div class="footlinks"><b>Unternehmen</b><a href="{root}ueber-uns/">Über uns</a><a href="{root}#preise">Preise</a><a href="{root}#fragen">Fragen</a><a href="{root}ratgeber/" data-de-only>Ratgeber</a><a href="{root}impressum/">Impressum</a><a href="{root}datenschutz/">Datenschutz</a><span>Alpinhost ist eine Marke der R&amp;B Digital Market KlG</span><span style="margin-top:8px">Schwesterunternehmen</span><a href="https://grindelwaldexperiences.ch/" rel="noopener">Grindelwald Experiences</a><a href="https://www.oberlandflights.com/" rel="noopener">Oberland Flights</a></div>
+    <div class="footlinks"><b>Unternehmen</b><a href="{root}ueber-uns/">Über uns</a><a href="{root}#preise">Preise</a><a href="{root}#fragen">Fragen</a><a href="{root}ratgeber/" data-de-only>Ratgeber</a><a href="{root}impressum/">Impressum</a><a href="{root}datenschutz/">Datenschutz</a><span>Alpinhost ist eine Marke von Ramon Stüdeli (Einzelunternehmen), Grindelwald</span><span style="margin-top:8px">Schwesterunternehmen</span><a href="https://grindelwaldexperiences.ch/" rel="noopener">Grindelwald Experiences</a><a href="https://www.oberlandflights.com/" rel="noopener">Oberland Flights</a></div>
     <p class="credits">Fotos: Wikimedia Commons. Grindelwald mit Eiger und Kapellbrücke Luzern: Leonhard Lenz, CC0 · Frühling über Grindelwald: Speedy Füllemann, CC BY 3.0 · Winter bei Grindelwald: Robert Campbell KOR, CC BY 2.0 · Bern Altstadt: August Geyler, CC BY-SA 4.0 · Weggis: Arkelin, CC BY 4.0 · Interlaken vom Harder Kulm: Ank Kumar, CC BY-SA 4.0 · Lauterbrunnental: Chensiyuan, CC BY-SA 4.0 · Wengen im Winter: Jpatokal, CC BY-SA 4.0 · Schlüsselbox: Brainy J, CC0. Marktdaten: GuestFavorites, Dezember 2025 bis November 2026.</p>{f'<p class="credits" data-de-only>{credits}</p>' if credits else ""}
   </div>
 </footer>"""
@@ -358,7 +359,11 @@ def write(path, html):
 
 # ---------- assets
 os.makedirs(OUT + "/assets", exist_ok=True)
-open(OUT + "/assets/site.css", "w").write(CSS + EXTRA_CSS)
+FONT_CSS = open("fonts/fonts.css", encoding="utf-8").read()   # Schriften selbst gehostet (Audit 29.12.2026), OFL
+os.makedirs(OUT + "/assets/fonts", exist_ok=True)
+for _f in os.listdir("fonts"):
+    if _f.endswith(".woff2"): shutil.copy("fonts/" + _f, OUT + "/assets/fonts/" + _f)
+open(OUT + "/assets/site.css", "w").write(FONT_CSS + CSS + EXTRA_CSS)
 JS_SAFE = JS.replace('document.getElementById("calcform").addEventListener("change", calc);\n  calc();',
   'var cf=document.getElementById("calcform"); if(cf){ cf.addEventListener("change", calc); calc(); }')
 JS_SAFE = JS_SAFE.replace('  var f = document.getElementById("leadform");\n  f.addEventListener(', '  var f = document.getElementById("leadform");\n  if (f) f.addEventListener(')
@@ -387,7 +392,7 @@ JS_SAFE += """
     var us=(new URLSearchParams(location.search).get("utm_source")||"").toLowerCase(),rh="";
     try{ rh=document.referrer?new URL(document.referrer).hostname.replace(/^www\\./,""):""; }catch(x){}
     var KN=[["chatgpt","chatgpt"],["openai","chatgpt"],["perplexity","perplexity"],["gemini","gemini"],["copilot","copilot"],["claude.ai","claude"],["google","google"],["bing","bing"],["duckduckgo","duckduckgo"],["yahoo","yahoo"],["grindelwaldexperiences","grindelwaldexperiences"],["jungfrauflights","oberlandflights"],["oberlandflights","oberlandflights"],["linkedin","linkedin"],["instagram","instagram"],["facebook","facebook"]],kn=function(x){ if(x) for(var k=0;k<KN.length;k++) if(x.indexOf(KN[k][0])>=0) return KN[k][1]; return ""; },own=rh.indexOf("alpinhost")>=0;
-    /* Ramon 26.12.2026 (wie GE 21.12.): verweisende Website zaehlt vor utm_source */
+    /* verweisende Website zaehlt vor utm_source */
     if(!own) SRC=kn(rh); if(!SRC&&rh&&!own) SRC=("ref:"+rh).slice(0,40); if(!SRC) SRC=kn(us)||(us?("utm:"+us).slice(0,40):"direct");
     sessionStorage.setItem("ah-src",SRC); hit("visit","",{bl:navigator.language||"",r:rh&&rh.indexOf("alpinhost")<0?document.referrer.split(/[?#]/)[0]:""}); } else hit("page"); }catch(x){ SRC=SRC||"direct"; }
   var lf=document.getElementById("leadform"); if(lf) lf.addEventListener("submit",function(){ hit("lead"); });
@@ -397,7 +402,7 @@ JS_SAFE += """
 """
 open(OUT + "/assets/site.js", "w").write(JS_SAFE)
 import hashlib
-AV_CSS = hashlib.md5((CSS + EXTRA_CSS).encode()).hexdigest()[:8]
+AV_CSS = hashlib.md5((FONT_CSS + CSS + EXTRA_CSS).encode()).hexdigest()[:8]
 AV_JS = hashlib.md5(JS_SAFE.encode()).hexdigest()[:8]
 open(OUT + "/favicon.svg", "w").write('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"><rect width="40" height="40" rx="9" fill="#0F2230"/><path d="M7 27 L16 13 L21 20 L25 15 L33 27 Z" fill="#F2F5F6"/><path d="M7 31 H33" stroke="#1C5E74" stroke-width="2.4" stroke-linecap="round"/></svg>')
 
@@ -507,18 +512,20 @@ def legal(slug, title, h1, html):
     write(slug + "/index.html", page_shell(h, b, root))
 
 legal("impressum", "Impressum | Alpinhost", "Impressum",
- f"""<p><b>Alpinhost</b> ist eine Marke der</p><p>R&amp;B Digital Market KlG<br>Kellerstrasse 29<br>6005 Luzern<br>Schweiz</p>
+ f"""<p><b>Alpinhost</b> ist eine Marke von</p><p>Ramon Stüdeli, Einzelunternehmen<br>Guggengasse 1<br>3818 Grindelwald<br>Schweiz</p>
 <p>WhatsApp und Telefon: {PHONE}<br>E-Mail: <a href="mailto:info@alpinhost.ch">info@alpinhost.ch</a></p>
 <h2>Haftung</h2><p>Die Angaben auf dieser Website wurden sorgfältig erstellt. Ertragsschätzungen sind unverbindlich und stellen keine Garantie dar.</p>
 <h2>Bildnachweis</h2><p>Die Fotos stammen von Wikimedia Commons. Die Urheber und Lizenzen sind in der Fusszeile jeder Seite aufgeführt.</p>""")
 
 legal("datenschutz", "Datenschutz | Alpinhost", "Datenschutzerklärung",
  """<p>Wir nehmen den Schutz Ihrer Daten ernst und bearbeiten Personendaten nach dem Schweizer Datenschutzgesetz (DSG).</p>
-<h2>Verantwortlich</h2><p>R&amp;B Digital Market KlG, Marke Alpinhost, Kellerstrasse 29, 6005 Luzern. Kontakt: <a href="mailto:info@alpinhost.ch">info@alpinhost.ch</a> oder WhatsApp wie im Impressum angegeben.</p>
+<h2>Verantwortlich</h2><p>Ramon Stüdeli, Einzelunternehmen, Marke Alpinhost, Guggengasse 1, 3818 Grindelwald, Schweiz. Kontakt: <a href="mailto:info@alpinhost.ch">info@alpinhost.ch</a> oder WhatsApp wie im Impressum angegeben.</p>
 <h2>Anfragen</h2><p>Wenn Sie das Formular absenden, erhalten wir Ihre Angaben per E-Mail. Für die Übermittlung nutzen wir einen eigenen Versand über den Dienst Netlify, der die Angaben an unser Postfach weiterleitet. Ist dieser nicht erreichbar, übernimmt der Dienst FormSubmit. Wählen Sie WhatsApp, wird Ihre Nachricht in WhatsApp vorbereitet und erst gesendet, wenn Sie selbst auf Senden tippen. Wir verwenden Ihre Angaben nur, um Ihre Anfrage zu beantworten.</p>
 <h2>Keine Cookies, nur anonyme Besuchszahlen</h2><p>Diese Website setzt keine Cookies und verwendet keine Werbedienste. Um zu sehen, wie Eigentümer uns finden, zählen wir pro Tag anonym, von welcher Art Quelle ein Besuch kommt (zum Beispiel Suchmaschine, KI-Assistent oder direkt), in welcher Sprache die Seite gelesen wird, welche Seiten aufgerufen und wie lange und wie weit sie gelesen werden, von welcher Website ein Besuch kommt, Land und Ort (von Netlify aus der IP-Adresse abgeleitet), Gerätetyp, Betriebssystem, Browser, Browsersprache, Uhrzeit und Wochentag sowie ob eine Anfrage abgeschickt wurde. Wir speichern dabei keine IP-Adresse und keine Personendaten, es sind nur Zähler ohne Bezug zu einer Person. Die Zähler liegen bei Netlify im Konto unserer Schwesterfirma Grindelwald Experiences.</p>
-<h2>Hosting und Schriften</h2><p>Beim Aufruf der Website verarbeitet unser Hosting-Anbieter technisch notwendige Daten wie die IP-Adresse. Die Schriften werden von Google Fonts geladen. Dabei wird Ihre IP-Adresse an Google übermittelt.</p>
-<h2>Ihre Rechte</h2><p>Sie können jederzeit Auskunft über Ihre bei uns gespeicherten Daten verlangen und deren Berichtigung oder Löschung beantragen.</p>""")
+<h2>Hosting und Schriften</h2><p>Diese Website liegt bei GitHub Pages, einem Dienst von GitHub, Inc. (USA). Beim Aufruf verarbeitet GitHub technisch notwendige Daten wie die IP-Adresse, um die Seiten auszuliefern und zu schützen. Die Schriften liegen auf unserem eigenen Server, es werden keine Inhalte von Google geladen.</p>
+<h2>Übermittlung ins Ausland</h2><p>GitHub (Website), Netlify (Formularversand und Besuchszähler) und WhatsApp (Meta) haben ihren Sitz in den USA. Dabei können Personendaten in die USA übermittelt werden, gestützt auf anerkannte Garantien wie das Swiss-U.S. Data Privacy Framework oder Standardvertragsklauseln.</p>
+<h2>Ihre Rechte</h2><p>Sie können jederzeit Auskunft über Ihre bei uns gespeicherten Daten verlangen und deren Berichtigung oder Löschung beantragen.</p>
+<p>Stand: 29. Dezember 2026</p>""")
 
 # ---------- Ueber uns (Text von Ramon freigegeben, Variante B, 19.11.2026)
 TEAM = ["Roger Schuppisser", "Ramon Stüdeli"]
@@ -574,7 +581,7 @@ write("sitemap.xml", sm)
 write("robots.txt", f"User-agent: *\nAllow: /\n\nUser-agent: GPTBot\nAllow: /\n\nUser-agent: OAI-SearchBot\nAllow: /\n\nUser-agent: ClaudeBot\nAllow: /\n\nUser-agent: PerplexityBot\nAllow: /\n\nUser-agent: Google-Extended\nAllow: /\n\nSitemap: {DOMAIN}/sitemap.xml\n")
 llms = f"""# Alpinhost
 
-> Alpinhost vermietet und betreut Ferienwohnungen auf Airbnb und Booking.com in der ganzen Schweiz. Vor Ort in der Jungfrau Region (Grindelwald, Interlaken, Lauterbrunnen, Wengen, Mürren), in Bern und in der Innerschweiz (Luzern, Vierwaldstättersee). Marke der R&B Digital Market KlG. 10 Jahre Erfahrung mit Airbnb und Kurzzeitvermietung.
+> Alpinhost vermietet und betreut Ferienwohnungen auf Airbnb und Booking.com in der ganzen Schweiz. Vor Ort in der Jungfrau Region (Grindelwald, Interlaken, Lauterbrunnen, Wengen, Mürren), in Bern und in der Innerschweiz (Luzern, Vierwaldstättersee). Marke von Ramon Stüdeli (Einzelunternehmen), Guggengasse 1, 3818 Grindelwald. 10 Jahre Erfahrung mit Airbnb und Kurzzeitvermietung.
 
 ## Konditionen
 - Basis: Inserat, Preise, Gästebetreuung, Monatsbericht

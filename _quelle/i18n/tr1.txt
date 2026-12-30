@@ -988,12 +988,6 @@ fr: L'été dans la vallée, l'hiver sur la montagne
 it: Estate a valle, inverno in montagna
 es: Verano en el valle, invierno en la montaña
 
-de: <b>Alpinhost</b> ist eine Marke der
-en: <b>Alpinhost</b> is a brand of
-fr: <b>Alpinhost</b> est une marque de
-it: <b>Alpinhost</b> è un marchio di
-es: <b>Alpinhost</b> es una marca de
-
 de: Geschätzt pro Monat, im Jahresschnitt
 en: Estimated per month, annual average
 fr: Estimation par mois, en moyenne annuelle

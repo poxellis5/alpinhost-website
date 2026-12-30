@@ -114,6 +114,9 @@ section.block{padding-block:84px}
 .tt td:first-child{color:var(--glow);white-space:nowrap;width:92px}
 .tt td:nth-child(2){color:#fff;font-weight:500;white-space:nowrap;width:220px}
 .tt td:last-child{color:#B8C7CF;font-family:var(--body);font-size:15px}
+/* Wochenablauf: wird der Platz schmaler als die Tabelle, Zeilen untereinander (Audit 29.12.2026) */
+.tt{container-type:inline-size}
+@container (max-width:559px){.tt table{min-width:0}.tt table,.tt tbody,.tt tr,.tt td{display:block;width:auto}.tt tr{padding:12px 0;border-top:1px solid rgba(255,255,255,.12)}.tt td{border-top:0;padding:0}.tt td:first-child,.tt td:nth-child(2){display:inline;width:auto;white-space:normal}.tt td:first-child{margin-right:10px}.tt td:last-child{padding-top:4px}}
 
 /* Pricing */
 .pricing{display:grid;grid-template-columns:1fr 1fr;gap:20px}
@@ -522,7 +525,7 @@ footer .credits{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18
     <div class="text">
       <p class="eyebrow">Über uns</p>
       <h2>Wir wohnen dort, wo Ihre Gäste Ferien machen.</h2>
-      <p>Alpinhost ist ein kleines Schweizer Team. Wir wohnen in Grindelwald und Luzern und haben 10 Jahre Erfahrung mit Airbnb und Kurzzeitvermietung. Wir kennen die Gäste aus dem Tourismus und wissen, was sie fragen, bevor sie fragen. Alpinhost ist eine Marke der R&amp;B Digital Market KlG.</p>
+      <p>Alpinhost ist ein kleines Schweizer Team. Wir wohnen in Grindelwald und Luzern und haben 10 Jahre Erfahrung mit Airbnb und Kurzzeitvermietung. Wir kennen die Gäste aus dem Tourismus und wissen, was sie fragen, bevor sie fragen. Alpinhost ist eine Marke von Ramon Stüdeli (Einzelunternehmen).</p>
       <div class="checks">
         <div><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.2"/></svg><span><b>Ihre Konten bleiben Ihre.</b> Die Plattform zahlt direkt an Sie aus. Wir verwalten kein Geld von Eigentümern.</span></div>
         <div><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.2"/></svg><span><b>Erlebnisse für Ihre Gäste.</b> Gäste in der Jungfrau Region bekommen Tipps und buchbare Erlebnisse von Grindelwald Experiences.</span></div>
@@ -602,7 +605,7 @@ footer .credits{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18
 <footer>
   <div class="wrap">
     <div><b>Alpinhost</b><br>Ferienwohnungs-Management für Airbnb und Booking.com in der ganzen Schweiz.</div>
-    <div><b>Impressum</b><br>Alpinhost ist eine Marke der<br>R&amp;B Digital Market KlG</div>
+    <div><b>Impressum</b><br>Alpinhost ist eine Marke von<br>Ramon Stüdeli (Einzelunternehmen)</div>
     <div><b>Vor Ort</b><br>Jungfrau Region · Bern · Innerschweiz</div>
     <p class="credits">Fotos: Grindelwald mit Eiger, Leonhard Lenz, Wikimedia Commons, CC0 · Frühling über Grindelwald, Speedy Füllemann, Wikimedia Commons, CC BY 3.0 · Winter bei Grindelwald, Robert Campbell KOR, Wikimedia Commons, CC BY 2.0. Marktdaten: Airbtics (Airbnb-Gastgeber Interlaken-Oberhasli und Luzern), Stand November 2026. Airbnb-Gebühr 15,5 % gemäss Blick.</p>
   </div>
@@ -692,7 +695,7 @@ footer .credits{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18
     var pkg=card.querySelector(".choose").dataset.pkg;
     card.addEventListener("click", function(e){ if(e.target.closest("summary,details p")) return; e.preventDefault(); openModal(pkg); });
   });
-  // Ramon 8.12.2026: eigener Versand zuerst (Netlify-Funktion), FormSubmit nur noch als Reserve (war ab 7.12. ausgefallen).
+  // eigener Versand zuerst (Netlify-Funktion), FormSubmit nur als Reserve
   var EPS=["https://grindelwaldexperiences.ch/.netlify/functions/kontakt","https://formsubmit.co/ajax/info@alpinhost.ch"], WA="https://wa.me/41762758196?text=";
   function fv(id){ return document.getElementById(id).value.trim(); }
   function sendMail(data, msg, btn, waUrl){

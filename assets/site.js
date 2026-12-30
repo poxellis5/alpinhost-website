@@ -81,7 +81,7 @@
     var pkg=card.querySelector(".choose").dataset.pkg;
     card.addEventListener("click", function(e){ if(e.target.closest("summary,details p")) return; e.preventDefault(); openModal(pkg); });
   });
-  // Ramon 8.12.2026: eigener Versand zuerst (Netlify-Funktion), FormSubmit nur noch als Reserve (war ab 7.12. ausgefallen).
+  // eigener Versand zuerst (Netlify-Funktion), FormSubmit nur als Reserve
   var EPS=["https://grindelwaldexperiences.ch/.netlify/functions/kontakt","https://formsubmit.co/ajax/info@alpinhost.ch"], WA="https://wa.me/41762758196?text=";
   function fv(id){ return document.getElementById(id).value.trim(); }
   function sendMail(data, msg, btn, waUrl){
@@ -161,7 +161,7 @@
     var us=(new URLSearchParams(location.search).get("utm_source")||"").toLowerCase(),rh="";
     try{ rh=document.referrer?new URL(document.referrer).hostname.replace(/^www\./,""):""; }catch(x){}
     var KN=[["chatgpt","chatgpt"],["openai","chatgpt"],["perplexity","perplexity"],["gemini","gemini"],["copilot","copilot"],["claude.ai","claude"],["google","google"],["bing","bing"],["duckduckgo","duckduckgo"],["yahoo","yahoo"],["grindelwaldexperiences","grindelwaldexperiences"],["jungfrauflights","oberlandflights"],["oberlandflights","oberlandflights"],["linkedin","linkedin"],["instagram","instagram"],["facebook","facebook"]],kn=function(x){ if(x) for(var k=0;k<KN.length;k++) if(x.indexOf(KN[k][0])>=0) return KN[k][1]; return ""; },own=rh.indexOf("alpinhost")>=0;
-    /* Ramon 26.12.2026 (wie GE 21.12.): verweisende Website zaehlt vor utm_source */
+    /* verweisende Website zaehlt vor utm_source */
     if(!own) SRC=kn(rh); if(!SRC&&rh&&!own) SRC=("ref:"+rh).slice(0,40); if(!SRC) SRC=kn(us)||(us?("utm:"+us).slice(0,40):"direct");
     sessionStorage.setItem("ah-src",SRC); hit("visit","",{bl:navigator.language||"",r:rh&&rh.indexOf("alpinhost")<0?document.referrer.split(/[?#]/)[0]:""}); } else hit("page"); }catch(x){ SRC=SRC||"direct"; }
   var lf=document.getElementById("leadform"); if(lf) lf.addEventListener("submit",function(){ hit("lead"); });
