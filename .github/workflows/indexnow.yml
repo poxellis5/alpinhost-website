@@ -4,11 +4,10 @@ on:
     branches: [main]
 jobs:
   ping:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-slim   # 31.12.2026: GitHub-Minuten sparen (Ramon «mach die kürzungen»)
     steps:
       - uses: actions/checkout@v4
-      - name: Warten bis GitHub Pages neu gebaut ist
-        run: sleep 120
+      # 31.12.2026: kein «sleep 120» mehr. Die URLs kommen aus sitemap.xml im Repo, neue Seiten sind nach dem Pages-Build da.
       - name: Alle URLs aus der Sitemap an IndexNow melden
         run: |
           python3 - <<'PY' > payload.json
