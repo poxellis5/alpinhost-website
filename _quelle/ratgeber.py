@@ -1013,7 +1013,7 @@ ARTICLES = [
  "sources": [("Airbnb: AirCover für Gastgeber", "https://www.airbnb.ch/aircover-for-hosts")],
 },
 {
- "slug": "ferienwohnung-winter-vermieten", "cat": "Wohnung fit machen", "mins": 6, "date": "2026-11-17", "updated": "2026-11-19", "stand": "November 2026",
+ "slug": "ferienwohnung-winter-vermieten", "cat": "Wohnung fit machen", "mins": 6, "date": "2026-11-17", "updated": "2027-01-01", "stand": "Januar 2027",
  "h1": "Ferienwohnung im Winter vermieten: Heizung, Schnee, Skiraum und Anreise",
  "title": "Ferienwohnung im Winter vermieten: Checkliste",
  "desc": "Ferienwohnung im Winter vermieten: Heizung aus der Ferne steuern, Frost vermeiden, Skiraum einrichten und die Anreise im Schnee planen. Mit Checkliste.",
@@ -1082,7 +1082,7 @@ ARTICLES = [
 <li><strong>Schlüsselbox:</strong> wetterfest und geschützt montieren. Schnee und Eis blockieren Zahlenräder. Mehr dazu im Artikel <a href="../self-check-in-ferienwohnung/">Self-Check-in</a>.</li>
 <li><strong>Autofreie Orte:</strong> <a href="../ferienwohnung-lauterbrunnen-vermieten/">Wengen</a> ist autofrei, Gäste lassen das Auto in Lauterbrunnen und fahren mit der Bahn weiter. Das Parkhaus Lauterbrunnen hat 974 Plätze, ist rund um die Uhr offen und kostet CHF 18 für 8 Stunden. Die Plätze lassen sich online buchen.</li>
 <li><strong>Anreise-Nachricht:</strong> Parkplatz oder Bahnverbindung, Gehzeit vom Bahnhof, ein Foto vom Eingang mit Schnee, Notfallnummer.</li>
-<li><strong>Wetter:</strong> Airbnb empfiehlt, in der Hausordnung auf das saisonale Wetter hinzuweisen und Notfallnummern sowie die genaue Adresse sichtbar in der Wohnung aufzuhängen.</li>
+<li><strong>Wetter:</strong> Airbnb empfiehlt, in der Inseratbeschreibung auf das saisonale Wetter hinzuweisen und Notfallnummern sowie die genaue Adresse gut sichtbar in der Wohnung bereitzulegen.</li>
 </ul>
 
 <h2>Checkliste vor dem ersten Wintergast</h2>
@@ -1109,7 +1109,7 @@ ARTICLES = [
              ("Die Mobiliar: Wasserleitung eingefroren, Stand September 2026", "https://www.mobiliar.ch/ratgeber/wasserleitung-eingefroren"),
              ("Jungfraubahnen: Jungfrau Ski Region, Skipass Saison 2026/27, abgerufen am 17. November 2026", "https://www.jungfrau.ch/de-ch/jungfrau-ski-region/"),
              ("Jungfraubahnen: Parkhaus Lauterbrunnen, abgerufen am 17. November 2026", "https://www.jungfrau.ch/de-ch/anreise-bahnhoefe-parking/parkhaus-lauterbrunnen/"),
-             ("Airbnb Resource Center: Plan ahead for weather emergencies, 26. Juni 2024, aktualisiert 8. August 2024", "https://www.airbnb.com/resources/hosting-homes/a/preparing-your-spaceand-your-guestsfor-emergencies-134")],
+             ("Airbnb Resource Center: Plan ahead for weather emergencies, 9. Dezember 2026", "https://www.airbnb.com/resources/hosting-homes/a/plan-ahead-for-weather-emergencies-684")],
 },
 {
  "slug": "ferienwohnung-reinigung-waesche", "cat": "Wohnung fit machen", "mins": 6, "date": "2026-11-24", "stand": "November 2026",
