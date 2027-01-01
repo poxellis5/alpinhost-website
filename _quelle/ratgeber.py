@@ -598,7 +598,7 @@ ARTICLES = [
 
 <h2>3. Stockwerkeigentum und Mietrecht</h2>
 <p>Im Stockwerkeigentum gilt das Reglement der Gemeinschaft. Es kann die gewerbsmässige Kurzzeitvermietung einschränken oder verbieten. Das Bundesgericht hat 2019 ein solches Verbot geschützt. Lesen Sie das Reglement, bevor Sie inserieren, und sprechen Sie mit der Verwaltung. Mehr dazu im Artikel <a href="../airbnb-stockwerkeigentum/">Airbnb im Stockwerkeigentum</a>.</p>
-<p>Wer selbst Mieter ist, braucht für die Untervermietung die Zustimmung des Vermieters.</p>
+<p>Wer selbst Mieter ist, braucht für die Untervermietung die Zustimmung des Vermieters. Was dabei gilt, erklärt der Artikel <a href="../airbnb-untervermietung-mieter/">Untervermietung auf Airbnb</a>.</p>
 
 <h2>4. Meldepflichten</h2>
 <ul>
@@ -781,6 +781,86 @@ ARTICLES = [
              ("LawMedia: Strengeres Mehrheitserfordernis im Reglement (BGer 5A_100/2020), 8. April 2024", "https://law.ch/lawnews/2024/04/stockwerkeigentum-aenderung-des-verwaltungs-und-benutzungsreglements-zulaessigkeit-eines-strengeren-mehrheitserfordernisses/"),
              ("Bundesamt für Justiz: Revision Stockwerkeigentumsrecht, Botschaft vom 13. Mai 2026", "https://www.bj.admin.ch/de/stockwerkeigentumsrecht"),
              ("Bundesrat: Bundesrat will Stockwerkeigentumsrecht modernisieren, 13. Mai 2026", "https://www.admin.ch/de/newnsb/H37Zao7MkbPzmY5PnFuln")],
+},
+{
+ "slug": "airbnb-untervermietung-mieter", "cat": "Vermieten", "mins": 6, "date": "2027-01-01", "stand": "Januar 2027",
+ "h1": "Untervermietung auf Airbnb: Was Mieter dürfen und was Vermieter tun können",
+ "title": "Airbnb als Mieter: Untervermietung in der Schweiz",
+ "desc": "Darf ich meine Mietwohnung auf Airbnb anbieten? Zustimmung, Gewinn, Kündigung und was Vermieter tun können, mit Bundesgerichtsurteilen und Rechenbeispiel.",
+ "teaser": "Zustimmung, erlaubter Preis, Kündigungsrisiko und die Sicht des Vermieters, mit Urteilen und Rechenbeispiel.",
+ "lead": "Als Mieter dürfen Sie Ihre Wohnung auf Airbnb nur mit Zustimmung des Vermieters anbieten. Der Vermieter darf diese Zustimmung aber nur aus drei gesetzlichen Gründen verweigern. Wer ohne Zustimmung vermietet, riskiert nach einer Abmahnung die Kündigung. Hier steht, was für Mieter und für Vermieter gilt und wie Gerichte bisher entschieden haben.",
+ "photo": ("mehrfamilienhaus-balkone", "Mehrfamilienhaus mit vier Stockwerken, Balkonen, Fensterläden und Pflanzen auf den Balkonen an einem sonnigen Tag",
+           "Mehrfamilienhaus mit mehreren Wohnungen: Wer hier zur Miete wohnt, braucht für Airbnb-Gäste die Zustimmung des Vermieters."),
+ "key": ["Mieter dürfen die Wohnung ganz oder teilweise untervermieten, aber nur mit Zustimmung des Vermieters. Das gilt auch für Airbnb.",
+         "Der Vermieter darf nur Nein sagen, wenn der Mieter die Bedingungen verschweigt, die Bedingungen missbräuchlich sind oder ihm wesentliche Nachteile entstehen.",
+         "Untermiete ohne Zustimmung ist eine Pflichtverletzung. Eine ausserordentliche Kündigung setzt aber eine schriftliche Abmahnung voraus, und der Verstoss muss danach weitergehen.",
+         "Die strengeren Regeln zur Untermiete hat das Stimmvolk am 24. November 2024 mit 51,6 % Nein abgelehnt. Es gilt weiter der bisherige Art. 262 OR."],
+ "body": """
+<p class="note">Dieser Artikel ist ein Überblick und keine Rechtsberatung. Verbindlich sind Ihr Mietvertrag, das Gesetz und der Entscheid im Einzelfall. Bei einem Streit helfen die Schlichtungsbehörde für Mietsachen oder eine Fachperson für Mietrecht.</p>
+
+<h2>Die Regel: Untermiete nur mit Zustimmung</h2>
+<p>Das Obligationenrecht erlaubt dem Mieter, die Wohnung mit Zustimmung des Vermieters ganz oder teilweise unterzuvermieten. Eine eigene Regel für Airbnb und andere Plattformen gibt es nicht. Auch das Vermieten einzelner Nächte an Feriengäste ist eine Untermiete und braucht darum die Zustimmung.</p>
+<p>Der Vermieter darf die Zustimmung nur in drei Fällen verweigern:</p>
+<ol>
+<li><b>Bedingungen verschwiegen:</b> Der Mieter weigert sich, die Bedingungen der Untermiete bekanntzugeben, zum Beispiel Preis, Dauer und Anzahl Gäste.</li>
+<li><b>Missbräuchliche Bedingungen:</b> Die Bedingungen sind im Vergleich zum Hauptmietvertrag missbräuchlich. Aus der Untermiete darf kein ungerechtfertigter Gewinn entstehen.</li>
+<li><b>Wesentliche Nachteile:</b> Dem Vermieter entstehen wesentliche Nachteile, etwa durch Überbelegung, Lärm oder einen hotelähnlichen Betrieb im Haus.</li>
+</ol>
+<p>Der Mieter haftet dafür, dass die Gäste die Wohnung nur so gebrauchen, wie es der Mietvertrag erlaubt. Schäden und Ärger mit Nachbarn fallen also auf ihn zurück.</p>
+
+<h2>Wie viel darf ein Mieter verlangen?</h2>
+<p>Die Untermiete soll kein Geschäft sein. Erlaubt ist ein Preis, der die eigenen Kosten deckt, also den Mietzins, die Nebenkosten, Strom, Internet, Radio- und Fernsehgebühr und die Reinigung. Für eine möblierte Wohnung wird oft ein Zuschlag von bis zu einem Fünftel des Mietzinses genannt. Das ist ein Richtwert aus der Praxis, keine Zahl aus dem Gesetz. Wie Gerichte einen Preis pro Nacht mit einer Monatsmiete vergleichen, ist nicht abschliessend geklärt.</p>
+<p><b>Rechenbeispiel (Annahme):</b> Eine 3-Zimmer-Wohnung kostet CHF 1'800 Miete und CHF 200 Nebenkosten im Monat. Mit einem Fünftel Möblierungszuschlag auf die Miete ergibt das CHF 2'360 im Monat, rund CHF 79 pro Nacht. Dazu kommen die Kosten für die Reinigung nach jedem Aufenthalt. Verlangt der Mieter auf Airbnb CHF 150 pro Nacht, liegt er fast doppelt so hoch wie seine Kosten. Genau dieser Unterschied kann als missbräuchlich gelten.</p>
+<div class="tbl"><table>
+<thead><tr><th>Posten (Beispiel)</th><th>pro Monat</th><th>pro Nacht (÷ 30)</th></tr></thead>
+<tbody>
+<tr><td>Mietzins</td><td>CHF 1'800</td><td>CHF 60</td></tr>
+<tr><td>Zuschlag möbliert, ein Fünftel der Miete</td><td>CHF 360</td><td>CHF 12</td></tr>
+<tr><td>Nebenkosten</td><td>CHF 200</td><td>rund CHF 7</td></tr>
+<tr><td><b>Kostendeckender Preis</b></td><td><b>CHF 2'360</b></td><td><b>rund CHF 79</b></td></tr>
+<tr><td>Preis auf Airbnb</td><td></td><td>CHF 150</td></tr>
+</tbody></table></div>
+<p>Das Mietgericht Zürich hat 2017 entschieden, dass ein Vermieter, der nicht zugestimmt hat, den Gewinn aus einer missbräuchlichen Untervermietung herausverlangen kann. Im selben Fall durfte der Vermieter die Vermietung über Plattformen ganz verbieten, weil es zu überhöhten Preisen und Unordnung gekommen war.</p>
+
+<h2>Was passiert ohne Zustimmung?</h2>
+<p>Wer ohne Zustimmung untervermietet, verletzt den Mietvertrag. Was daraus folgt, hängt vom Einzelfall ab. Zwei Urteile des Bundesgerichts zeigen die Linie.</p>
+<h3>Ausserordentliche Kündigung: nur nach Abmahnung</h3>
+<p>Für eine Kündigung mit 30 Tagen Frist auf Ende eines Monats müssen fünf Bedingungen zusammen erfüllt sein: eine Pflichtverletzung, eine schriftliche Abmahnung, ein weiterer Verstoss nach der Abmahnung, ein Vertrag, an dem der Vermieter nicht mehr festhalten muss, und die eingehaltene Frist. Im Urteil 4A_140/2019 vom 26. September 2019 ging es um eine Wohnung in Genf, die ohne Wissen des Vermieters auf Airbnb stand. Der Vermieter warf der Mieterin vor, sie nehme doppelt so viel ein wie die Miete. Nach seinem eingeschriebenen Protest verschwand das Inserat innert weniger Tage. Der Vermieter konnte nicht beweisen, dass nach der Abmahnung weiter vermietet wurde. Die Kündigung war darum unwirksam.</p>
+<h3>Ordentliche Kündigung: weniger strenge Regeln</h3>
+<p>Der Vermieter kann auch ordentlich kündigen, mit der vertraglichen Frist. Im Urteil 4A_227/2011 vom 10. Januar 2012 hielt das Bundesgericht fest: Untervermieten darf nur, wer die Wohnung in absehbarer Zeit wieder selbst nutzen will. Die Untermiete ist für eine vorübergehende Abwesenheit gedacht. Beweisen muss das der Mieter. Kann er es nicht, hilft ihm der besondere Kündigungsschutz nach Art. 271a OR nicht.</p>
+
+<h2>Die abgelehnte Revision von 2024</h2>
+<p>Das Parlament hatte 2023 strengere Regeln beschlossen: schriftliches Gesuch, schriftliche Zustimmung, Nein bei mehr als zwei Jahren Untermiete und Kündigung mit mindestens 30 Tagen Frist nach einer erfolglosen schriftlichen Mahnung. Das Stimmvolk hat diese Änderung am 24. November 2024 mit 51,6 % Nein abgelehnt. Es gilt weiter der bisherige Artikel. Eine schriftliche Zustimmung ist trotzdem sinnvoll, weil im Streit der Mieter beweisen muss, dass er untervermieten durfte.</p>
+
+<h2>Checkliste für Mieter</h2>
+<ol>
+<li><b>Mietvertrag lesen:</b> Steht etwas zu Untermiete, Gewerbe oder Ferienvermietung? In subventionierten Wohnungen ist die Untermiete ohne vorherige Genehmigung meist verboten.</li>
+<li><b>Schriftlich fragen:</b> Preis pro Nacht, Anzahl Gäste, wie viele Nächte im Jahr und wer die Schlüssel übergibt. Bitten Sie um eine generelle Zustimmung für wiederholte Vermietungen.</li>
+<li><b>Preis kostendeckend halten:</b> Rechnen Sie wie im Beispiel oben und bewahren Sie die Rechnung auf.</li>
+<li><b>Hausordnung an die Gäste weitergeben:</b> Ruhezeiten, Waschküche, Abfall und Parkplatz.</li>
+<li><b>Gemeinde prüfen:</b> Kurtaxe, Meldung der Gäste und örtliche Regeln gelten auch für Mieter. Mehr dazu in den Artikeln <a href="../airbnb-regeln-bewilligung-schweiz/">Regeln für Airbnb in der Schweiz</a> und <a href="../kurtaxe-ferienwohnung/">Kurtaxe</a>.</li>
+<li><b>Bei einer Abmahnung sofort handeln:</b> Inserat sofort offline nehmen und schriftlich antworten.</li>
+</ol>
+
+<h2>Für Vermieter: so gehen Sie vor</h2>
+<p>Entdecken Sie Ihre Mietwohnung auf Airbnb, verlangen Sie vom Mieter schriftlich die Bedingungen: Preis, Dauer, Anzahl Gäste. Sind die Bedingungen in Ordnung und entstehen Ihnen keine wesentlichen Nachteile, müssen Sie zustimmen. Sie können die Zustimmung an klare Regeln knüpfen, zum Beispiel eine Höchstzahl Gäste oder Nächte. Lehnen Sie ab, nennen Sie den gesetzlichen Grund. Geht die Vermietung trotz Nein weiter, folgt eine schriftliche Abmahnung. Halten Sie mit Datum fest, was Sie sehen, etwa Bildschirmfotos des Inserats, denn im Streit müssen Sie den weiteren Verstoss beweisen. Für Eigentümer einer Stockwerkeinheit gilt zusätzlich das Reglement der Gemeinschaft, siehe <a href="../airbnb-stockwerkeigentum/">Airbnb im Stockwerkeigentum</a>.</p>
+
+<h2>Wie Alpinhost hilft</h2>
+<p>Alpinhost vermietet Ferienwohnungen im Auftrag der Eigentümer auf Airbnb und Booking.com. Überlegen Sie als Eigentümer, eine Wohnung statt langfristig an Feriengäste zu vermieten, zeigt der <a href="../../#rechner">Ertragsrechner</a>, was sie einbringen könnte. <a href="../../#kontakt">Wohnung prüfen lassen</a></p>
+""",
+ "faq": [("Darf ich als Mieter meine Wohnung auf Airbnb anbieten?", "Nur mit Zustimmung des Vermieters. Er darf sie aber nur verweigern, wenn Sie die Bedingungen verschweigen, die Bedingungen missbräuchlich sind oder ihm wesentliche Nachteile entstehen."),
+         ("Darf ich mit der Untermiete Gewinn machen?", "Nein. Der Preis soll die eigenen Kosten decken, also Miete, Nebenkosten und Reinigung. Für möblierte Wohnungen wird oft ein Zuschlag von bis zu einem Fünftel der Miete genannt, das ist ein Richtwert und keine Zahl aus dem Gesetz. Ein Vermieter, der nicht zugestimmt hat, kann einen missbräuchlichen Gewinn herausverlangen."),
+         ("Kann mir der Vermieter wegen Airbnb fristlos kündigen?", "Eine ausserordentliche Kündigung mit 30 Tagen Frist braucht eine schriftliche Abmahnung, und die Vermietung muss danach weitergehen. Nehmen Sie das Inserat nach einer Abmahnung sofort offline. Eine ordentliche Kündigung mit der vertraglichen Frist ist unter weniger strengen Voraussetzungen möglich."),
+         ("Muss die Zustimmung schriftlich sein?", "Das Gesetz verlangt keine Form. Die strengere Regel mit schriftlicher Zustimmung wurde am 24. November 2024 abgelehnt. Eine schriftliche Zustimmung ist trotzdem ratsam, weil der Mieter im Streit beweisen muss, dass er untervermieten durfte.")],
+ "sources": [("Bundesamt für Wohnungswesen: Synopse Untermiete, geltendes Recht Art. 262 OR und Änderung vom 29. September 2023", "https://www.bwo.admin.ch/dam/de/sd-web/O3bJ14ABvKcC/Synopse%20Untermiete.pdf"),
+             ("Gerichte des Kantons Zürich: Voraussetzungen der Untermiete", "https://www.gerichte-zh.ch/de/themen/miete/rechte-und-pflichten/untermiete/voraussetzungen"),
+             ("Bundesgericht, BGE 138 III 59, Urteil 4A_227/2011 vom 10. Januar 2012", "https://servat.unibe.ch/dfr/bge/c3138059.html"),
+             ("LawInside: Urteil 4A_140/2019 vom 26. September 2019 (Airbnb, Kündigung nach Art. 257f OR)", "https://lawinside.ch/846/"),
+             ("LawMedia: Kündigung wegen Airbnb-Untervermietung (BGer 4A_140/2019), 28. Juli 2020", "https://law.ch/lawnews/2020/07/kuendigung-wegen-airbnb-untervermietung/"),
+             ("LawMedia: Airbnb-Untervermieter zur Gewinnablieferung verpflichtet (Mietgericht Zürich, ZMP 2017 Nr. 2)", "https://law.ch/lawnews/2017/04/airbnb-untervermieter-zur-gewinnablieferung-an-vermieter-verpflichtet/"),
+             ("SRF: Abstimmungen vom 24. November 2024, Mietrechtsvorlagen abgelehnt", "https://www.srf.ch/news/schweiz/abstimmungen-24-november-2024/eidgenoessische-abstimmungen-buerger-erteilen-mietrechtvorlagen-eine-absage"),
+             ("Comparis: Kosten der Untermiete auf Airbnb, 11. Mai 2023", "https://www.comparis.ch/immobilien/recht-gesetz/information/kosten-untermiete-airbnb"),
+             ("Airbnb: Verantwortungsvolles Gastgeben in der Schweiz", "https://www.airbnb.com/help/article/1390")],
 },
 {
  "slug": "mehrwertsteuer-ferienwohnung", "cat": "Kosten und Steuern", "mins": 6, "date": "2026-12-18", "stand": "Dezember 2026",
